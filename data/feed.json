@@ -1,23 +1,64 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T07:10:00+08:00",
+  "updated_at": "2026-12-03T07:10:00+08:00",
   "agent": "cloud-routine",
   "searched": [
-    "RTX Pro 5500 China shipment allocation",
-    "RTX PRO 5500 大陆 报价 到货 12月",
-    "英伟达 RTX PRO 5500 采购 公告 算力",
-    "Nvidia China export license BIS H200 RTX Pro December 2026",
-    "RTX Pro 5500 Digitimes GDDR7",
-    "昇腾950 寒武纪 价格 供应 11月",
-    "天阳科技 RTX PRO 5500 2万片 采购",
-    "丽台 PNY RTX PRO 5500 渠道 现货 样卡",
-    "Nvidia RTX 5090 China price November 2026",
-    "Nvidia Rubin TSMC capacity allocation RTX Pro GDDR7 shortage",
-    "算力租赁 价格 RTX PRO 5500 浪潮 新华三 服务器 订单",
-    "Nvidia Huang China visit RTX Pro 5500 customs Beijing guidance",
-    "RTX PRO 5500 Bloomberg first batch China end of year"
+    "RTX PRO 5500 China shipment allocation",
+    "RTX PRO 5500 价格 到货 现货 12月",
+    "英伟达 对华 出口 批准 RTX PRO 5500 订单 取消",
+    "Nvidia China export license BIS December 2026",
+    "RTX PRO 5500 采购公告 算力 子公司 GPU 采购",
+    "丽台 PNY RTX PRO 5500 渠道 报价",
+    "昇腾 寒武纪 价格 供应 算力租赁",
+    "RTX 5090 RTX PRO 6000 国内 价格 变化",
+    "英伟达 RTX PRO 5500 最新 消息 12月1日",
+    "Nvidia RTX Pro 5500 China Reuters Bloomberg this week",
+    "微盟 英迈电子 GPU 采购 公告",
+    "GDDR7 price supply Rubin TSMC allocation",
+    "浪潮 新华三 联想 超聚变 RTX PRO 5500",
+    "黄仁勋 CEO 中国 出口管制 12月",
+    "游族网络 英伟达 GPU 采购 42.25亿",
+    "Nvidia neocloud China renters Megaspeed",
+    "RTX PRO 5500 样卡 首批 到货 渠道"
   ],
   "items": [
+    {
+      "id": "ifeng-20261103-youzu-gpu",
+      "title": "游族网络子公司签约采购PRO5500(PCIe) GPU，合同总额42.25亿元",
+      "published_at": "2026-11-03",
+      "publisher": "凤凰网科技转述游族网络公告",
+      "source_type": "行业媒体",
+      "scope": "5500",
+      "url": "https://tech.ifeng.com/c/8xndamV9bOh",
+      "grade": "B",
+      "summary": "游族网络(002174.SZ)11月3日披露，子公司上海游族信息与未具名对手方签订PRO5500(PCIe) GPU销售合同，含税总额42.25亿元，订单价格可能随原厂或上游供应商调价而调整，分批交付，资金来自自有资金、银行授信和融资租赁。同花顺称按卖方约9万元报价估算约4.7万张，属媒体推算，公告未披露数量。",
+      "impact": "推断：上市公司合同写明价格可随上游调整、卖方违约责任轻，说明渠道现货承诺并不牢，大陆报价有上行风险；数量为媒体推算，不宜当作确认到货量。",
+      "watch": "合同对手方、数量和首批交付时间",
+      "corroboration": [
+        "https://news.10jqka.com.cn/20261110/c681643247.shtml",
+        "https://www.cls.cn/detail/2524289"
+      ],
+      "claims": [],
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "cnbc-20261126-neocloud-china-renters",
+      "title": "CNBC：AI新云被告知若算力租给中国公司，将无法购买英伟达芯片",
+      "published_at": "2026-11-26",
+      "publisher": "CNBC",
+      "source_type": "主流媒体",
+      "scope": "context",
+      "url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
+      "grade": "B",
+      "summary": "CNBC援引知情人士称，英伟达告知购买GPU的新云厂商，若将所租用GPU中超过50%的算力提供给中国企业使用，英伟达将不会向这些客户出售芯片。知情人士称，自11月16日出台限制中国企业租用英伟达先进芯片访问权的新规以来，市场上出现了数量异常庞大的英伟达GPU。",
+      "impact": "推断：海外租用路径收紧，中国买家更依赖境内可采购的5500，大陆需求和报价有被推高的压力；原文未提5500。",
+      "watch": "海外算力租赁价格与境内5500询价是否同步上行",
+      "corroboration": [
+        "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261126-ai%E6%96%B0%E4%BA%91%E8%A2%AB%E5%91%8A%E7%9F%A5%E8%8B%A5%E7%AE%97%E5%8A%9B%E5%87%BA%E7%A7%9F%E7%BB%99%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%8F%B8%EF%BC%8C%E5%B0%86%E6%97%A0%E6%B3%95%E8%B4%AD%E4%B9%B0%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87"
+      ],
+      "claims": [],
+      "checked_at": "2026-12-02"
+    },
     {
       "id": "finance-20261126-f726c6",
       "title": "新浪财经：微盟拟采购约5000张RTX PRO 5500 Blackwell GPU，总金额约4.3亿元",
@@ -30,9 +71,7 @@
       "impact": "微盟的采购计划进一步验证了RTX PRO 5500 Blackwell在AI推理和多模态应用场景中的市场需求，并增加了该卡的实际采购量。",
       "watch": "核实微盟采购的GPU具体型号是否确认为RTX PRO 5500 Blackwell。",
       "corroboration": [
-        "https://finance.sina.com.cn/tech/discovery/2026-11-29/doc-inkakceq8835573.shtml",
-        "https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkaqvsk7575049.shtml",
-        "https://news.mydrivers.com/1/1169/1169364.htm"
+        "https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkaqvsk7575049.shtml"
       ],
       "claims": [],
       "checked_at": "2026-11-27",
@@ -878,8 +917,8 @@
     }
   },
   "take": {
-    "date": "2026-12-01",
-    "text": "过去三天没有新的5500报价、批文或到货消息，只有微盟约5000张、约4.3亿元的采购被多家媒体继续转述。大陆报价仍按已有区间，现在等样卡和年底首批是否到货。"
+    "date": "2026-12-03",
+    "text": "过去72小时没有新报价、批文或到货消息。新增的是游族网络42.25亿元采购合同，价格可随上游调整，数量只是媒体推算。11月底样卡窗口已过，年底首批仍待核实，大陆报价暂按已有区间。"
   },
   "sweep": {
     "date": "2026-11-27",
