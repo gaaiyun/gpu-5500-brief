@@ -44,7 +44,7 @@ jobs:
     timeout-minutes: 20
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.first_deploy.outputs.page_url || steps.retry_deploy.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
@@ -102,8 +102,22 @@ jobs:
         with:
           path: dist
       - name: Publish
-        id: deployment
+        id: first_deploy
+        # Pages sometimes answers "Deployment failed, try again later" (12-05); one retry before calling the run failed.
+        continue-on-error: true
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+      - name: Wait before retrying Pages
+        if: steps.first_deploy.outcome == 'failure'
+        run: sleep 60
+      - name: Publish (retry)
+        id: retry_deploy
+        if: steps.first_deploy.outcome == 'failure'
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+      - name: Confirm the site is published
+        # The steps below key off this id: pushes go out only after the site really updated.
+        id: deployment
+        run: |
+          [ "${{ steps.first_deploy.outcome }}" = success ] || [ "${{ steps.retry_deploy.outcome }}" = success ]
       - name: Push daily image to DingTalk
         # Code pushes only republish the site. Scheduled runs and their backups send once a day; a manual notify run always sends.
         if: github.event_name == 'schedule' || inputs.scheduled || inputs.notify
