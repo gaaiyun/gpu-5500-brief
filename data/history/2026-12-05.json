@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-05T17:16:44+08:00",
+  "checked_at": "2026-12-05T17:20:07+08:00",
   "date": "2026-12-05",
   "checks": [
     {
       "source_id": "weimob",
-      "checked_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
       "url": "https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml",
       "published_at": "2026-11-26",
       "status": "ok",
@@ -14,12 +14,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml",
-      "last_success_at": "2026-12-05T17:16:44+08:00",
+      "last_success_at": "2026-12-05T17:20:07+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "nandu",
-      "checked_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
       "url": "https://news.10jqka.com.cn/20261110/c681643247.shtml",
       "published_at": "2026-11-10",
       "status": "ok",
@@ -28,12 +28,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://news.10jqka.com.cn/20261110/c681643247.shtml",
-      "last_success_at": "2026-12-05T17:16:44+08:00",
+      "last_success_at": "2026-12-05T17:20:07+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "bloomberg",
-      "checked_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
       "url": "https://money.udn.com/money/story/5603/9856924",
       "published_at": "2026-11-04",
       "status": "ok",
@@ -42,12 +42,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://money.udn.com/money/story/5603/9856924",
-      "last_success_at": "2026-12-05T17:16:44+08:00",
+      "last_success_at": "2026-12-05T17:20:07+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "leiphone",
-      "checked_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
       "url": "https://www.leiphone.com/category/chips/STx9ZzfDNh5W80Bm.html",
       "published_at": "2026-10-20",
       "status": "ok",
@@ -56,12 +56,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://www.leiphone.com/category/chips/STx9ZzfDNh5W80Bm.html",
-      "last_success_at": "2026-12-05T17:16:44+08:00",
+      "last_success_at": "2026-12-05T17:20:07+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "yicai",
-      "checked_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
       "url": "https://finance.sina.com.cn/tech/roll/2026-10-09/doc-iniurfei2972823.shtml",
       "published_at": "2026-10-09",
       "status": "ok",
@@ -70,12 +70,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://finance.sina.com.cn/tech/roll/2026-10-09/doc-iniurfei2972823.shtml",
-      "last_success_at": "2026-12-05T17:16:44+08:00",
+      "last_success_at": "2026-12-05T17:20:07+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
       "url": "https://www.nvidia.com/en-eu/products/workstations/professional-desktop-gpus/rtx-pro-5500/",
       "published_at": null,
       "status": "ok",
@@ -88,12 +88,12 @@
       },
       "sha256": "44407bfef09d7a5ae432a2610c0ea157b58e1122350490f3272115d7d0632d26",
       "final_url": "https://www.nvidia.com/en-eu/products/workstations/professional-desktop-gpus/rtx-pro-5500/",
-      "last_success_at": "2026-12-05T17:16:44+08:00",
+      "last_success_at": "2026-12-05T17:20:07+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "smm",
-      "checked_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
       "url": "https://news.smm.cn/news/104154895",
       "published_at": "2026-10-13",
       "status": "ok",
@@ -103,12 +103,12 @@
       },
       "sha256": "6af43aafc054904aedfd5e0fb8f250a43b829180a0ab0d6516d794a6834a2427",
       "final_url": "https://news.smm.cn/news/104154895",
-      "last_success_at": "2026-12-05T17:16:44+08:00",
+      "last_success_at": "2026-12-05T17:20:07+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "cls",
-      "checked_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
       "url": "https://www.cls.cn/detail/2500747",
       "published_at": "2026-10-09",
       "status": "ok",
@@ -117,12 +117,12 @@
       },
       "sha256": "03412743bcdfaf091c4a274cd4a8be8f44db26128f5d61d14285f4f1429f35cb",
       "final_url": "https://www.cls.cn/detail/2500747",
-      "last_success_at": "2026-12-05T17:16:44+08:00",
+      "last_success_at": "2026-12-05T17:20:07+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/10/20/bytedance-alibaba-tencent-place-over-us35-billion-worth-of-nvidia-chip-orders-reuters-exclusive/",
       "published_at": "2026-10-20",
       "status": "ok",
@@ -131,12 +131,12 @@
       },
       "sha256": "03412743bcdfaf091c4a274cd4a8be8f44db26128f5d61d14285f4f1429f35cb",
       "final_url": "https://www.bnnbloomberg.ca/business/company-news/2026/10/20/bytedance-alibaba-tencent-place-over-us35-billion-worth-of-nvidia-chip-orders-reuters-exclusive/",
-      "last_success_at": "2026-12-05T17:16:44+08:00",
+      "last_success_at": "2026-12-05T17:20:07+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "trendforce",
-      "checked_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
       "url": "https://www.trendforce.com/news/2026/10/21/news-nvidia-rtx-pro-5500-reportedly-draws-35b-in-china-orders-with-supply-seen-at-just-5-10/",
       "published_at": "2026-10-21",
       "status": "ok",
@@ -145,12 +145,12 @@
       },
       "sha256": "03412743bcdfaf091c4a274cd4a8be8f44db26128f5d61d14285f4f1429f35cb",
       "final_url": "https://www.trendforce.com/news/2026/10/21/news-nvidia-rtx-pro-5500-reportedly-draws-35b-in-china-orders-with-supply-seen-at-just-5-10/",
-      "last_success_at": "2026-12-05T17:16:44+08:00",
+      "last_success_at": "2026-12-05T17:20:07+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "tansun",
-      "checked_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
       "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-10/2026-10-13/12638891.PDF",
       "published_at": "2026-10-13",
       "status": "ok",
@@ -159,12 +159,12 @@
       },
       "sha256": "122d27eb4b3682cd76c2c5b3743935f9cab91bed346e1d7c7b60d478a3ddd4e8",
       "final_url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-10/2026-10-13/12638891.PDF",
-      "last_success_at": "2026-12-05T17:16:44+08:00",
+      "last_success_at": "2026-12-05T17:20:07+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "qudao",
-      "checked_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
       "url": "https://qudao.co/api/trends?timeframe=daily",
       "published_at": null,
       "status": "failed",
@@ -530,35 +530,35 @@
     {
       "id": "cn",
       "status": "ok",
-      "checked_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
       "url": "https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20when%3A21d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "count": 8
     },
     {
       "id": "price",
       "status": "ok",
-      "checked_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
       "url": "https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20%28%E4%BB%B7%E6%A0%BC%20OR%20%E6%8A%A5%E4%BB%B7%20OR%20%E4%BA%A4%E4%BB%98%20OR%20price%20OR%20delivery%29%20when%3A21d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "count": 3
     },
     {
       "id": "global",
       "status": "ok",
-      "checked_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
       "url": "https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20%28Reuters%20OR%20NVIDIA%20OR%20supply%29%20when%3A21d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "count": 5
     },
     {
       "id": "major",
       "status": "ok",
-      "checked_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
       "url": "https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20%28site%3Areuters.com%20OR%20site%3Abloomberg.com%20OR%20site%3Acls.cn%20OR%20site%3Ayicai.com%20OR%20site%3Astcn.com%20OR%20site%3Ajiemian.com%20OR%20site%3A21jingji.com%20OR%20site%3Atrendforce.com%20OR%20site%3Adigitimes.com%29%20when%3A21d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "count": 0
     }
   ],
   "headlines": [],
   "headlines_carried_forward": false,
-  "headline_collection_at": "2026-12-05T17:16:44+08:00",
+  "headline_collection_at": "2026-12-05T17:20:07+08:00",
   "forecast_review": {
     "status": "low_confidence",
     "anchor_age_days": 9,
@@ -926,7 +926,7 @@
       "EUR": 7.2255,
       "GBP": 8.6661
     },
-    "checked_at": "2026-12-05T17:16:44+08:00",
+    "checked_at": "2026-12-05T17:20:07+08:00",
     "error": ""
   },
   "fx_history": {
@@ -1146,8 +1146,8 @@
       "id": "fr_pny_pb",
       "status": "ok",
       "price": 16469.95,
-      "checked_at": "2026-12-05T17:16:44+08:00",
-      "last_success_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
+      "last_success_at": "2026-12-05T17:20:07+08:00",
       "price_since": "2026-09-30",
       "stock": "In stock in over 15 days",
       "stock_since": "2026-11-04"
@@ -1156,8 +1156,8 @@
       "id": "uk_gbics_sb",
       "status": "ok",
       "price": 12810.0,
-      "checked_at": "2026-12-05T17:16:44+08:00",
-      "last_success_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
+      "last_success_at": "2026-12-05T17:20:07+08:00",
       "price_since": "2026-10-29",
       "stock": "Pre order now for stock allocation",
       "stock_since": "2026-11-04"
@@ -1166,8 +1166,8 @@
       "id": "fr_ldlc_oem",
       "status": "ok",
       "price": 18259.95,
-      "checked_at": "2026-12-05T17:16:44+08:00",
-      "last_success_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
+      "last_success_at": "2026-12-05T17:20:07+08:00",
       "price_since": "2026-11-26",
       "previous_price": 18260.0,
       "stock": "In stock in over 15 days",
@@ -1177,8 +1177,8 @@
       "id": "de_lieske_sb",
       "status": "ok",
       "price": 13963.75,
-      "checked_at": "2026-12-05T17:16:44+08:00",
-      "last_success_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
+      "last_success_at": "2026-12-05T17:20:07+08:00",
       "price_since": "2026-12-05",
       "previous_price": 13940.36,
       "stock": "ready for dispatch within 20 working days",
@@ -1471,7 +1471,7 @@
         "EUR": 7.2255,
         "GBP": 8.6661
       },
-      "checked_at": "2026-12-05T17:16:44+08:00",
+      "checked_at": "2026-12-05T17:20:07+08:00",
       "error": ""
     },
     "domestic": {
@@ -1820,7 +1820,7 @@
     "items": [
       {
         "title": "今日点评",
-        "text": "过去72小时没有新的5500报价、订单或到货消息。现在等两个节点：样品卡与最早交付窗口（11月30日前后），以及首批数千颗到货（12月31日截止）。大陆报价暂按已有区间，到货前以期货价看待。（AI 据下列证据整理）"
+        "text": "微盟11月26日公告两份采购合同，折合每张约8.6万-8.65万元，是首组公开的大陆合同价，落在8.5万-9万元基准内。路透称腾讯、阿里、字节正把部分2027年英伟达预算转向国产芯片；下一个节点是年底前首批数千颗到货。（AI 据下列证据整理）"
       },
       {
         "title": "大陆报价",
@@ -1978,11 +1978,81 @@
       }
     ],
     "model": null,
-    "generated_at": "2026-12-05T17:16:44+08:00",
+    "generated_at": "2026-12-05T17:20:07+08:00",
     "error": "400 Client Error: Bad Request for url: https://gpu-5500-intelligence.gaaiyun-risk-selfcheck.workers.dev/summarize"
   },
   "feed": {
     "items": [
+      {
+        "id": "reuters-20261202-budget-shift",
+        "title": "路透：腾讯、阿里、字节将部分2027年英伟达预算转向国产芯片",
+        "published_at": "2026-12-02",
+        "publisher": "路透社（Yahoo Finance转载）",
+        "source_type": "主流媒体",
+        "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html",
+        "grade": "B",
+        "summary": "路透12月2日援引四名知情人士：腾讯、阿里、字节正把2027年原计划用于英伟达芯片采购和算力租赁的部分预算转向国产芯片。腾讯正考虑把最多一半相关预算转出，其原计划明年在英伟达芯片上至少花300亿元。三家都未敲定转移幅度，国产产能能否跟上需求仍不确定；英伟达拒绝置评。",
+        "impact": "推断：三家大客户预算外流，会削弱它们对5500的抢货意愿，渠道期货溢价可能松动；但国产产能有限，短期内5500仍是少数可买的合规卡。",
+        "watch": "三家是否调整5500订单量",
+        "grade_label": "单一可信来源",
+        "corroboration": [
+          "https://www.trendforce.com/news/2026/12/02/news-tencent-alibaba-bytedance-reportedly-shift-2027-nvidia-budgets-toward-domestic-ai-chips-as-u-s-curbs-tighten/"
+        ],
+        "claims": [],
+        "price_cny": null,
+        "scope": "context",
+        "tier": "核实",
+        "checked_at": "2026-12-03",
+        "age_days": 3
+      },
+      {
+        "id": "theinformation-20261202-5500-cluster-training",
+        "title": "The Information：中国公司考虑把5500集群用于AI训练作为备选",
+        "published_at": "2026-12-02",
+        "publisher": "韩国中央日报转述The Information",
+        "source_type": "主流媒体",
+        "url": "https://www.koreajoongangdaily.com/business/chinese-ai-firms-build-makeshift-clusters-from-nvidia-desktop-chips/13004590",
+        "grade": "B",
+        "summary": "The Information（记者Qianer Liu）12月2日援引知情人士：中国公司考虑把符合美国出口规则的RTX Pro 5500等桌面GPU成串联集群，用于AI训练，字节等已发现可训练较小模型。转述媒体称，这类卡显存性能和容量有限，中国公司已要求服务器厂商提升性能；英伟达曾开发的256卡服务器近期已通知部分供应商暂停。",
+        "impact": "推断：训练用途让5500需求不只是工作站，对高密度整机的需求落空，但单卡抢货逻辑不变；256卡服务器暂停意味着大陆买家只能拿PCIe单卡自行组装。",
+        "watch": "256卡服务器是否确认暂停",
+        "grade_label": "单一可信来源",
+        "corroboration": [
+          "https://www.techmeme.com/261202/p28"
+        ],
+        "claims": [],
+        "price_cny": null,
+        "scope": "5500",
+        "tier": "核实",
+        "checked_at": "2026-12-03",
+        "age_days": 3
+      },
+      {
+        "id": "sohu-20261201-e0b063",
+        "title": "RTX Pro5500部分订单出现取消情况，引发存储产业链关注",
+        "published_at": "2026-12-01",
+        "publisher": "搜狐号",
+        "source_type": "公众号",
+        "url": "https://www.sohu.com/a/1108681856_120111001",
+        "grade": "C",
+        "summary": "搜狐号转引闪德资讯，据供应链消息显示，英伟达RTX Pro 5500面向中国市场的部分订单出现取消情况，引发存储产业链密切关注。",
+        "impact": "订单取消可能导致部分存储芯片厂商的出货规划调整，进而影响GDDR7的短期供需格局和报价。",
+        "watch": "核实订单取消的具体规模及涉及的存储芯片供应商。",
+        "grade_label": "待核实线索",
+        "corroboration": [],
+        "claims": [
+          {
+            "text": "英伟达RTX Pro 5500面向中国市场的部分订单出现取消情况",
+            "status": "无出处",
+            "ref": ""
+          }
+        ],
+        "price_cny": null,
+        "scope": "5500",
+        "tier": "快讯",
+        "checked_at": "2026-12-05",
+        "age_days": 4
+      },
       {
         "id": "news-20261201-330021",
         "title": "英伟达RTX PRO 5500成香饽饽！上海公司豪掷4.3亿元：一次采购5000张",
@@ -2013,6 +2083,28 @@
         "tier": "快讯",
         "checked_at": "2026-12-05",
         "age_days": 4
+      },
+      {
+        "id": "nvidia-20261130-compliance-programs",
+        "title": "英伟达宣布扩大国家安全与出口管制合规项目",
+        "published_at": "2026-11-30",
+        "publisher": "英伟达官方新闻稿",
+        "source_type": "官方",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+        "grade": "B",
+        "summary": "英伟达11月30日宣布：要求非美国的neocloud服务商使用Fleet Intelligence核验硬件身份与位置，该工具已覆盖超过10万颗数据中心GPU；继续做客户现场发货后核查；全球落实商务部远程访问新规；新设向CEO和董事会汇报的首席合规官。新闻稿未给出生效日期和处罚。",
+        "impact": "推断：出货审查收紧，分销商和服务器厂向大陆买家转售5500时的尽调要求可能变严，影响交付节奏；原文未提5500。",
+        "watch": "合规新规是否波及工作站卡渠道",
+        "grade_label": "单一可信来源",
+        "corroboration": [
+          "https://interestingengineering.com/culture/nvidia-expands-export-controls-gpu-tracking"
+        ],
+        "claims": [],
+        "price_cny": null,
+        "scope": "context",
+        "tier": "核实",
+        "checked_at": "2026-12-03",
+        "age_days": 5
       },
       {
         "id": "finance-20261126-f726c6",
@@ -2266,99 +2358,6 @@
         "tier": "核实",
         "checked_at": "2026-11-18",
         "age_days": 18
-      },
-      {
-        "id": "forbes-20261116-bis-remote-access",
-        "title": "美国商务部发布远程访问规则：中国企业使用海外数据中心需许可",
-        "published_at": "2026-11-16",
-        "publisher": "福布斯（Forbes）",
-        "source_type": "主流媒体",
-        "url": "https://www.forbes.com/sites/zacharyfolk/2026/11/16/us-closes-loophole-that-allowed-china-to-remotely-access-nvidia-chips/",
-        "grade": "B",
-        "summary": "据多家媒体报道，美国商务部工业与安全局11月16日发布临时最终规则：为总部在中国等受限地区的公司提供超过12 million aggregate TPP算力的数据中心需要许可，现有运营商有90天申请；对新加坡、马来西亚、泰国、印尼和巴西的先进芯片出口另需许可。",
-        "impact": "推断：中国买家靠海外租算力补缺口的路径收窄，5500的大陆本地交付和现货价格更受关注；规则是否覆盖5500需看正文。",
-        "watch": "联邦公报正文与生效日；是否涉及5500",
-        "grade_label": "单一可信来源",
-        "corroboration": [
-          "https://thenextweb.com/news/us-remote-access-ai-chips-rule-china-singapore-malaysia",
-          "https://fortune.com/2026/11/16/new-commerce-rule-nvidia-chip-singapore-malaysia-china/"
-        ],
-        "claims": [],
-        "price_cny": null,
-        "scope": "context",
-        "tier": "核实",
-        "checked_at": "2026-11-16",
-        "age_days": 19
-      },
-      {
-        "id": "digitimes-20261113-malaysia-megaspeed",
-        "title": "DigiTimes：马来西亚调查英伟达GPU可能转口中国，涉Megaspeed关联方",
-        "published_at": "2026-11-13",
-        "publisher": "DigiTimes",
-        "source_type": "行业媒体",
-        "url": "https://www.digitimes.com/news/a20261113VL220/data-nvidia-gpu-ai-chip-investigation.html",
-        "grade": "B",
-        "summary": "DigiTimes 报道，马来西亚正在调查英伟达GPU是否经当地转口到中国，并针对与 Megaspeed 有关联的数据中心收紧审查。此前美国商务部和新加坡警方已对 Megaspeed 展开调查，Megaspeed 与英伟达均否认违规。",
-        "impact": "推断：东南亚转口与远程租用渠道审查收紧，中国买家更依赖境内到货的5500，大陆询价压力可能上升。",
-        "watch": "马来西亚是否发布具体措施",
-        "grade_label": "单一可信来源",
-        "corroboration": [
-          "https://www.streetinsider.com/Reuters/US+senator+seeks+Commerce+Department+investigation+into+Singapore-based+Megaspeed/25449176.html"
-        ],
-        "claims": [],
-        "price_cny": null,
-        "scope": "context",
-        "tier": "核实",
-        "checked_at": "2026-11-15",
-        "age_days": 22
-      },
-      {
-        "id": "nvidia-20261112-huang-resigns",
-        "title": "英伟达公告：黄仁勋辞去CEO及董事职务，CFO克雷斯任临时CEO",
-        "published_at": "2026-11-12",
-        "publisher": "NVIDIA 公告 / SEC 8-K",
-        "source_type": "官方",
-        "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
-        "grade": "A",
-        "summary": "英伟达在11月12日公告中称，黄仁勋辞去总裁、首席执行官和董事会成员职务，即刻生效。CFO科莱特·克雷斯在继续担任CFO的同时出任临时CEO，直至任命正式继任者。董事会启动永久CEO遴选，将考虑内部和外部人选，并任命哈维·琼斯为首任董事会主席。",
-        "impact": "推断：领导层空缺加上美国国会和商务部的对华收紧动向，5500的产能分配和审批节奏更难预判，大陆报价偏向上行。",
-        "watch": "11月18日财报会上对中国和产能的口径",
-        "grade_label": "多方印证",
-        "corroboration": [
-          "https://www.cnbc.com/2026/11/13/nvidia-jensen-huang-washington-congress.html"
-        ],
-        "claims": [],
-        "price_cny": null,
-        "scope": "context",
-        "tier": "核实",
-        "checked_at": "2026-11-14",
-        "age_days": 23
-      },
-      {
-        "id": "sohu-20261112-488c90",
-        "title": "杭州园林子公司拟采购3万片RTX PRO 5500 GPU",
-        "published_at": "2026-11-12",
-        "publisher": "搜狐号",
-        "source_type": "公众号",
-        "url": "https://www.sohu.com/a/1100664032_121010226",
-        "grade": "C",
-        "summary": "杭州园林控股子公司杭微天算11月11日公告，与云尖信息、华鲲振宇签署合同，拟合计采购3万片NVIDIA RTX PRO 5500 BLACKWELL GPU，具体数量以实际交付为准。",
-        "impact": "3万张的采购意向可能推高短期渠道需求，但公告提示交付存在较大不确定性，实际到货量可能低于预期。",
-        "watch": "核实3万张订单的最终交付进度及是否计入已收录的大厂订单总量。",
-        "grade_label": "待核实线索",
-        "corroboration": [],
-        "claims": [
-          {
-            "text": "拟合计采购3万片NVIDIA RTX PRO 5500 BLACKWELL GPU",
-            "status": "无出处",
-            "ref": ""
-          }
-        ],
-        "price_cny": null,
-        "scope": "5500",
-        "tier": "快讯",
-        "checked_at": "2026-11-14",
-        "age_days": 23
       }
     ],
     "leads": [
@@ -2444,6 +2443,15 @@
         "snippet": "12月3日 CNBC 报道，题为 Nvidia China chip access rules reshape AI market，正文未读取。"
       },
       {
+        "title": "Jensen Huang 12月3日出席参议院银行委员会出口管制听证",
+        "publisher": "RealClearPolitics",
+        "source_type": "其他",
+        "url": "https://www.realclearpolitics.com/technology/video/watch-live-nvidia-ceo-jensen-huang-testifies-before-senate-banking-committee-on-us-export-controls-2026-12-03",
+        "published_at": "2026-12-03",
+        "found_via": "WebSearch",
+        "snippet": "听证主题：Protecting America's AI Advantage: Oversight of U.S. Export Controls；证词内容未见报道。"
+      },
+      {
         "title": "4.3亿元！上海公司采购5000张英伟达GPU",
         "publisher": "新浪财经",
         "source_type": "行业媒体",
@@ -2451,6 +2459,15 @@
         "published_at": "2026-12-01",
         "found_via": "Bing 新闻",
         "snippet": "近日，上海SaaS与AI营销服务商微盟集团宣布，其全资子公司微盟智算分别与上海IT供应链服务商英迈电子、上海AI算力服务商赋欣科技签署GPU采购协议，合计采购5000张英伟达RTX PRO 5500 Blackwell GPU产品，总采购金额约4.305亿元人民币。"
+      },
+      {
+        "title": "CNBC：AI新云被告知若算力租给中国公司，将无法购买英伟达芯片",
+        "publisher": "CNBC",
+        "source_type": "主流媒体",
+        "url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
+        "published_at": "2026-11-26",
+        "found_via": "云端条目未通过复核",
+        "snippet": "CNBC援引知情人士称，英伟达告知购买GPU的新云厂商，若将所租用GPU中超过50%的算力提供给中国企业使用，英伟达将不会向这些客户出售芯片。知情人士称，自11月16日出台限制中国企业租用英伟达先进芯片访问权的新规以来，市场上出现了数量异常庞大的英伟达GPU。"
       },
       {
         "title": "RTX Pro 5500中国订单变量 三星、SK海力士GDDR7商机蒙尘",
@@ -2517,21 +2534,23 @@
       }
     ],
     "rejected": [],
-    "updated_at": "2026-12-05T17:16:44+08:00",
+    "updated_at": "2026-12-05T17:20:07+08:00",
     "agent": "actions-sweep+cloud-routine",
     "sweep": {
       "date": "2026-12-05",
-      "candidates": 5,
-      "read": 5,
+      "candidates": 3,
+      "read": 3,
       "added": [
-        "news-20261201-330021"
+        "sohu-20261201-e0b063"
       ],
       "corroborated": 0,
       "model": "@cf/zai-org/glm-4.7-flash",
       "notes": [
-        "未通过核对 https://cj.sina.com.cn/articles/view/6517029999/18471fc6f00101j4hm：摘要出现原文没有的数字",
-        "无关：https://www.sohu.com/a/1110403191_122986144",
-        "无关：https://www.sohu.com/a/1108681856_120111001"
+        "云端条目未通过复核 https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html：原文没有这些数字",
+        "云端条目未通过复核 https://news.qq.com/rain/a/20261106A05F7K00：原文没有这些数字",
+        "云端条目未通过复核 https://tech.ifeng.com/c/8xndamV9bOh：不是网页正文",
+        "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
+        "无关：https://www.sohu.com/a/1110403191_122986144"
       ]
     },
     "mentions": [
@@ -2668,15 +2687,20 @@
     },
     "take": {
       "date": "2026-12-05",
-      "text": "过去72小时没有新的5500报价、订单或到货消息。现在等两个节点：样品卡与最早交付窗口（11月30日前后），以及首批数千颗到货（12月31日截止）。大陆报价暂按已有区间，到货前以期货价看待。"
+      "text": "微盟11月26日公告两份采购合同，折合每张约8.6万-8.65万元，是首组公开的大陆合同价，落在8.5万-9万元基准内。路透称腾讯、阿里、字节正把部分2027年英伟达预算转向国产芯片；下一个节点是年底前首批数千颗到货。"
     }
   },
   "digest": {
-    "headline": "今日 1 条新报价或新动态",
+    "headline": "今日 2 条新报价或新动态",
     "items": [
       {
         "tag": "海外零售",
         "text": "德国 B2B OEM 版 €13,940.36（不含增值税） → €13,963.75（不含增值税）"
+      },
+      {
+        "tag": "情报",
+        "text": "[B 单一可信来源] The Information：中国公司考虑把5500集群用于AI训练作为备选（韩国中央日报转述The Information）",
+        "url": "https://www.koreajoongangdaily.com/business/chinese-ai-firms-build-makeshift-clusters-from-nvidia-desktop-chips/13004590"
       },
       {
         "tag": "补录",
@@ -2691,8 +2715,13 @@
         "text": "人民币汇率中间价（美元）6.7088→6.705；含税折算 路透订单价 -49 元，彭博单价下限 -47 元，法国零售 PNY 盒装版 -1,575 元，英国零售 OEM 版 -1,177 元，法国零售 PNY OEM 版 -1,747 元"
       },
       {
+        "tag": "相关",
+        "text": "[B 单一可信来源] 路透：腾讯、阿里、字节将部分2027年英伟达预算转向国产芯片（路透社（Yahoo Finance转载））",
+        "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html"
+      },
+      {
         "tag": "线索",
-        "text": "10 条未核实线索，如：中国企业订购逾千万块英伟达GPU 韩国半导体业有望受益（www.ajudaily.com）",
+        "text": "12 条未核实线索，如：中国企业订购逾千万块英伟达GPU 韩国半导体业有望受益（www.ajudaily.com）",
         "url": "https://www.ajudaily.com/view/20261203081757166"
       }
     ],
