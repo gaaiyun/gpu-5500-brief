@@ -119,7 +119,7 @@ async function load(){
   $('run-state').textContent=stale?'更新超过36小时，请检查运行记录':`下次计划 ${nextRun()} · 渠道 ${state.channel_status==='ok'?'采集成功':'沿用上次记录'}`;
   const template=market.template||{};
   if(template.synthetic){$('template-badge').textContent='模板存档 · 不计涨跌';$('template-warning').hidden=false;$('template-warning').textContent=`这条曲线${template.reasons.join('，')}。它的日涨跌不代表行情，只保留作存档。`;}
-  $('min-ask').textContent=yuan(market.min_ask);$('max-bid').textContent=yuan(market.max_bid);$('activity').textContent=`${number(p.activity)} 张`;
+  $('min-ask').textContent=yuan(market.min_ask);$('max-bid').textContent=market.max_bid?yuan(market.max_bid):'暂无求购';$('activity').textContent=`${number(p.activity)} 张`;
   $('range-prices').textContent=`${(stats.period_high/10000).toFixed(2)} / ${(stats.period_low/10000).toFixed(2)} 万`;
   $('min-ask-terms').textContent=market.delivery||'交期未标明';
   $('delivery-note').textContent=`${yuan(market.min_ask)} 为${market.condition||'未标明货况'}，交期 ${market.delivery||'未标明'}；原报价 ${market.quote_date||'未标明'}。图中柱形为平台挂牌活跃度。数据采集 ${time(market.collected_at)}。`;

@@ -56,6 +56,26 @@ class MarketTests(unittest.TestCase):
         result=daily_brief({"forecast":{"scenarios":[{"id":"base","low":85000,"high":90000}]}},market,previous)
         self.assertEqual([c["field"] for c in result["channel_changes"]],["min_ask"])
 
+    def test_no_bid_and_unrecorded_curve_are_read_not_rejected(self):
+        # The API from 11-24: highest bid "--", a flat curve the platform marks isRecorded false.
+        p=payload();item=p["data"][0];item["currentMaxDemand"]="--"
+        item["chartData"]=[dict(r,avgPrice=86000,avgSupplyPrice=86000,avgDemandPrice=86000,high=86000,low=86000,volume=0,isRecorded=False) for r in item["chartData"]]
+        market=parse_channel(p,"2026-10-25T20:00:00+08:00")
+        self.assertIsNone(market["max_bid"])
+        self.assertEqual(market["min_ask"],86000)
+        template=channel_template(market,None)
+        self.assertTrue(template["synthetic"])
+        self.assertTrue(template["unrecorded"])
+        self.assertIn("未记录",template["reasons"][-1])
+
+    def test_bid_above_ask_is_kept(self):
+        p=payload();last=p["data"][0]["chartData"][-1]
+        last.update(avgSupplyPrice=68000,avgDemandPrice=71400,high=71400,low=68000)
+        market=parse_channel(p,"2026-10-25T20:00:00+08:00")
+        self.assertEqual((market["latest"]["ask"],market["latest"]["bid"]),(68000,71400))
+        p["data"][0]["chartData"][0].update(high=1,low=2)
+        with self.assertRaises(ValueError):parse_channel(p,"2026-10-25T20:00:00+08:00")
+
     def test_supply_brief_counts_down_to_the_next_delivery(self):
         from datetime import date
         market=parse_channel(payload(),"2026-10-25T20:00:00+08:00")
