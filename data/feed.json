@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T17:20:07+08:00",
+  "updated_at": "2026-12-05T17:26:42+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -38,8 +38,7 @@
         "https://www.trendforce.com/news/2026/12/02/news-tencent-alibaba-bytedance-reportedly-shift-2027-nvidia-budgets-toward-domestic-ai-chips-as-u-s-curbs-tighten/"
       ],
       "claims": [],
-      "checked_at": "2026-12-03",
-      "ci_checked": "2026-12-05"
+      "checked_at": "2026-12-03"
     },
     {
       "id": "theinformation-20261202-5500-cluster-training",
@@ -57,8 +56,7 @@
         "https://www.techmeme.com/261202/p28"
       ],
       "claims": [],
-      "checked_at": "2026-12-03",
-      "ci_checked": "2026-12-05"
+      "checked_at": "2026-12-03"
     },
     {
       "id": "sohu-20261201-e0b063",
@@ -125,8 +123,7 @@
         "https://interestingengineering.com/culture/nvidia-expands-export-controls-gpu-tracking"
       ],
       "claims": [],
-      "checked_at": "2026-12-03",
-      "ci_checked": "2026-12-05"
+      "checked_at": "2026-12-03"
     },
     {
       "id": "finance-20261126-f726c6",
@@ -415,6 +412,16 @@
     }
   ],
   "leads": [
+    {
+      "title": "中企狂扫一千万颗阉割版显卡，黑市价被炒到天上",
+      "publisher": "搜狐号",
+      "source_type": "公众号",
+      "url": "https://www.sohu.com/a/1110403191_122986144",
+      "published_at": "2026-12-04",
+      "found_via": "Bing 新闻",
+      "snippet": "美国科技媒体The Information在12月2日披露了一组令人咋舌的数据：中国企业已经向英伟达下单超过1000万颗“RTX Pro 5500”专业显卡。这个数字不仅惊人，甚至显得有些荒诞，因为它几乎是英伟达未来一到两年该款产品总产能600万颗的近两倍。这种“订单远超产能”的极端供需失衡，直接把这款性能被大幅削弱的",
+      "seen_at": "2026-12-05"
+    },
     {
       "title": "中国企业订购逾千万块英伟达GPU 韩国半导体业有望受益",
       "publisher": "www.ajudaily.com",
@@ -736,19 +743,17 @@
   },
   "sweep": {
     "date": "2026-12-05",
-    "candidates": 3,
-    "read": 3,
-    "added": [
-      "sohu-20261201-e0b063"
-    ],
+    "candidates": 2,
+    "read": 2,
+    "added": [],
     "corroborated": 0,
     "model": "@cf/zai-org/glm-4.7-flash",
     "notes": [
       "云端条目未通过复核 https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html：原文没有这些数字",
       "云端条目未通过复核 https://news.qq.com/rain/a/20261106A05F7K00：原文没有这些数字",
       "云端条目未通过复核 https://tech.ifeng.com/c/8xndamV9bOh：不是网页正文",
-      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
-      "无关：https://www.sohu.com/a/1110403191_122986144"
+      "GDELT \"RTX PRO 5500\" 失败：HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=12)",
+      "未通过核对 https://www.sohu.com/a/1110403191_122986144：摘要出现原文没有的数字"
     ]
   }
 }
