@@ -25,6 +25,51 @@ def draft(**kw):
     base.update(kw);return base
 
 
+class FilingTests(unittest.TestCase):
+    """cninfo watcher: contract titles rarely name the card (天阳 10-13, 游族 11-04), so the PDF body decides."""
+    PAYLOAD={"announcements":[
+        {"secCode":"002174","secName":"游族网络","announcementTitle":"关于签署<em>日常经营</em>重大合同的公告","announcementTime":1793721600000,"adjunctUrl":"finalpage/2026-11-04/1.PDF"},
+        {"secCode":"301106","secName":"骏成科技","announcementTitle":"关于签订重大采购合同的公告","announcementTime":1794911400000,"adjunctUrl":"finalpage/2026-11-17/2.PDF"},
+        {"secCode":"002174","secName":"游族网络","announcementTitle":"律师事务所关于2026年第二次临时股东会法律意见书","announcementTime":1794240000000,"adjunctUrl":"finalpage/2026-11-10/3.PDF"}]}
+    BODIES={"1.PDF":"本次采购GPU产品受供应链、行业供需、海外技术管制等因素制约，存在设备分批交付延期、产品性能不达标的风险。游族信息于近日与A公司签署了《销售合同》，游族信息向A公司采购型号为PRO5500(PCIe)的GPU产品，协议总金额为人民币422,500万元（含税，订单价格可能会因原厂或上级供应商调整而发生变动）。",
+            "2.PDF":"公司与供应商Z签订了采购合同，采购GPU卡，货物清单9000张GPU卡，合同总金额暂定为人民币76,544.10万元。"}
+
+    def setUp(self):
+        self.fetched=[]
+        def fetch(url):
+            self.fetched.append(url)
+            if "fulltextSearch" in url:
+                import json
+                return json.dumps(self.PAYLOAD).encode(),url,"application/json"
+            return b"%PDF-"+self.BODIES[url.rsplit("/",1)[1]].encode(),url,"application/pdf"
+        self.old=(sweep.fetch,sweep.pdf_text)
+        sweep.fetch=fetch
+        sweep.pdf_text=lambda body,pages=10:body[5:].decode()
+    def tearDown(self):
+        sweep.fetch,sweep.pdf_text=self.old
+
+    def test_search_rows_are_cleaned_and_dated_in_beijing(self):
+        rows=sweep.parse_cninfo(self.PAYLOAD)
+        self.assertEqual(rows[0]["title"],"游族网络：关于签署日常经营重大合同的公告")
+        self.assertEqual(rows[0]["url"],"https://static.cninfo.com.cn/finalpage/2026-11-04/1.PDF")
+        self.assertEqual(rows[0]["published_at"],date(2026,11,4))
+
+    def test_the_pdf_decides_between_lead_and_background(self):
+        product,context=sweep.filings(date(2026,11,18))
+        self.assertEqual([r["title"] for r in product],["游族网络：关于签署日常经营重大合同的公告"])
+        self.assertEqual(product[0]["found_via"],"巨潮公告")
+        self.assertIn("PRO5500",product[0]["snippet"])
+        self.assertEqual([r["title"] for r in context],["骏成科技：关于签订重大采购合同的公告"])
+        self.assertFalse(any(u.endswith("3.PDF") for u in self.fetched))
+
+    def test_a_filing_pdf_can_be_read_and_checked(self):
+        text,_,published=sweep.read_article("https://static.cninfo.com.cn/finalpage/2026-11-04/1.PDF",limit=3500)
+        self.assertIn("422,500",text)
+        self.assertIsNone(published)
+        with self.assertRaises(ValueError):
+            sweep.read_article("https://static.cninfo.com.cn/finalpage/2026-11-17/2.PDF")
+
+
 class DiscoveryTests(unittest.TestCase):
     def test_classify_by_domain(self):
         self.assertEqual(sweep.classify("https://www.reuters.com/x")[1],"主流媒体")
@@ -191,6 +236,15 @@ class RepostTests(unittest.TestCase):
         self.assertIsNone(sweep.repost_of({"source_type":"公众号","title":"订单","summary":"总订单超过800万张"},EVENTS))
         self.assertIsNone(sweep.repost_of({"source_type":"行业媒体","title":"工信部批准采购","summary":"已获批准"},EVENTS))
 
+    def test_rounded_figures_with_every_claim_citing_one_report_is_a_repost(self):
+        url=next(e["url"] for e in EVENTS.values() if e.get("url"))
+        key=next(k for k,e in EVENTS.items() if e.get("url")==url)
+        post={"source_type":"公众号","title":"豪掷4.3亿元","summary":"总金额约4.3亿元，采购5000张",
+              "claims":[{"text":"4.3亿","status":"有出处","ref":url},{"text":"5000张","status":"有出处","ref":url}]}
+        self.assertEqual(sweep.repost_of(post,EVENTS),key)
+        post["claims"][1]={"text":"渠道说法","status":"无出处"}
+        self.assertIsNone(sweep.repost_of(post,EVENTS))
+
 
 class SweepTests(unittest.TestCase):
     def setUp(self):
@@ -240,6 +294,17 @@ class MergeTests(unittest.TestCase):
         merged=sweep.merge_feeds({"items":[self.item()]},{"items":[self.item(summary="云端更新",checked_at="2026-10-27"),self.item(id="bad",url="http://x")]})
         items,_=sweep.finalize(merged["items"],[],TODAY)
         self.assertEqual([i["summary"] for i in items],["云端更新"])
+
+    def test_one_entry_per_event_even_after_the_union_merge(self):
+        main=self.item(id="wm",url="https://s/wm",corroboration=["https://s/roll"],checked_at="2026-10-27")
+        roll=self.item(id="roll",url="https://s/roll")
+        mutual=self.item(id="x",url="https://s/x",corroboration=["https://s/y"]),self.item(id="y",url="https://s/y",corroboration=["https://s/x"])
+        retold=self.item(id="qq",url="https://q/1",grade="C",source_type="公众号",
+                         claims=[{"text":"采购5000张","status":"有出处","ref":"https://s/wm"},{"text":"4.3亿","status":"有出处","ref":"https://s/wm"}])
+        own=dict(retold,id="own",url="https://q/2",claims=[{"text":"渠道说法","status":"无出处"}])
+        merged=sweep.merge_feeds({"items":[main,*mutual]},{"items":[roll,retold,own]})
+        items,_=sweep.finalize(merged["items"],[],TODAY)
+        self.assertEqual(sorted(i["id"] for i in items),["own","wm","x"])
 
     def test_leads_expire_and_dated_repost_replaces_undated(self):
         lead=lambda title,pub,seen="2026-10-27":{"title":title,"publisher":"号","source_type":"公众号","url":"https://weixin.sogou.com/weixin?q="+title,

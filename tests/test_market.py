@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from market import parse_channel, daily_brief, channel_template
+from market import parse_channel, daily_brief, channel_template, channel_record
 
 
 def payload():
@@ -56,6 +56,26 @@ class MarketTests(unittest.TestCase):
         result=daily_brief({"forecast":{"scenarios":[{"id":"base","low":85000,"high":90000}]}},market,previous)
         self.assertEqual([c["field"] for c in result["channel_changes"]],["min_ask"])
 
+    def test_no_bid_and_unrecorded_curve_are_read_not_rejected(self):
+        # The API from 11-24: highest bid "--", a flat curve the platform marks isRecorded false.
+        p=payload();item=p["data"][0];item["currentMaxDemand"]="--"
+        item["chartData"]=[dict(r,avgPrice=86000,avgSupplyPrice=86000,avgDemandPrice=86000,high=86000,low=86000,volume=0,isRecorded=False) for r in item["chartData"]]
+        market=parse_channel(p,"2026-10-25T20:00:00+08:00")
+        self.assertIsNone(market["max_bid"])
+        self.assertEqual(market["min_ask"],86000)
+        template=channel_template(market,None)
+        self.assertTrue(template["synthetic"])
+        self.assertTrue(template["unrecorded"])
+        self.assertIn("未记录",template["reasons"][-1])
+
+    def test_bid_above_ask_is_kept(self):
+        p=payload();last=p["data"][0]["chartData"][-1]
+        last.update(avgSupplyPrice=68000,avgDemandPrice=71400,high=71400,low=68000)
+        market=parse_channel(p,"2026-10-25T20:00:00+08:00")
+        self.assertEqual((market["latest"]["ask"],market["latest"]["bid"]),(68000,71400))
+        p["data"][0]["chartData"][0].update(high=1,low=2)
+        with self.assertRaises(ValueError):parse_channel(p,"2026-10-25T20:00:00+08:00")
+
     def test_supply_brief_counts_down_to_the_next_delivery(self):
         from datetime import date
         market=parse_channel(payload(),"2026-10-25T20:00:00+08:00")
@@ -69,6 +89,35 @@ class MarketTests(unittest.TestCase):
         later={i["title"]:i["text"] for i in daily_brief(evidence,market,None,today=date(2027,1,5))["items"]}
         self.assertIn("首批数千颗年底前（节点已过，待核实到货）",later["供应与交付"])
         self.assertIn("第二批数万颗约 2027 年 2 月（还有 54 天）",later["供应与交付"])
+
+    def test_record_keeps_each_date_as_first_published(self):
+        # The platform republishes its 14 points under shifted dates; the page's long curve keeps what it showed first.
+        point=lambda d,v:{"date":d,"mid":v,"ask":v,"bid":v,"high":v,"low":v,"activity":0}
+        states=[{"date":"2026-10-26","channel":{"series":[point("2026-10-25",95),point("2026-10-26",96)]}},
+                {"date":"2026-10-25","channel":{"series":[point("2026-10-24",90),point("2026-10-25",91)]}},
+                {"date":"2026-10-27","channel":None}]
+        record=channel_record(states)
+        self.assertEqual([(r["date"],r["mid"],r["collected"]) for r in record],
+                         [("2026-10-24",90,"2026-10-25"),("2026-10-25",91,"2026-10-25"),("2026-10-26",96,"2026-10-26")])
+
+    def test_rate_limited_headline_feed_is_retried(self):
+        # 12-05: four Google News queries leave at once and the fourth gets 429.
+        import requests, update
+        calls, waits = [], []
+        def fetch(url):
+            calls.append(url)
+            if len(calls) == 1:
+                response = requests.Response(); response.status_code = 429
+                raise requests.HTTPError("429 Client Error: Too Many Requests", response=response)
+            return b"<rss><channel></channel></rss>", url, "application/rss+xml"
+        old = update.fetch; update.fetch = fetch
+        try:
+            result = update.collect_feed(("major", '"RTX PRO 5500"'), "2026-12-05T17:31:24+08:00", pause=waits.append)
+        finally:
+            update.fetch = old
+        self.assertEqual(result["status"], "ok")
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(len(waits), 1)
 
     def test_failure_keeps_original_collection_time(self):
         import update

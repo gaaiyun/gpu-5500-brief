@@ -42,11 +42,13 @@ class ResearchTests(unittest.TestCase):
         c.update(min_ask=87500,quote_date="2026-10-20",delivery="2个月（约60天）",condition="2个月期货 / 预订")
         c["stats"]["fixed_offset_points"]=9
         text=report_markdown(evidence,state)
-        self.assertIn("87,500",text)
+        # Other sources may legitimately quote 86,000 (Weimob's 11-26 purchase did), so check the channel's own lines only.
+        self.assertIn("| 宽泛采销最低挂价 | 87,500 |",text)
         self.assertIn("2026-10-20",text)
         self.assertIn("约60天",text)
         self.assertIn("9/14",text)
-        self.assertNotIn("86,000",text)
+        self.assertNotIn("| 宽泛采销最低挂价 | 86,000",text)
+        self.assertNotIn("86,000 元的原始条目",text)
         self.assertNotIn("9 月 22 日",text)
         self.assertNotIn("约90天",text)
 
@@ -97,8 +99,10 @@ class ResearchTests(unittest.TestCase):
         state=with_board(evidence,state)
         state["intelligence"]={"items":fact_briefs(evidence,state)}
         self.assertEqual(len(pick_items(state,BRIEF_ITEMS)),BRIEF_ITEMS)
-        self.assertEqual(pick_items(state,BRIEF_ITEMS)[0]["source_id"],"bloomberg")
-        state["feed"]={"items":[{"id":"a","url":evidence["sources"][0]["url"],"age_days":0},{"id":"b","url":"https://example.com/b","age_days":0}]}
+        dates=[x["date"] for x in pick_items(state,BRIEF_ITEMS)]
+        self.assertEqual(dates,sorted(dates,reverse=True))
+        listed=state["intelligence"]["items"][1]["url"]
+        state["feed"]={"items":[{"id":"a","url":listed,"age_days":0},{"id":"b","url":"https://example.com/b","age_days":0}]}
         self.assertEqual([x["id"] for x in extra_feed(state,7)],["b"])
 
     def test_board_texts_drop_platform_daily_move(self):

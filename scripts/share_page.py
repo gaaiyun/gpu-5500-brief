@@ -127,12 +127,15 @@ def page_html(state):
 <meta property="og:title" content="{escape(title)}"><meta property="og:description" content="{escape(summary)}">
 <meta property="og:image" content="{escape(image_url(day))}">
 <style>
-:root{{--bg:#f3f5f8;--card:#fff;--ink:#111827;--text:#374151;--muted:#6b7280;--link:#2563eb;--line:#e5e7eb}}
-@media (prefers-color-scheme:dark){{:root{{--bg:#0f172a;--card:#111827;--ink:#f3f4f6;--text:#d1d5db;--muted:#9ca3af;--link:#60a5fa;--line:#1f2937}}}}
-body{{margin:0;background:var(--bg);color:var(--text);font:17px/1.75 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}}
-main{{max-width:760px;margin:0 auto;padding:16px;background:var(--card);min-height:100vh;box-sizing:border-box}}
-h1{{color:var(--ink);font-size:24px;line-height:1.35;margin:4px 0 12px}} h3{{color:var(--ink);font-size:20px;margin:24px 0 6px;padding-top:14px;border-top:1px solid var(--line)}}
-p{{margin:10px 0;overflow-wrap:anywhere}} a{{color:var(--link)}} img{{border-radius:10px;display:block}}
+@font-face{{font-family:NSC;src:url(../assets/serif-sc.woff2) format("woff2");font-weight:600;font-display:swap}}
+:root{{color-scheme:light dark;--bg:#F4F6F9;--ink:#10151C;--text:#2A313C;--muted:#5F6876;--link:#1F6AA5;--line:#DCE1E9}}
+@media (prefers-color-scheme:dark){{:root{{--bg:#0F1318;--ink:#E8EBF0;--text:#C9CED6;--muted:#8E96A3;--link:#5AA6D2;--line:#272C35}}}}
+body{{margin:0;background:var(--bg);color:var(--text);font:17px/1.8 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}}
+main{{max-width:720px;margin:0 auto;padding:22px 18px 48px;box-sizing:border-box}}
+h1,h3{{color:var(--ink);font-family:NSC,"Noto Serif SC","Songti SC",serif;font-weight:600}}
+h1{{font-size:25px;line-height:1.35;margin:0 0 14px;padding-bottom:12px;border-bottom:1px solid var(--ink)}}
+h3{{font-size:19px;margin:26px 0 6px;padding-top:14px;border-top:1px solid var(--line)}}
+p{{margin:10px 0;overflow-wrap:anywhere}} a{{color:var(--link);text-underline-offset:3px}} img{{display:block;border:1px solid var(--line)}}
 </style></head>
 <body><main><h1>{escape(title)}</h1>
 {body_html(state, image=f"{day}.png")}

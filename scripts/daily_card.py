@@ -187,7 +187,7 @@ def render(evidence, state, output):
         kpis = kpis[:4]
     else:
         kpis = [("卖方均价", yuan(p["ask"]), f"日 {stats['day_pct']:+.2f}%  周 {stats['week_pct']:+.2f}%", ASK, UP if stats["day_pct"] >= 0 else DOWN),
-                ("买方均价", yuan(p["bid"]), f"求购最高 {yuan(market['max_bid'])}", BID, MUTED),
+                ("买方均价", yuan(p["bid"]), f"求购最高 {yuan(market['max_bid'])}" if market.get("max_bid") else "暂无求购", BID, MUTED),
                 ("买卖差", yuan(stats["spread"]), f"占中间值 {stats['spread_pct']:.2f}%", INK, MUTED),
                 ("最低挂价", yuan(market["min_ask"]), f"交期 {market.get('delivery') or '未标明'}", INK, AMBER)]
     kh = 176

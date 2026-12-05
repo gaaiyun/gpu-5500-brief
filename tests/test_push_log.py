@@ -64,6 +64,31 @@ class ReportTimeTests(unittest.TestCase):
             finally:
                 push_log.PATH=saved
 
+    def test_old_data_is_never_sent_as_todays_report(self):
+        from datetime import datetime
+        with tempfile.TemporaryDirectory() as folder:
+            saved=push_log.PATH
+            push_log.PATH=Path(folder)/"push_log.json"
+            try:
+                morning=datetime(2026,12,5,7,5,tzinfo=push_log.TZ)
+                self.assertEqual(push_log.status("pushplus",morning,"2026-11-27"),"stale")
+                self.assertEqual(push_log.status("pushplus",morning,""),"stale")
+                self.assertEqual(push_log.status("pushplus",morning,"2026-12-05"),"due")
+            finally:
+                push_log.PATH=saved
+
+
+class OwnerAlertTests(unittest.TestCase):
+    def test_alerts_once_when_the_pipeline_breaks(self):
+        import owner_alert
+        runs=[{"id":9,"conclusion":None},{"id":8,"conclusion":"cancelled"},{"id":7,"conclusion":"failure"},{"id":6,"conclusion":"success"}]
+        self.assertEqual(owner_alert.previous_conclusion(runs,9),"failure")
+        self.assertFalse(owner_alert.should_alert("failure"))
+        self.assertEqual(owner_alert.previous_conclusion(runs[3:],9),"success")
+        self.assertTrue(owner_alert.should_alert("success"))
+        self.assertTrue(owner_alert.should_alert(None))
+        self.assertIn("/actions/runs/9",owner_alert.message("o/r",9))
+
 
 class ForcedPushTests(unittest.TestCase):
     def test_forced_push_replaces_the_days_report(self):

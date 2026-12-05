@@ -19,9 +19,13 @@
 ```bash
 git fetch origin
 git checkout claude/intel-feed 2>/dev/null || git checkout -b claude/intel-feed origin/main
+cp data/feed.json /tmp/own_feed.json
+own_at=$(python3 -c "import json;print(json.load(open('/tmp/own_feed.json',encoding='utf-8')).get('updated_at',''))" 2>/dev/null)
+main_at=$(git show origin/main:data/feed.json | python3 -c "import json,sys;print(json.load(sys.stdin).get('updated_at',''))")
 git merge --no-edit -X theirs origin/main
-# main 上的 feed.json 已合并前一天的云端结果和 CI 检索结果，是最新全集，从它开始改。
-git checkout origin/main -- data/feed.json
+# main 上的 feed.json 平时已合并前一天的云端结果和 CI 检索结果，是最新全集，从它开始改。
+# 主站停更时（main 的比本分支上一份还旧）保留本分支的文件，否则前几天的结果会丢（11-27 至 12-05 出过这事）。
+if [ "$main_at" \> "$own_at" ]; then git checkout origin/main -- data/feed.json; else cp /tmp/own_feed.json data/feed.json; echo "主站停更，沿用本分支 feed.json"; fi
 python3 -m pip install -q requests beautifulsoup4 2>/dev/null   # 第 6 步的检查要用
 ```
 

@@ -19,6 +19,13 @@ def number(value, name, allow_zero=False):
     return int(n) if n.is_integer() else n
 
 
+def optional_number(value, name):
+    """The platform writes "--" when nobody is bidding (seen from 11-24); that is a missing value, not a broken feed."""
+    if value is None or (isinstance(value, str) and value.strip() in ("", "--", "-")):
+        return None
+    return number(value, name)
+
+
 def normalize_product(item):
     rows = []
     seen = set()
@@ -36,7 +43,8 @@ def normalize_product(item):
     if not rows:
         raise ValueError("目标型号没有日序列")
     for row in rows:
-        if row["ask"] < row["bid"] or row["high"] < row["low"]:
+        # A bid above the ask is a real crossed quote (6000D on 12-05: ask 68,000, bid 71,400), not corrupt data.
+        if row["high"] < row["low"]:
             raise ValueError("渠道字段大小关系异常")
     last = rows[-1]
     previous = rows[-2] if len(rows) > 1 else last
@@ -47,7 +55,7 @@ def normalize_product(item):
     return {"name": item["name"], "model": item.get("model", ""), "unit": item.get("unit", "张"),
             "series": rows, "latest": last,
             "min_ask": number(item["currentMinSupply"], "min_ask"),
-            "max_bid": number(item["currentMaxDemand"], "max_bid"),
+            "max_bid": optional_number(item.get("currentMaxDemand"), "max_bid"),
             "quote_date": attrs.get("最新报价日期"), "delivery": attrs.get("期货交期", "未标明"),
             "condition": attrs.get("货况说明", "未标明"),
             "stats": {"spread": last["ask"] - last["bid"],
@@ -56,7 +64,9 @@ def normalize_product(item):
                       "day_pct": (last["mid"] / previous["mid"]-1)*100,
                       "week_pct": (last["mid"] / week_ago["mid"]-1)*100,
                       "period_high": max(p["high"] for p in rows), "period_low": min(p["low"] for p in rows),
-                      "fixed_offset_points": fixed, "point_count": len(rows), "activity_cycle": recurring}}
+                      "fixed_offset_points": fixed, "point_count": len(rows), "activity_cycle": recurring,
+                      # Points the platform itself marks as not recorded (flat price, zero volume) are filler.
+                      "unrecorded_points": sum(p.get("isRecorded") is False for p in item.get("chartData", []))}}
 
 
 def parse_channel(payload, checked_at):
@@ -120,7 +130,11 @@ def channel_template(market, previous):
         reasons.append("卖均、买均恰为中间值×1.015、×0.985")
     if stats.get("activity_cycle"):
         reasons.append("挂牌活跃度按固定步长循环")
-    return {"synthetic": redated or formula, "redated": redated, "formula": formula, "reasons": reasons}
+    unrecorded = stats.get("unrecorded_points", 0) == stats["point_count"] > 0
+    if unrecorded:
+        reasons.append(f"{stats['point_count']} 个日点平台都标为未记录，价格持平、成交量为 0")
+    return {"synthetic": redated or formula or unrecorded, "redated": redated, "formula": formula,
+            "unrecorded": unrecorded, "reasons": reasons}
 
 
 def supply_text(supply, today):
@@ -181,3 +195,13 @@ def daily_brief(evidence, market, previous, board=None, today=None):
                 change["delta"] = after - before
             changes.append(change)
     return {"items":items, "channel_changes":changes}
+
+
+def channel_record(states):
+    """Every date the platform has shown, across the archived collections, as it was first published. The platform
+    republishes its 14 points under shifted dates, so a later copy of a date is not a new reading. Nothing is filled in."""
+    record = {}
+    for day in sorted((s for s in states if (s.get("channel") or {}).get("series")), key=lambda s: s["date"]):
+        for point in day["channel"]["series"]:
+            record.setdefault(point["date"], dict(point, collected=day["date"]))
+    return [record[d] for d in sorted(record)]

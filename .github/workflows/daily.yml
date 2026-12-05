@@ -31,6 +31,7 @@ permissions:
   pages: write
   id-token: write
   issues: read
+  actions: read
 
 concurrency:
   group: gpu-5500-pages
@@ -43,7 +44,7 @@ jobs:
     timeout-minutes: 20
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.first_deploy.outputs.page_url || steps.retry_deploy.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
@@ -51,6 +52,11 @@ jobs:
           # Queued runs start from the newest main, not the commit that triggered them.
           ref: main
           fetch-depth: 0
+      - name: Git identity
+        # Set before anything can fail: the push-record steps commit too, and without this they died on every failed run.
+        run: |
+          git config user.name 'gaaiyun'
+          git config user.email 'gaaiyun@users.noreply.github.com'
       - name: Python
         uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
@@ -86,8 +92,6 @@ jobs:
         run: python scripts/update.py
       - name: Preserve daily collection records
         run: |
-          git config user.name 'gaaiyun'
-          git config user.email 'gaaiyun@users.noreply.github.com'
           bash scripts/publish_data.sh 'chore(情报): 更新来源状态与每日预测复核' data/state.json data/history data/feed.json data/reading_room.json
       - name: Build website and report
         run: python scripts/build.py
@@ -98,8 +102,22 @@ jobs:
         with:
           path: dist
       - name: Publish
-        id: deployment
+        id: first_deploy
+        # Pages sometimes answers "Deployment failed, try again later" (12-05); one retry before calling the run failed.
+        continue-on-error: true
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+      - name: Wait before retrying Pages
+        if: steps.first_deploy.outcome == 'failure'
+        run: sleep 60
+      - name: Publish (retry)
+        id: retry_deploy
+        if: steps.first_deploy.outcome == 'failure'
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+      - name: Confirm the site is published
+        # The steps below key off this id: pushes go out only after the site really updated.
+        id: deployment
+        run: |
+          [ "${{ steps.first_deploy.outcome }}" = success ] || [ "${{ steps.retry_deploy.outcome }}" = success ]
       - name: Push daily image to DingTalk
         # Code pushes only republish the site. Scheduled runs and their backups send once a day; a manual notify run always sends.
         if: github.event_name == 'schedule' || inputs.scheduled || inputs.notify
@@ -115,8 +133,9 @@ jobs:
           python scripts/notify_dingtalk.py
           python scripts/push_log.py record dingtalk
       - name: Push daily report to WeChat (PushPlus)
-        # Runs even when the DingTalk push failed, so one channel outage does not silence the other.
-        if: (github.event_name == 'schedule' || inputs.scheduled || inputs.notify) && !cancelled()
+        # Runs even when the DingTalk push failed, so one channel outage does not silence the other, but only after this
+        # run republished the site: from 11-27 to 12-05 a failing test left the 11-27 report in place and it went out 24 times.
+        if: (github.event_name == 'schedule' || inputs.scheduled || inputs.notify) && !cancelled() && steps.deployment.outcome == 'success'
         env:
           PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
           PUSHPLUS_TOPIC: ${{ vars.PUSHPLUS_TOPIC }}
@@ -130,7 +149,7 @@ jobs:
           python scripts/push_log.py record pushplus
       - name: Record today's pushes
         # A backup run then retries only the channel that failed.
-        if: (github.event_name == 'schedule' || inputs.scheduled || inputs.notify) && !cancelled()
+        if: (github.event_name == 'schedule' || inputs.scheduled || inputs.notify) && !cancelled() && steps.deployment.outcome == 'success'
         run: |
           [ -f data/push_log.json ] || exit 0
           paths="data/push_log.json"; [ -d data/reported ] && paths="$paths data/reported"
@@ -138,7 +157,7 @@ jobs:
       - name: Flash alert for new quotes
         # Patrols, quote-form filings and data pushes. Counted from the report the group last received, so the next
         # morning report still lists the change; at most two a day, none at night or before the morning report.
-        if: (github.event_name == 'schedule' || github.event_name == 'issues' || github.event_name == 'push' || inputs.scheduled) && !inputs.notify && !cancelled()
+        if: (github.event_name == 'schedule' || github.event_name == 'issues' || github.event_name == 'push' || inputs.scheduled) && !inputs.notify && !cancelled() && steps.deployment.outcome == 'success'
         env:
           DINGTALK_WEBHOOK: ${{ secrets.DINGTALK_WEBHOOK }}
           DINGTALK_SECRET: ${{ secrets.DINGTALK_SECRET }}
@@ -148,6 +167,14 @@ jobs:
           python scripts/alerts.py || echo "::warning::价格快讯没有送达，变化会进明早晨报"
           paths="data/push_log.json"; [ -d data/reported ] && paths="$paths data/reported"
           bash scripts/publish_data.sh 'chore(推送): 记录价格快讯' $paths
+      - name: Tell the owner the site stopped updating
+        # Only when the site was not republished, only to the PushPlus token holder (no group topic), and only on the
+        # first failure after a good run, so a broken pipeline sends one message instead of one per patrol.
+        if: failure() && steps.deployment.outcome != 'success'
+        env:
+          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/owner_alert.py || echo "::warning::失败提醒没有送达"
       - name: Fail visibly after publishing outage state
         if: steps.collect.outcome == 'failure'
         run: |
