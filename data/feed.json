@@ -81,33 +81,6 @@
       "found_via": "Bing 新闻"
     },
     {
-      "id": "news-20261201-330021",
-      "title": "英伟达RTX PRO 5500成香饽饽！上海公司豪掷4.3亿元：一次采购5000张",
-      "published_at": "2026-12-01",
-      "publisher": "腾讯新闻",
-      "source_type": "公众号",
-      "url": "https://news.qq.com/rain/a/20261201A06SXS00",
-      "grade": "C",
-      "summary": "快科技12月1日消息，微盟集团11月26日发布公告，全资子公司微盟智算分别与英迈电子、上海赋欣签署GPU采购协议，合计采购5000张英伟达RTX PRO 5500 Blackwell GPU，总金额约4.305亿元。",
-      "impact": "微盟集团通过双供应商采购分散风险，5000张卡的采购将直接转化为底层算力基础设施，提升其算力服务收入潜力。",
-      "watch": "核实5000张卡的交付进度及后续算力服务收入转化情况。",
-      "corroboration": [],
-      "claims": [
-        {
-          "text": "微盟智算向英迈电子采购4000张，金额约3.44亿元；向上海赋欣采购1000张，金额8650万元。",
-          "status": "有出处",
-          "ref": "https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml"
-        },
-        {
-          "text": "微盟智算合计采购5000张英伟达RTX PRO 5500 Blackwell GPU，总金额约4.305亿元。",
-          "status": "有出处",
-          "ref": "https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml"
-        }
-      ],
-      "checked_at": "2026-12-05",
-      "found_via": "Bing 新闻"
-    },
-    {
       "id": "nvidia-20261130-compliance-programs",
       "title": "英伟达宣布扩大国家安全与出口管制合规项目",
       "published_at": "2026-11-30",
@@ -126,38 +99,6 @@
       "checked_at": "2026-12-03"
     },
     {
-      "id": "finance-20261126-f726c6",
-      "title": "新浪财经：微盟拟采购约5000张RTX PRO 5500 Blackwell GPU，总金额约4.3亿元",
-      "published_at": "2026-11-26",
-      "publisher": "新浪财经",
-      "source_type": "行业媒体",
-      "url": "https://finance.sina.com.cn/roll/2026-11-26/doc-inkaatuz3570278.shtml",
-      "grade": "B",
-      "summary": "新浪财经报道，微盟集团全资附属公司微盟智算与英迈电子、上海赋欣签署GPU算力设备采购协议，采购及部署约5000张NVIDIA RTX PRO 5500 Blackwell GPU，协议总金额约为4.3亿元。",
-      "impact": "微盟的采购计划进一步验证了RTX PRO 5500 Blackwell在AI推理和多模态应用场景中的市场需求，并增加了该卡的实际采购量。",
-      "watch": "核实微盟采购的GPU具体型号是否确认为RTX PRO 5500 Blackwell。",
-      "corroboration": [],
-      "claims": [],
-      "checked_at": "2026-11-27",
-      "found_via": "Bing 新闻"
-    },
-    {
-      "id": "finance-20261126-9e7b38",
-      "title": "新浪财经：微盟集团拟采购约5000张GPU建设自有算力集群",
-      "published_at": "2026-11-26",
-      "publisher": "新浪财经",
-      "source_type": "行业媒体",
-      "url": "https://finance.sina.com.cn/stock/estate/integration/2026-11-26/doc-inkaaawz8979126.shtml",
-      "grade": "B",
-      "summary": "新浪财经观点网讯报道，微盟集团计划加大人工智能算力基础设施投入，拟采购及部署约5000张NVIDIA RTX PRO 5500 Blackwell GPU，建设自有GPU算力集群。",
-      "impact": "微盟的采购计划进一步验证了RTX PRO 5500 Blackwell在AI推理和多模态应用场景中的市场需求，并增加了该卡的实际采购量。",
-      "watch": "核实微盟采购的GPU具体型号是否确认为RTX PRO 5500 Blackwell。",
-      "corroboration": [],
-      "claims": [],
-      "checked_at": "2026-11-27",
-      "found_via": "Bing 新闻"
-    },
-    {
       "id": "finance-20261126-53baf3",
       "title": "微盟集团斥资4.3亿元采购5000张RTX PRO 5500",
       "published_at": "2026-11-26",
@@ -168,9 +109,12 @@
       "summary": "微盟集团子公司微盟智算与英迈电子、上海赋欣签订采购协议，合计采购5000张RTX PRO 5500 Blackwell GPU，总金额4.305亿元；向英迈电子采购4000张，金额3.44亿元，折合每张约8.6万元；向上海赋欣采购1000张，金额8650万元，折合每张8.65万元。",
       "impact": "新的大客户采购订单落地，进一步验证了RTX PRO 5500在B端市场的需求热度，单卡价格区间与此前报道基本吻合。",
       "watch": "核实英迈电子与上海赋欣的供货能力及交付进度。",
-      "corroboration": [],
+      "corroboration": [
+        "https://finance.sina.com.cn/roll/2026-11-26/doc-inkaatuz3570278.shtml",
+        "https://finance.sina.com.cn/stock/estate/integration/2026-11-26/doc-inkaaawz8979126.shtml"
+      ],
       "claims": [],
-      "checked_at": "2026-11-27",
+      "checked_at": "2026-12-05",
       "found_via": "Bing 新闻",
       "price_cny": [
         86000,

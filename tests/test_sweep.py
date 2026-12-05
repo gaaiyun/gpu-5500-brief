@@ -191,6 +191,15 @@ class RepostTests(unittest.TestCase):
         self.assertIsNone(sweep.repost_of({"source_type":"公众号","title":"订单","summary":"总订单超过800万张"},EVENTS))
         self.assertIsNone(sweep.repost_of({"source_type":"行业媒体","title":"工信部批准采购","summary":"已获批准"},EVENTS))
 
+    def test_rounded_figures_with_every_claim_citing_one_report_is_a_repost(self):
+        url=next(e["url"] for e in EVENTS.values() if e.get("url"))
+        key=next(k for k,e in EVENTS.items() if e.get("url")==url)
+        post={"source_type":"公众号","title":"豪掷4.3亿元","summary":"总金额约4.3亿元，采购5000张",
+              "claims":[{"text":"4.3亿","status":"有出处","ref":url},{"text":"5000张","status":"有出处","ref":url}]}
+        self.assertEqual(sweep.repost_of(post,EVENTS),key)
+        post["claims"][1]={"text":"渠道说法","status":"无出处"}
+        self.assertIsNone(sweep.repost_of(post,EVENTS))
+
 
 class SweepTests(unittest.TestCase):
     def setUp(self):
@@ -240,6 +249,17 @@ class MergeTests(unittest.TestCase):
         merged=sweep.merge_feeds({"items":[self.item()]},{"items":[self.item(summary="云端更新",checked_at="2026-10-27"),self.item(id="bad",url="http://x")]})
         items,_=sweep.finalize(merged["items"],[],TODAY)
         self.assertEqual([i["summary"] for i in items],["云端更新"])
+
+    def test_one_entry_per_event_even_after_the_union_merge(self):
+        main=self.item(id="wm",url="https://s/wm",corroboration=["https://s/roll"],checked_at="2026-10-27")
+        roll=self.item(id="roll",url="https://s/roll")
+        mutual=self.item(id="x",url="https://s/x",corroboration=["https://s/y"]),self.item(id="y",url="https://s/y",corroboration=["https://s/x"])
+        retold=self.item(id="qq",url="https://q/1",grade="C",source_type="公众号",
+                         claims=[{"text":"采购5000张","status":"有出处","ref":"https://s/wm"},{"text":"4.3亿","status":"有出处","ref":"https://s/wm"}])
+        own=dict(retold,id="own",url="https://q/2",claims=[{"text":"渠道说法","status":"无出处"}])
+        merged=sweep.merge_feeds({"items":[main,*mutual]},{"items":[roll,retold,own]})
+        items,_=sweep.finalize(merged["items"],[],TODAY)
+        self.assertEqual(sorted(i["id"] for i in items),["own","wm","x"])
 
     def test_leads_expire_and_dated_repost_replaces_undated(self):
         lead=lambda title,pub,seen="2026-10-27":{"title":title,"publisher":"号","source_type":"公众号","url":"https://weixin.sogou.com/weixin?q="+title,

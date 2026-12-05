@@ -393,8 +393,16 @@ def matching_event(text, events):
 
 
 def repost_of(item, events):
-    """The cheap model misses reposts; an article whose figures all come from a known report adds nothing new, whoever carries it."""
-    return matching_event(f"{item['title']} {item['summary']}", events)
+    """The cheap model misses reposts; an article whose figures all come from a known report adds nothing new, whoever carries it.
+    Rounded figures ("4.3亿" for 4.305 亿) slip past that check, so a post whose every claim cites one known report counts too."""
+    match = matching_event(f"{item['title']} {item['summary']}", events)
+    if match:
+        return match
+    claims = item.get("claims") or []
+    refs = {c.get("ref") for c in claims}
+    if claims and len(refs) == 1 and all(c.get("status") == "有出处" for c in claims):
+        return next((k for k, e in events.items() if e.get("url") in refs), None)
+    return None
 
 
 def readable(text, events):
@@ -602,6 +610,9 @@ def sweep(feed, evidence, today, endpoint=None, token=None):
                         notes.append(f"重复报道 {target}：{candidate['url']}")
                     else:
                         items.append(item)
+                        # Later candidates in this same run must see it, or three copies of one story all get in.
+                        events[item["id"]] = {"name": item["publisher"], "date": item["published_at"],
+                                              "text": item["summary"], "url": item["url"]}
                 except (ValueError, TypeError) as error:
                     notes.append(f"未通过核对 {candidate['url']}：{error}")
                     leads.append(lead(candidate, today))
@@ -633,6 +644,24 @@ def merge_feeds(base, cloud):
     return {"items": list(items.values()), "leads": list(leads.values())}
 
 
+def fold_duplicates(items):
+    """One entry per event. An article already listed as another entry's corroboration, or a self-media post whose every
+    claim cites one kept entry, is not an entry of its own. The cloud branch's union merge re-adds such copies, so this
+    runs on the merged list (Weimob's 11-26 purchase stood as three Sina items plus two reposts)."""
+    order = sorted(items, key=lambda i: (i.get("grade", "C"), -len(i.get("corroboration") or [])))
+    kept, cited = [], set()
+    for item in order:
+        claims = item.get("claims") or []
+        refs = {c.get("ref") for c in claims}
+        retold = (item.get("source_type") in QUICK_TYPES and claims and len(refs) == 1
+                  and all(c.get("status") == "有出处" for c in claims) and refs <= {k["url"] for k in kept})
+        if item["url"] in cited or retold:
+            continue
+        kept.append(item)
+        cited.update(item.get("corroboration") or [])
+    return kept
+
+
 def finalize(items, leads, today):
     kept = []
     for item in items:
@@ -641,7 +670,7 @@ def finalize(items, leads, today):
                 kept.append(item)
         except (ValueError, TypeError):
             continue
-    kept = sorted(kept, key=lambda x: x["published_at"], reverse=True)[:MAX_ITEMS_KEPT]
+    kept = sorted(fold_duplicates(kept), key=lambda x: x["published_at"], reverse=True)[:MAX_ITEMS_KEPT]
     urls, titles = {i["url"] for i in kept}, [i["title"] for i in kept]
     fresh = []
     # New leads come first, so a dated copy of a post replaces the undated one carried from earlier days.
