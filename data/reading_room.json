@@ -1,5 +1,20 @@
 [
  {
+  "url": "https://www.sohu.com/a/1110815674_100053070",
+  "title": "7天6板！常山北明股价大涨业绩仍亏损，紧急澄清：前三季度华为昇 ...",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-05",
+  "scope": "context",
+  "snippets": [
+   "当晚，常山北明发布公告称，公司股票于2026年12月3日、12月4日连续两个交易日收盘价格涨幅偏离值累计超过20%，根据《深圳证券交易所交易规则》，属于股票交易",
+   "截至目前，2026年第四季度尚未结束， 公司全年经营成果仍受第四季度订单执行与收入确认、成本费用归集等因素影响，存在不确定性。",
+   "公司根据项目需求采购华为昇腾服务器， 前三季度公司向华为采购昇腾服务器金额占公司采购总额的2.30%，相关业务规模较小，对公司业绩不构成重大影响。"
+  ],
+  "seen_at": "2026-12-06",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1110618574_128075",
   "title": "英伟达再度延迟10-Q：受控产品审查如何重塑AI芯片合规与算力供应链",
   "publisher": "搜狐号",
@@ -10,7 +25,7 @@
    "2026年12月4日，英伟达向美国证券交易委员会提交申请，再次延迟提交最新季度10-Q。",
    "英伟达延迟10-Q是一个信号，而不是终点。"
   ],
-  "seen_at": "2026-12-05",
+  "seen_at": "2026-12-06",
   "found_via": "Bing 新闻"
  },
  {
@@ -28,8 +43,24 @@
    "三、协议主要内容（一）协议主体甲方：广州市香江云瀚科技有限公司乙方：内蒙古云著智算产业园有限公司（二）协议主要内容1、业务内容：云著智算为香江云瀚提供数据中心资",
    "2、协议总金额：服务期限为5年，预计5年协议含税总金额约为人民币5.40亿元（依据协议服务期限、服务价格等要素测算，最终以实际结算为准）。"
   ],
-  "seen_at": "2026-12-05",
+  "seen_at": "2026-12-06",
   "found_via": "巨潮公告"
+ },
+ {
+  "url": "https://news.qq.com/rain/a/20261205A0C5I500",
+  "title": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-05",
+  "scope": "context",
+  "snippets": [
+   "据伯恩斯坦测算，DeepSeek在华为 昇腾950DT 上实现的单卡推理收入为每小时118元人民币，英伟达 GB200 为318元，前者约为后者的37%。",
+   "报告援引渠道调研称，中国的 HBM3E 价格较全球合约价有5倍溢价， GB200 机柜价格溢价达3倍，涨至约1200万美元一台。",
+   "在这一价格假设下， 即便利用率只有60%，DeepSeek在华为芯片上仍能实现79%的 毛利率 ， 回本周期 仅11.4个月。",
+   "支撑训练的是华为的 UB-Mesh网络架构 ，可将8192颗950DT连接成一个 SuperPoD ，算力达到英伟达 VR300 NVL72 的6.8倍。"
+  ],
+  "seen_at": "2026-12-06",
+  "found_via": "Bing 新闻"
  },
  {
   "url": "https://news.qq.com/rain/a/20261205A0536100",
@@ -89,7 +120,7 @@
    "2025年，美国要求英伟达专为中国市场设计的较低性能H20芯片出口必须取得许可。",
    "同年12月，特朗普宣布与中国国家主席习近平达成协议，允许英伟达向中国获准客户供应性能更高的H200芯片，但更先进的Blackwell系列及未来Rubin处理器不"
   ],
-  "seen_at": "2026-12-05",
+  "seen_at": "2026-12-06",
   "found_via": "Bing 新闻"
  },
  {
@@ -108,6 +139,24 @@
    "截至2026年12月4日收盘，英伟达股价近一个月累计下跌约30%，当日收盘跌幅接近8%，盘后再跌约4%。"
   ],
   "seen_at": "2026-12-05",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html",
+  "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-04",
+  "scope": "context",
+  "snippets": [
+   "Operations: CoreWeave reports all its US$9.9b revenue from Data Processing, with",
+   "Market Cap: US$29.0b",
+   "CoreWeave matters for this AI infrastructure screen because it owns and operates",
+   "Operations: Dell Technologies reports about US$122.4b from Infrastructure Soluti",
+   "Market Cap: US$227.1b",
+   "\"Enterprise and sovereign customers are engaging Dell Technologies with more tha"
+  ],
+  "seen_at": "2026-12-06",
   "found_via": "Bing 新闻"
  },
  {
@@ -285,7 +334,7 @@
    "英伟达已向合作伙伴打过招呼，最终可能只能满足所订数量的5%至10%。",
    "对中国客户来说，RTX PRO 5500有一个很实在的优势：合规，能买。"
   ],
-  "seen_at": "2026-12-05",
+  "seen_at": "2026-12-06",
   "found_via": "人工转入"
  }
 ]

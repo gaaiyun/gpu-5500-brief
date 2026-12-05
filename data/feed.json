@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:07:21+08:00",
+  "updated_at": "2026-12-06T03:15:40+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -552,7 +552,7 @@
       "published_at": "2026-11-26",
       "found_via": "云端条目未通过复核",
       "snippet": "CNBC援引知情人士称，英伟达告知购买GPU的新云厂商，若将所租用GPU中超过50%的算力提供给中国企业使用，英伟达将不会向这些客户出售芯片。知情人士称，自11月16日出台限制中国企业租用英伟达先进芯片访问权的新规以来，市场上出现了数量异常庞大的英伟达GPU。",
-      "seen_at": "2026-12-05"
+      "seen_at": "2026-12-06"
     },
     {
       "title": "RTX Pro 5500中国订单变量 三星、SK海力士GDDR7商机蒙尘",
@@ -636,10 +636,6 @@
     }
   ],
   "heat": {
-    "2026-11-05": {
-      "media": 13,
-      "wechat": 8
-    },
     "2026-11-06": {
       "media": 11,
       "wechat": 6
@@ -745,7 +741,7 @@
       "wechat": 0
     },
     "2026-12-04": {
-      "media": 5,
+      "media": 6,
       "wechat": 1
     }
   },
@@ -754,19 +750,18 @@
     "text": "微盟11月26日公告两份采购合同，折合每张约8.6万-8.65万元，是首组公开的大陆合同价，落在8.5万-9万元基准内。路透称腾讯、阿里、字节正把部分2027年英伟达预算转向国产芯片；下一个节点是年底前首批数千颗到货。"
   },
   "sweep": {
-    "date": "2026-12-05",
-    "candidates": 2,
-    "read": 2,
+    "date": "2026-12-06",
+    "candidates": 1,
+    "read": 0,
     "added": [],
     "corroborated": 0,
-    "model": "@cf/zai-org/glm-4.7-flash",
+    "model": null,
     "notes": [
       "云端条目未通过复核 https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html：原文没有这些数字",
       "云端条目未通过复核 https://news.qq.com/rain/a/20261106A05F7K00：原文没有这些数字",
       "云端条目未通过复核 https://tech.ifeng.com/c/8xndamV9bOh：不是网页正文",
-      "GDELT \"RTX PRO 5500\" 失败：HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=12)",
-      "重复报道 reuters：https://news.qq.com/rain/a/20261021A07X2300",
-      "重复报道 weimob：https://news.qq.com/rain/a/20261201A06SXS00"
+      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
+      "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }
 }
