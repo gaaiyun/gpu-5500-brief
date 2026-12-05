@@ -1,28 +1,38 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:47:14+08:00",
-  "agent": "actions-sweep+cloud-routine",
+  "updated_at": "2026-12-06T07:30:00+08:00",
+  "agent": "cloud-routine",
   "searched": [
-    "GDELT \"RTX PRO 5500\"",
-    "IT之家 RSS",
-    "快科技 RSS",
-    "雷峰网 RSS",
-    "钛媒体 RSS",
-    "TrendForce RSS",
-    "DIGITIMES RSS",
-    "Tom's Hardware RSS",
-    "TweakTown RSS",
-    "科技新报 RSS",
-    "INSIDE RSS",
-    "南华早报科技 RSS",
-    "CNBC 科技 RSS",
-    "Bing 新闻 \"RTX PRO 5500\" / \"RTX Pro 5500\" / 英伟达 RTX 5500 订单",
-    "Bing 相关动态",
-    "Google 新闻 \"RTX PRO 5500\" when:3d",
-    "搜狗微信 RTX PRO 5500 / RTX PRO 5500 报价 / RTX PRO 5500 到货",
-    "巨潮公告 GPU / 英伟达 / 算力 / 采购合同 / 日常经营合同 / 重大合同"
+    "RTX Pro 5500 China shipment allocation",
+    "RTX PRO 5500 大陆 现货 报价 配额",
+    "Nvidia China RTX Pro 5500 Reuters Bloomberg December",
+    "英伟达 出口管制 BIS 中国 12月 RTX PRO 审批",
+    "丽台 PNY RTX PRO 5500 交付 渠道",
+    "GDDR7 价格 供应 12月 三星 SK海力士",
+    "Seoul Economic Daily China orders 10 million desktop GPUs Nvidia",
+    "The Information Nvidia RTX Pro 5500 10 million orders China",
+    "RTX 5090 RTX PRO 6000 大陆 价格 12月 涨价",
+    "算力租赁 采购公告 RTX PRO 5500 上市公司 12月",
+    "Nvidia Huang Senate hearing export controls China chips December 2026",
+    "寒武纪 昇腾 价格 供应 12月 国产算力卡 涨价"
   ],
   "items": [
+    {
+      "id": "opb-20261203-huang-senate",
+      "title": "黄仁勋出席参议院银行委员会听证，首次公开承认芯片曾被走私入华",
+      "published_at": "2026-12-03",
+      "publisher": "OPB",
+      "source_type": "主流媒体",
+      "scope": "context",
+      "url": "https://www.opb.org/article/2026/12/03/four-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony/",
+      "grade": "B",
+      "summary": "12月3日参议院银行委员会听证会上，黄仁勋作为唯一证人，首次公开承认英伟达芯片曾被走私进入中国，同时称公司遵守出口管制，无法完全控制芯片在供应链中的流向。他介绍公司新设首席合规官等职位，董事会成立出口管制监督委员会。据知情人士，美国司法部已就可能的走私向英伟达发出传票。",
+      "impact": "推断：合规审查收紧会加大5500入境和灰色渠道到货的不确定性，已有取消订单的客户更可能观望。",
+      "watch": "美国对工作站卡是否出新限制",
+      "corroboration": [],
+      "claims": [],
+      "checked_at": "2026-12-06"
+    },
     {
       "id": "reuters-20261202-budget-shift",
       "title": "路透：腾讯、阿里、字节将部分2027年英伟达预算转向国产芯片",
@@ -54,7 +64,8 @@
       "impact": "推断：训练用途让5500需求不只是工作站，对高密度整机的需求落空，但单卡抢货逻辑不变；256卡服务器暂停意味着大陆买家只能拿PCIe单卡自行组装。",
       "watch": "256卡服务器是否确认暂停",
       "corroboration": [
-        "https://www.techmeme.com/261202/p28"
+        "https://www.techmeme.com/261202/p28",
+        "https://en.sedaily.com/world/2026/12/03/chinas-ai-firms-order-10-million-desktop-gpus-from-nvidia"
       ],
       "claims": [],
       "checked_at": "2026-12-03"
@@ -415,6 +426,33 @@
   ],
   "leads": [
     {
+      "title": "英伟达调查黄仁勋：利益冲突与出口管制风险如何传导至AI算力链",
+      "publisher": "腾讯新闻",
+      "source_type": "公众号",
+      "url": "https://news.qq.com/rain/a/20261205A064I500",
+      "published_at": "2026-12-04",
+      "found_via": "reading_room",
+      "snippet": "2026年12月4日，英伟达向美国证券交易委员会提交监管文件，宣布就首席执行官黄仁勋可能存在的利益冲突展开调查，并推迟一份关键季度财报。"
+    },
+    {
+      "title": "英伟达再度延迟10-Q：受控产品审查如何重塑AI芯片合规与算力供应链",
+      "publisher": "搜狐号",
+      "source_type": "公众号",
+      "url": "https://www.sohu.com/a/1110618574_128075",
+      "published_at": "2026-12-05",
+      "found_via": "reading_room",
+      "snippet": "2026年12月4日，英伟达向美国证券交易委员会提交申请，再次延迟提交最新季度10-Q。"
+    },
+    {
+      "title": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河",
+      "publisher": "腾讯新闻",
+      "source_type": "公众号",
+      "url": "https://news.qq.com/rain/a/20261205A0C5I500",
+      "published_at": "2026-12-05",
+      "found_via": "reading_room",
+      "snippet": "据伯恩斯坦测算，DeepSeek在华为昇腾950DT上实现的单卡推理收入为每小时118元人民币，英伟达GB200为318元，前者约为后者的37%。"
+    },
+    {
       "title": "中企狂扫一千万颗阉割版显卡，黑市价被炒到天上",
       "publisher": "搜狐号",
       "source_type": "公众号",
@@ -746,8 +784,8 @@
     }
   },
   "take": {
-    "date": "2026-12-05",
-    "text": "微盟11月26日公告两份采购合同，折合每张约8.6万-8.65万元，是首组公开的大陆合同价，落在8.5万-9万元基准内。路透称腾讯、阿里、字节正把部分2027年英伟达预算转向国产芯片；下一个节点是年底前首批数千颗到货。"
+    "date": "2026-12-06",
+    "text": "微盟公告的每张约8.6万-8.65万元仍是唯一公开合同价。黄仁勋12月3日在参议院承认芯片曾被走私，合规审查收紧，入境与到货的不确定性在加大；下一个节点是年底前首批数千颗到货。"
   },
   "sweep": {
     "date": "2026-12-06",
