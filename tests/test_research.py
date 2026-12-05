@@ -42,11 +42,13 @@ class ResearchTests(unittest.TestCase):
         c.update(min_ask=87500,quote_date="2026-10-20",delivery="2个月（约60天）",condition="2个月期货 / 预订")
         c["stats"]["fixed_offset_points"]=9
         text=report_markdown(evidence,state)
-        self.assertIn("87,500",text)
+        # Other sources may legitimately quote 86,000 (Weimob's 11-26 purchase did), so check the channel's own lines only.
+        self.assertIn("| 宽泛采销最低挂价 | 87,500 |",text)
         self.assertIn("2026-10-20",text)
         self.assertIn("约60天",text)
         self.assertIn("9/14",text)
-        self.assertNotIn("86,000",text)
+        self.assertNotIn("| 宽泛采销最低挂价 | 86,000",text)
+        self.assertNotIn("86,000 元的原始条目",text)
         self.assertNotIn("9 月 22 日",text)
         self.assertNotIn("约90天",text)
 

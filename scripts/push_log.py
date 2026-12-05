@@ -66,16 +66,29 @@ def record(channel):
     snapshot()
 
 
-def status(channel, now=None):
+def state_date():
+    try:
+        return json.loads(STATE.read_text(encoding="utf-8")).get("date")
+    except (OSError, ValueError, AttributeError):
+        return None
+
+
+def status(channel, now=None, data_date=None):
+    """sent / wait / stale / due. `stale` means the state was not collected today, so the report would repeat old data."""
+    now = now or datetime.now(TZ)
     if sent(channel):
         return "sent"
-    return "wait" if (now or datetime.now(TZ)).hour < REPORT_HOUR else "due"
+    if now.hour < REPORT_HOUR:
+        return "wait"
+    if data_date is not None and data_date != now.date().isoformat():
+        return "stale"
+    return "due"
 
 
 if __name__ == "__main__":
     action, channel = sys.argv[1], sys.argv[2]
     if action == "check":
-        print(status(channel))
+        print(status(channel, data_date=state_date() or ""))
     elif action == "record":
         record(channel)
     else:

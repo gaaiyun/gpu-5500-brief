@@ -7,3 +7,4 @@
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
 .feed-heading{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding:18px 21px 4px;border-top:1px solid var(--border);margin-top:4px}.feed-heading h3{font-size:13px;font-weight:600}@media(max-width:600px){.feed-heading{padding:14px 14px 2px}}.claims{list-style:none;margin:6px 0 0;padding:0;font-size:10.5px;line-height:1.8}.claims b{font-weight:600;margin-right:6px}.claim-ok b{color:var(--green)}.claim-calc b{color:var(--amber)}.claim-bad b{color:var(--red)}.claims a{color:var(--muted)}.board-strip>div:nth-child(2) strong{color:var(--text)}
 #evidence td:nth-child(3){white-space:nowrap}
+.stale-banner{margin:0 0 14px;padding:11px 16px;border:1px solid oklch(45% .09 18);border-radius:5px;background:oklch(24% .04 18);color:var(--red);font-size:12px;line-height:1.7}

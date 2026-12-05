@@ -112,7 +112,8 @@ async function load(){
   market=state.channel;if(!market)throw new Error('未取得渠道数据，请阅读报告或查看运行记录。');
   const p=market.latest,stats=market.stats;
   $('update-time').textContent=`本轮更新 ${time(state.checked_at)}`;
-  const stale=(Date.now()-new Date(state.checked_at))/3600000>36;
+  const ageHours=(Date.now()-new Date(state.checked_at))/3600000,stale=ageHours>36;
+  if(stale){const b=$('stale-banner');b.hidden=false;b.textContent=`数据停在 ${time(state.checked_at)}，已有 ${Math.floor(ageHours/24)} 天没有更新。下面的报价、情报和预测都是那时的内容，请以原始日期为准。`;}
   // Beijing times of the morning report and the daytime patrols, in minutes after midnight.
   const nextRun=()=>{const bj=new Date(Date.now()+8*3600000),now=bj.getUTCHours()*60+bj.getUTCMinutes(),slots=[420,450,550,670,790,910,1030,1150,1270];const s=slots.find(x=>x>now)??slots[0];return `${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;};
   $('run-state').textContent=stale?'更新超过36小时，请检查运行记录':`下次计划 ${nextRun()} · 渠道 ${state.channel_status==='ok'?'采集成功':'沿用上次记录'}`;
