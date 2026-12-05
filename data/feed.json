@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T18:02:22+08:00",
+  "updated_at": "2026-12-05T18:07:21+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -745,7 +745,7 @@
       "wechat": 0
     },
     "2026-12-04": {
-      "media": 4,
+      "media": 5,
       "wechat": 1
     }
   },
@@ -765,6 +765,7 @@
       "云端条目未通过复核 https://news.qq.com/rain/a/20261106A05F7K00：原文没有这些数字",
       "云端条目未通过复核 https://tech.ifeng.com/c/8xndamV9bOh：不是网页正文",
       "GDELT \"RTX PRO 5500\" 失败：HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=12)",
+      "重复报道 reuters：https://news.qq.com/rain/a/20261021A07X2300",
       "重复报道 weimob：https://news.qq.com/rain/a/20261201A06SXS00"
     ]
   }

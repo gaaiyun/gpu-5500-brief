@@ -168,6 +168,24 @@
   "found_via": "Bing 新闻"
  },
  {
+  "url": "https://news.qq.com/rain/a/20261202A0DKZF00",
+  "title": "DeepSeek披露，昇腾950DT推理性能约为B200四成",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-02",
+  "scope": "context",
+  "snippets": [
+   "在这个大背景下，华为 昇腾950DT 由于出货量大，被认为是最有可能填补英伟达空缺的国产AI芯片（报道详见《 美国芯片出口管制收紧，国产算力加速补位 》）。",
+   "技术文档显示竞品为 英伟达 B200",
+   "按DeepSeek的闲时价格折算，昇腾950DT每卡每小时收入17.6美元（约118元），竞品为47.5美元（约318元），前者约为后者的37%。",
+   "SM100是英伟达 CUDA体系 中的计算能力编号，对应 Blackwell架构 数据中心 GPU（图形处理器） ，产品包括B200和GB200。",
+   "但文档显示，其英伟达平台的Decode环节运行在64卡至128卡的 NVLink超节点 上，超出了8卡服务器的互联范围，因此至少Decode环节应使用了GB20",
+   "也就是说，在DeepSeek-V4.1-Flash的实际线上服务中，昇腾950DT的单卡推理效率约为英伟达SM100的三到四成。"
+  ],
+  "seen_at": "2026-12-05",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://news.qq.com/rain/a/20261202A09WKF00",
   "title": "DeepSeek披露华为昇腾实际运行数据：单卡每小时测算收入约118元 ...",
   "publisher": "腾讯新闻",
