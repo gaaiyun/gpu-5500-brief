@@ -215,6 +215,14 @@ class BoardTests(unittest.TestCase):
         self.assertIn("feed:a", ids)
         self.assertNotIn("feed:b", ids)
 
+    def test_feed_price_promoted_to_evidence_is_not_counted_twice(self):
+        smm = next(s["url"] for s in evidence()["sources"] if s["id"] == "smm")
+        feed = [{"id": "w", "grade": "B", "price_cny": [95000, 95000], "published_at": "2026-10-28", "publisher": "SMM",
+                 "url": smm, "title": "预售", "age_days": 1}]
+        ids = [r["id"] for r in self.board(feed=feed)["rows"]]
+        self.assertIn("smm_presale", ids)
+        self.assertNotIn("feed:w", ids)
+
     def test_no_rates_leaves_foreign_prices_unconverted(self):
         board = self.board(rates={"status": "failed", "rates": None, "error": "offline"})
         row = next(r for r in board["rows"] if r["id"] == "reuters_usd")

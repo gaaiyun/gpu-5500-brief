@@ -284,10 +284,14 @@ def build_board(evidence, market, fx, listings, feed_items, today, previous, quo
         low, high = p.get("value_cny", p.get("low_cny")), p.get("value_cny", p.get("high_cny"))
         rows.append(_row(p["id"], p["board"], "媒体报道", url, p["observed_at"], today,
                          money(low) if low == high else f"{money(low)}–{high:,}", low, high, note=p.get("board_note", "")))
-    # Feed prices only enter once the sweep traced them to the article and graded the source A or B.
+    # Feed prices only enter once the sweep traced them to the article and graded the source A or B. An article that has
+    # been promoted into the evidence file already has its own row there.
+    promoted = {s["url"] for s in evidence["sources"]}
     for item in feed_items:
         price = item.get("price_cny")
         if not price or item.get("grade") not in ("A", "B") or item.get("age_days", 99) > FEED_PRICE_MAX_AGE:
+            continue
+        if item.get("url") in promoted:
             continue
         rows.append(_row(f"feed:{item['id']}", item["publisher"], "媒体报道", item["url"], item["published_at"], today,
                          money(price[0]) if price[0] == price[1] else f"{money(price[0])}–{price[1]:,}", price[0], price[1],

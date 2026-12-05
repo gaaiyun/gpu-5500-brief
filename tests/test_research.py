@@ -99,8 +99,10 @@ class ResearchTests(unittest.TestCase):
         state=with_board(evidence,state)
         state["intelligence"]={"items":fact_briefs(evidence,state)}
         self.assertEqual(len(pick_items(state,BRIEF_ITEMS)),BRIEF_ITEMS)
-        self.assertEqual(pick_items(state,BRIEF_ITEMS)[0]["source_id"],"bloomberg")
-        state["feed"]={"items":[{"id":"a","url":evidence["sources"][0]["url"],"age_days":0},{"id":"b","url":"https://example.com/b","age_days":0}]}
+        dates=[x["date"] for x in pick_items(state,BRIEF_ITEMS)]
+        self.assertEqual(dates,sorted(dates,reverse=True))
+        listed=state["intelligence"]["items"][1]["url"]
+        state["feed"]={"items":[{"id":"a","url":listed,"age_days":0},{"id":"b","url":"https://example.com/b","age_days":0}]}
         self.assertEqual([x["id"] for x in extra_feed(state,7)],["b"])
 
     def test_board_texts_drop_platform_daily_move(self):
