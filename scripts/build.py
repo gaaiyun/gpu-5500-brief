@@ -97,6 +97,8 @@ def build():
     for file in (ROOT / "web").iterdir():
         if file.is_file():
             shutil.copy2(file, DIST / file.name)
+        elif file.is_dir():
+            shutil.copytree(file, DIST / file.name, dirs_exist_ok=True)
     shutil.copy2(ROOT / "data/evidence.json", DIST / "evidence.json")
     # Expose daily history without full article copies or private business data.
     history = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "data/history").glob("*.json"))]
