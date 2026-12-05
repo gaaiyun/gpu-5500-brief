@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T17:31:24+08:00",
+  "updated_at": "2026-12-05T17:36:44+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -350,8 +350,7 @@
         "https://www.techtimes.com/articles/330620/20261113/chinese-firms-rush-reserve-nvidia-chip-capacity-reported-us-rule-requires-local-host-licenses.htm",
         "https://qz.com/chinese-ai-firms-overseas-nvidia-capacity-crackdown-111226"
       ],
-      "checked_at": "2026-11-14",
-      "ci_checked": "2026-12-05"
+      "checked_at": "2026-11-14"
     },
     {
       "id": "sohu-20261112-488c90",
@@ -391,8 +390,7 @@
         "https://thehill.com/policy/technology/6210410-jeffries-backs-china-ai-chip-restrictions/",
         "https://thehill.com/policy/technology/6211351-chip-export-restrictions-momentum-nvidia-huang/"
       ],
-      "checked_at": "2026-11-11",
-      "ci_checked": "2026-12-05"
+      "checked_at": "2026-11-11"
     },
     {
       "id": "cnbc-20261110-huang-probe",
@@ -411,8 +409,7 @@
         "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261110-%E5%8D%B1%E9%99%A9%E7%9A%84%E5%85%B3%E7%B3%BB-%E8%8B%B1%E4%BC%9F%E8%BE%BEceo%E9%99%B7%E7%96%91%E4%BC%BC%E4%B8%AD%E5%9B%BD%E9%97%B4%E8%B0%8D%E4%BA%8B%E4%BB%B6%E9%9C%87%E8%8D%A1%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%A1%8C%E4%B8%9A"
       ],
       "claims": [],
-      "checked_at": "2026-11-11",
-      "ci_checked": "2026-12-05"
+      "checked_at": "2026-11-11"
     }
   ],
   "leads": [
@@ -765,8 +762,10 @@
     "notes": [
       "云端条目未通过复核 https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html：原文没有这些数字",
       "云端条目未通过复核 https://news.qq.com/rain/a/20261106A05F7K00：原文没有这些数字",
-      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
-      "未通过核对 https://news.qq.com/rain/a/20261201A06SXS00：影响判断出现资料中没有的数字"
+      "云端条目未通过复核 https://tech.ifeng.com/c/8xndamV9bOh：不是网页正文",
+      "GDELT \"RTX PRO 5500\" 失败：HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=12)",
+      "Google 新闻 \"RTX PRO 5500\" when:3d 失败：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20when%3A3d&hl=",
+      "重复报道 weimob：https://news.qq.com/rain/a/20261201A06SXS00"
     ]
   }
 }
