@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T17:12:57+08:00",
+  "updated_at": "2026-12-05T17:16:44+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -22,6 +22,33 @@
     "搜狗微信 RTX PRO 5500 / RTX PRO 5500 报价 / RTX PRO 5500 到货"
   ],
   "items": [
+    {
+      "id": "news-20261201-330021",
+      "title": "英伟达RTX PRO 5500成香饽饽！上海公司豪掷4.3亿元：一次采购5000张",
+      "published_at": "2026-12-01",
+      "publisher": "腾讯新闻",
+      "source_type": "公众号",
+      "url": "https://news.qq.com/rain/a/20261201A06SXS00",
+      "grade": "C",
+      "summary": "快科技12月1日消息，微盟集团11月26日发布公告，全资子公司微盟智算分别与英迈电子、上海赋欣签署GPU采购协议，合计采购5000张英伟达RTX PRO 5500 Blackwell GPU，总金额约4.305亿元。",
+      "impact": "微盟集团通过双供应商采购分散风险，5000张卡的采购将直接转化为底层算力基础设施，提升其算力服务收入潜力。",
+      "watch": "核实5000张卡的交付进度及后续算力服务收入转化情况。",
+      "corroboration": [],
+      "claims": [
+        {
+          "text": "微盟智算向英迈电子采购4000张，金额约3.44亿元；向上海赋欣采购1000张，金额8650万元。",
+          "status": "有出处",
+          "ref": "https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml"
+        },
+        {
+          "text": "微盟智算合计采购5000张英伟达RTX PRO 5500 Blackwell GPU，总金额约4.305亿元。",
+          "status": "有出处",
+          "ref": "https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml"
+        }
+      ],
+      "checked_at": "2026-12-05",
+      "found_via": "Bing 新闻"
+    },
     {
       "id": "finance-20261126-f726c6",
       "title": "新浪财经：微盟拟采购约5000张RTX PRO 5500 Blackwell GPU，总金额约4.3亿元",
@@ -65,9 +92,7 @@
       "summary": "微盟集团子公司微盟智算与英迈电子、上海赋欣签订采购协议，合计采购5000张RTX PRO 5500 Blackwell GPU，总金额4.305亿元；向英迈电子采购4000张，金额3.44亿元，折合每张约8.6万元；向上海赋欣采购1000张，金额8650万元，折合每张8.65万元。",
       "impact": "新的大客户采购订单落地，进一步验证了RTX PRO 5500在B端市场的需求热度，单卡价格区间与此前报道基本吻合。",
       "watch": "核实英迈电子与上海赋欣的供货能力及交付进度。",
-      "corroboration": [
-        "https://cj.sina.com.cn/articles/view/6517029999/18471fc6f00101j4hm"
-      ],
+      "corroboration": [],
       "claims": [],
       "checked_at": "2026-11-27",
       "found_via": "Bing 新闻",
@@ -402,43 +427,6 @@
       ],
       "checked_at": "2026-11-10",
       "found_via": "Bing 新闻"
-    },
-    {
-      "id": "news-20261106-420253",
-      "title": "RTX PRO 5500定价反超RTX PRO 6000：售价超12万元",
-      "published_at": "2026-11-06",
-      "publisher": "腾讯新闻",
-      "source_type": "公众号",
-      "url": "https://news.qq.com/rain/a/20261106A05F7K00",
-      "grade": "C",
-      "summary": "快科技11月6日消息，RTX PRO 5500 Blackwell在美国零售商SHI Government Solutions上架，PNY版本标价17999美元，折扣后约17408.63美元。该价格比RTX PRO 6000的16000美元官方标价还高出约1400美元。市场分析指出，中国市场的巨大需求是推高RTX PRO 5500价格的关键因素，中国企业总订单量据称已突破600万张。",
-      "impact": "美国零售端价格倒挂可能预示国内渠道溢价空间，加剧国内供需失衡。",
-      "watch": "核实该美国零售价是否为MSRP还是特定渠道溢价，以及国内对应渠道价格。",
-      "corroboration": [],
-      "claims": [
-        {
-          "text": "RTX PRO 5500在美国零售商SHI Government Solutions上架，PNY版本标价17999美元",
-          "status": "有出处",
-          "ref": "https://finance.sina.com.cn/tech/roll/2026-11-06/doc-inixuiyu8241405.shtml"
-        },
-        {
-          "text": "RTX PRO 5500折扣后约17408.63美元",
-          "status": "有出处",
-          "ref": "https://finance.sina.com.cn/tech/roll/2026-11-06/doc-inixuiyu8241405.shtml"
-        },
-        {
-          "text": "RTX PRO 5500价格比RTX PRO 6000的16000美元官方标价还高出约1400美元",
-          "status": "无出处",
-          "ref": ""
-        },
-        {
-          "text": "中国企业总订单量据称已突破600万张",
-          "status": "有出处",
-          "ref": "https://money.udn.com/money/story/5603/9856924"
-        }
-      ],
-      "checked_at": "2026-11-07",
-      "found_via": "Bing 新闻"
     }
   ],
   "leads": [
@@ -533,13 +521,13 @@
       "seen_at": "2026-12-05"
     },
     {
-      "title": "英伟达RTX PRO 5500成香饽饽！上海公司豪掷4.3亿元：一次采购5000张",
-      "publisher": "www.msn.com",
-      "source_type": "其他",
-      "url": "https://www.msn.com/zh-cn/%E6%8A%80%E6%9C%AF/%E7%A1%AC%E4%BB%B6%E5%92%8C%E8%AE%BE%E5%A4%87/%E8%8B%B1%E4%BC%9F%E8%BE%BErtx-pro-5500%E6%88%90%E9%A6%99%E9%A5%BD%E9%A5%BD-%E4%B8%8A%E6%B5%B7%E5%85%AC%E5%8F%B8%E8%B1%AA%E6%8E%B74-3%E4%BA%BF%E5%85%83-%E4%B8%80%E6%AC%A1%E9%87%87%E8%B4%AD5000%E5%BC%A0/ar-AA2iA6Ev",
+      "title": "4.3亿元！上海公司采购5000张英伟达GPU",
+      "publisher": "新浪财经",
+      "source_type": "行业媒体",
+      "url": "https://cj.sina.com.cn/articles/view/6517029999/18471fc6f00101j4hm",
       "published_at": "2026-12-01",
       "found_via": "Bing 新闻",
-      "snippet": "快科技12月1日消息，据报道，上海企业微盟集团正在大举布局AI算力基础设施，微盟集团11月26日发布公告，全资子公司微盟智算分别与英迈电子、上海赋欣签署GPU采购协议，合计采购5000张英伟达RTX PRO 5500 Blackwell GPU，总金额约4.305亿元。 具体来看，微盟智算向英迈电子采购4000张，金额",
+      "snippet": "近日，上海SaaS与AI营销服务商微盟集团宣布，其全资子公司微盟智算分别与上海IT供应链服务商英迈电子、上海AI算力服务商赋欣科技签署GPU采购协议，合计采购5000张英伟达RTX PRO 5500 Blackwell GPU产品，总采购金额约4.305亿元人民币。",
       "seen_at": "2026-12-05"
     },
     {
@@ -745,15 +733,15 @@
     "date": "2026-12-05",
     "candidates": 5,
     "read": 5,
-    "added": [],
-    "corroborated": 1,
+    "added": [
+      "news-20261201-330021"
+    ],
+    "corroborated": 0,
     "model": "@cf/zai-org/glm-4.7-flash",
     "notes": [
-      "重复报道 reuters：https://news.qq.com/rain/a/20261021A07X2300",
-      "重复报道 finance-20261126-53baf3：https://cj.sina.com.cn/articles/view/6517029999/18471fc6f00101j4hm",
+      "未通过核对 https://cj.sina.com.cn/articles/view/6517029999/18471fc6f00101j4hm：摘要出现原文没有的数字",
       "无关：https://www.sohu.com/a/1110403191_122986144",
-      "无关：https://www.sohu.com/a/1108681856_120111001",
-      "重复报道 finance-20261126-53baf3：https://news.qq.com/rain/a/20261201A06SXS00"
+      "无关：https://www.sohu.com/a/1108681856_120111001"
     ]
   }
 }
