@@ -7,6 +7,7 @@ import json
 import os
 import re
 import sys
+import time
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -114,7 +115,7 @@ def check_source(source, previous, checked_at):
                        "ask":market["latest"]["ask"],"bid":market["latest"]["bid"],
                        "note":"公开行情 API 已接入；平台参考口径"}
             fingerprint = market["data_sha256"]
-        elif source["id"] == "tansun":
+        elif source["url"].lower().endswith(".pdf"):
             if not body.startswith(b"%PDF-"):
                 raise ValueError("公告地址未返回 PDF")
             signals = {"note": "发行人公告 PDF 可访问；合同不等于到货"}
@@ -171,17 +172,24 @@ def parse_feed(content, feed_id, checked_at):
     return results
 
 
-def collect_feed(item, checked_at):
+def collect_feed(item, checked_at, pause=time.sleep):
     feed_id, query = item
     url = "https://news.google.com/rss/search?q=" + quote(query) + "&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
-    try:
-        body, _, _ = fetch(url)
-        entries = parse_feed(body, feed_id, checked_at)
-        return {"id": feed_id, "status": "ok", "checked_at": checked_at, "url": url,
-                "count": len(entries), "entries": entries}
-    except Exception as exc:
-        return {"id": feed_id, "status": "failed", "checked_at": checked_at, "url": url,
-                "error": str(exc)[:280], "entries": []}
+    for attempt in range(3):
+        try:
+            body, _, _ = fetch(url)
+            entries = parse_feed(body, feed_id, checked_at)
+            return {"id": feed_id, "status": "ok", "checked_at": checked_at, "url": url,
+                    "count": len(entries), "entries": entries}
+        except Exception as exc:
+            error = exc
+            # The queries leave together and Google throttles the last one (429) or briefly refuses all (503).
+            code = getattr(getattr(exc, "response", None), "status_code", None)
+            if code not in (429, 503) or attempt == 2:
+                break
+            pause(12 * (attempt + 1))
+    return {"id": feed_id, "status": "failed", "checked_at": checked_at, "url": url,
+            "error": str(error)[:280], "entries": []}
 
 
 MAJOR_MEDIA = re.compile(

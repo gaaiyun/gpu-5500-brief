@@ -195,3 +195,13 @@ def daily_brief(evidence, market, previous, board=None, today=None):
                 change["delta"] = after - before
             changes.append(change)
     return {"items":items, "channel_changes":changes}
+
+
+def channel_record(states):
+    """Every date the platform has shown, across the archived collections, as it was first published. The platform
+    republishes its 14 points under shifted dates, so a later copy of a date is not a new reading. Nothing is filled in."""
+    record = {}
+    for day in sorted((s for s in states if (s.get("channel") or {}).get("series")), key=lambda s: s["date"]):
+        for point in day["channel"]["series"]:
+            record.setdefault(point["date"], dict(point, collected=day["date"]))
+    return [record[d] for d in sorted(record)]

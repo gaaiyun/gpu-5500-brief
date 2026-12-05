@@ -17,6 +17,7 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, PageBreak
 
+from market import channel_record
 from research import report_markdown
 from daily_card import render as render_card
 from share_page import page_html as share_page
@@ -96,14 +97,17 @@ def build():
     for file in (ROOT / "web").iterdir():
         if file.is_file():
             shutil.copy2(file, DIST / file.name)
-    for name in ("evidence.json", "state.json"):
-        shutil.copy2(ROOT / "data" / name, DIST / name)
+    shutil.copy2(ROOT / "data/evidence.json", DIST / "evidence.json")
     # Expose daily history without full article copies or private business data.
-    history = sorted((ROOT / "data/history").glob("*.json"))
-    (DIST / "history.json").write_text(json.dumps([json.loads(p.read_text(encoding="utf-8")) for p in history], ensure_ascii=False), encoding="utf-8")
+    history = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "data/history").glob("*.json"))]
+    (DIST / "history.json").write_text(json.dumps(history, ensure_ascii=False), encoding="utf-8")
+    # The page draws the platform's whole archived curve, not only its latest 14 days.
+    record = channel_record(history + [state]) if state.get("channel") else []
+    public = dict(state, channel=dict(state["channel"], record=record)) if state.get("channel") else state
+    (DIST / "state.json").write_text(json.dumps(public, ensure_ascii=False), encoding="utf-8")
     # Every day's image stays published, so images in earlier group messages keep loading.
     (DIST / "daily").mkdir(exist_ok=True)
-    for day_state in [json.loads(p.read_text(encoding="utf-8")) for p in history] + [state]:
+    for day_state in history + [state]:
         if day_state.get("channel") and day_state.get("forecast_review"):
             render_card(evidence, day_state, DIST / "daily" / f"{day_state['date']}.png")
             (DIST / "daily" / f"{day_state['date']}.html").write_text(share_page(day_state), encoding="utf-8")
@@ -125,9 +129,9 @@ def build():
                                  "按当日汇率折算并加 13% 增值税，不是新报价", r["url"], r["note"]])
     if state.get("channel"):
         with (DIST / "channel-series.csv").open("w",encoding="utf-8-sig",newline="") as stream:
-            writer=csv.DictWriter(stream,fieldnames=["date","ask","bid","mid","high","low","activity"])
+            writer=csv.DictWriter(stream,fieldnames=["date","ask","bid","mid","high","low","activity","collected"],extrasaction="ignore")
             writer.writeheader()
-            writer.writerows(state["channel"]["series"])
+            writer.writerows(record)
     (DIST / ".nojekyll").touch()
     print("Built dist: website, report.pdf, report.md, evidence.csv, daily history")
 

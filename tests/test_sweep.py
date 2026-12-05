@@ -25,6 +25,51 @@ def draft(**kw):
     base.update(kw);return base
 
 
+class FilingTests(unittest.TestCase):
+    """cninfo watcher: contract titles rarely name the card (天阳 10-13, 游族 11-04), so the PDF body decides."""
+    PAYLOAD={"announcements":[
+        {"secCode":"002174","secName":"游族网络","announcementTitle":"关于签署<em>日常经营</em>重大合同的公告","announcementTime":1793721600000,"adjunctUrl":"finalpage/2026-11-04/1.PDF"},
+        {"secCode":"301106","secName":"骏成科技","announcementTitle":"关于签订重大采购合同的公告","announcementTime":1794911400000,"adjunctUrl":"finalpage/2026-11-17/2.PDF"},
+        {"secCode":"002174","secName":"游族网络","announcementTitle":"律师事务所关于2026年第二次临时股东会法律意见书","announcementTime":1794240000000,"adjunctUrl":"finalpage/2026-11-10/3.PDF"}]}
+    BODIES={"1.PDF":"本次采购GPU产品受供应链、行业供需、海外技术管制等因素制约，存在设备分批交付延期、产品性能不达标的风险。游族信息于近日与A公司签署了《销售合同》，游族信息向A公司采购型号为PRO5500(PCIe)的GPU产品，协议总金额为人民币422,500万元（含税，订单价格可能会因原厂或上级供应商调整而发生变动）。",
+            "2.PDF":"公司与供应商Z签订了采购合同，采购GPU卡，货物清单9000张GPU卡，合同总金额暂定为人民币76,544.10万元。"}
+
+    def setUp(self):
+        self.fetched=[]
+        def fetch(url):
+            self.fetched.append(url)
+            if "fulltextSearch" in url:
+                import json
+                return json.dumps(self.PAYLOAD).encode(),url,"application/json"
+            return b"%PDF-"+self.BODIES[url.rsplit("/",1)[1]].encode(),url,"application/pdf"
+        self.old=(sweep.fetch,sweep.pdf_text)
+        sweep.fetch=fetch
+        sweep.pdf_text=lambda body,pages=10:body[5:].decode()
+    def tearDown(self):
+        sweep.fetch,sweep.pdf_text=self.old
+
+    def test_search_rows_are_cleaned_and_dated_in_beijing(self):
+        rows=sweep.parse_cninfo(self.PAYLOAD)
+        self.assertEqual(rows[0]["title"],"游族网络：关于签署日常经营重大合同的公告")
+        self.assertEqual(rows[0]["url"],"https://static.cninfo.com.cn/finalpage/2026-11-04/1.PDF")
+        self.assertEqual(rows[0]["published_at"],date(2026,11,4))
+
+    def test_the_pdf_decides_between_lead_and_background(self):
+        product,context=sweep.filings(date(2026,11,18))
+        self.assertEqual([r["title"] for r in product],["游族网络：关于签署日常经营重大合同的公告"])
+        self.assertEqual(product[0]["found_via"],"巨潮公告")
+        self.assertIn("PRO5500",product[0]["snippet"])
+        self.assertEqual([r["title"] for r in context],["骏成科技：关于签订重大采购合同的公告"])
+        self.assertFalse(any(u.endswith("3.PDF") for u in self.fetched))
+
+    def test_a_filing_pdf_can_be_read_and_checked(self):
+        text,_,published=sweep.read_article("https://static.cninfo.com.cn/finalpage/2026-11-04/1.PDF",limit=3500)
+        self.assertIn("422,500",text)
+        self.assertIsNone(published)
+        with self.assertRaises(ValueError):
+            sweep.read_article("https://static.cninfo.com.cn/finalpage/2026-11-17/2.PDF")
+
+
 class DiscoveryTests(unittest.TestCase):
     def test_classify_by_domain(self):
         self.assertEqual(sweep.classify("https://www.reuters.com/x")[1],"主流媒体")

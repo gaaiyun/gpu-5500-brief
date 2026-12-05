@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import io
 import json
 import os
 import re
@@ -19,7 +20,7 @@ from datetime import date, datetime, timedelta, timezone
 from difflib import SequenceMatcher
 from email.utils import parsedate_to_datetime
 from pathlib import Path
-from urllib.parse import parse_qs, quote, urlparse
+from urllib.parse import parse_qs, quote, urlencode, urlparse
 
 import requests
 from bs4 import BeautifulSoup, MarkupResemblesLocatorWarning
@@ -102,6 +103,15 @@ CONTEXT_TOPIC = re.compile(r"中国|中企|China|Chinese|出口|export|昇腾|As
 CONTEXT_DAYS = 3
 SOGOU_QUERIES = ["RTX PRO 5500", "RTX PRO 5500 报价", "RTX PRO 5500 到货"]
 CONTENT = "{http://purl.org/rss/1.0/modules/content/}encoded"
+# Listed-company filings on cninfo. Contract titles rarely name the card (天阳 10-13, 游族 11-04 say only "日常经营合同"),
+# so titles only pick which PDFs to open and the body decides: naming the 5500 makes it a candidate, GPU only makes it background.
+CNINFO_SEARCH = "https://www.cninfo.com.cn/new/fulltextSearch/full"
+CNINFO_KEYS = ["GPU", "英伟达", "算力", "采购合同", "日常经营合同", "重大合同"]
+FILING_TITLE = re.compile(r"合同|采购|购买|GPU|显卡|英伟达|NVIDIA", re.I)
+FILING_NOISE = re.compile(r"律师|法律意见|股东会|股东大会|质押|担保|季度报告|年度报告|半年度报告|问询|回复|独立董事|董事会决议|监事会|募集资金|ETF|基金|异常波动|股东特别大会|合营|合资")
+FILING_PRODUCT = re.compile(r"(?:RTX\s*)?PRO\s*5500", re.I)
+GPU_TERMS = re.compile(r"GPU|显卡|英伟达|NVIDIA|算力", re.I)
+MAX_FILINGS = 12
 
 
 def classify(url):
@@ -282,6 +292,15 @@ def page_meta(soup, *names):
 
 def read_article(url, require_product=True, limit=EXCERPT_CHARS):
     body, _, content_type = fetch(url)
+    if body.startswith(b"%PDF-"):
+        # Filings: the card is often written "PRO5500(PCIe)" and the date comes from the filing index, not the PDF.
+        text = pdf_text(body)
+        if require_product and not (FILING_PRODUCT.search(text) and GPU_TERMS.search(text)):
+            raise ValueError("公告未提到 RTX PRO 5500")
+        text = excerpt(re.split(r"(?<=[。；])", text), limit)
+        if len(text) < 150:
+            raise ValueError("正文过短")
+        return text, "", None
     if "html" not in content_type.lower():
         raise ValueError("不是网页正文")
     soup = BeautifulSoup(body, "html.parser")
@@ -301,6 +320,51 @@ def read_article(url, require_product=True, limit=EXCERPT_CHARS):
     if len(text) < 150:
         raise ValueError("正文过短")
     return text, title, published
+
+
+def pdf_text(body, pages=10):
+    from pypdf import PdfReader
+    reader = PdfReader(io.BytesIO(body))
+    return re.sub(r"\s+", "", "".join(page.extract_text() or "" for page in reader.pages[:pages]))
+
+
+def parse_cninfo(payload):
+    rows = []
+    for a in payload.get("announcements") or []:
+        name, title = a.get("secName", ""), re.sub(r"<[^>]+>", "", a.get("announcementTitle") or "")
+        title = re.sub(rf"^(?:{re.escape(name)}[：:]\s*)+", "", title) if name else title
+        rows.append({"title": f"{name}：{title}", "code": a.get("secCode", ""),
+                     "url": "https://static.cninfo.com.cn/" + a["adjunctUrl"].lstrip("/"),
+                     "published_at": datetime.fromtimestamp(a["announcementTime"] / 1000, TZ).date()})
+    return rows
+
+
+def filings(today):
+    start = (today - timedelta(days=RECENT_DAYS)).isoformat()
+    rows = {}
+    for key in CNINFO_KEYS:
+        query = urlencode({"searchkey": key, "sdate": start, "edate": today.isoformat(), "isfulltext": "false",
+                           "sortName": "pubdate", "sortType": "desc", "pageNum": 1, "pageSize": 30})
+        for row in parse_cninfo(json.loads(fetch(f"{CNINFO_SEARCH}?{query}")[0])):
+            if FILING_TITLE.search(row["title"]) and not FILING_NOISE.search(row["title"]):
+                rows.setdefault(row["url"], row)
+    picked = sorted(rows.values(), key=lambda r: r["published_at"], reverse=True)[:MAX_FILINGS]
+
+    def open_pdf(row):
+        try:
+            return row, pdf_text(fetch(row["url"])[0])
+        except Exception:
+            return row, ""
+    product, context = [], []
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for row, text in pool.map(open_pdf, picked):
+            row = dict(row, found_via="巨潮公告", publisher="巨潮资讯", source_type="公告")
+            if FILING_PRODUCT.search(text) and GPU_TERMS.search(text):
+                hit = FILING_PRODUCT.search(text)
+                product.append(dict(row, body=text, snippet=text[max(0, hit.start() - 60):hit.end() + 60]))
+            elif GPU_TERMS.search(text):
+                context.append(dict(row, text=text))
+    return product, context
 
 
 def key_snippets(text, limit=6, width=80):
@@ -508,6 +572,8 @@ def sweep(feed, evidence, today, endpoint=None, token=None):
     context = attempt("Bing 相关动态", lambda: context_search(today))
     news = attempt(f"Google 新闻 {GOOGLE_NEWS_QUERY}", google_news)
     posts = attempt("搜狗微信 " + " / ".join(SOGOU_QUERIES), lambda: sogou(notes))
+    filed, filed_context = attempt("巨潮公告 " + " / ".join(CNINFO_KEYS), lambda: filings(today)) or ([], [])
+    candidates += filed
 
     known = ({i["url"] for i in feed["items"]} | {u for i in feed["items"] for u in i.get("corroboration") or []}
              | {s["url"] for s in evidence.get("sources", [])} | {x["url"] for x in feed["leads"]})
@@ -566,7 +632,7 @@ def sweep(feed, evidence, today, endpoint=None, token=None):
     with ThreadPoolExecutor(max_workers=4) as pool:
         extra = [x for x in pool.map(peek, direct) if x]
         related = [x for x in pool.map(lambda r: peek(r, require_product=False), fresh_context) if x]
-    room += [room_entry(row, "5500", today) for row in extra] + [room_entry(row, "context", today) for row in related]
+    room += [room_entry(row, "5500", today) for row in extra] + [room_entry(row, "context", today) for row in related + filed_context]
     readable = []
     for row in read_rows:
         if row.get("error") or not row.get("published_at"):

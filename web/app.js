@@ -6,13 +6,19 @@ const yuan = value => `¥${number(value)}`;
 const pct = value => `${value>=0?'+':''}${Number(value).toFixed(2)}%`;
 const time = value => value ? new Date(value).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false}) : '未取得';
 const changeClass = value => value>=0?'up':'down';
-let state,evidence,market,range=14,selected=0,newsFilter='all';
+let state,evidence,market,range=0,selected=0,newsFilter='all';
 
-function chartRows(){return market.series.slice(-range);}
+function chartRows(){const all=market.record?.length?market.record:market.series;return range?all.slice(-range):all;}
+// Disclosed mainland quotes, drawn at their original dates on the platform curve. Nothing between them is interpolated.
+function chartQuotes(rows){
+  const first=rows[0].date,last=rows[rows.length-1].date;
+  return (evidence.prices||[]).filter(q=>q.board&&q.observed_at>=first&&q.observed_at<=last&&(q.value_cny||q.low_cny))
+    .map(q=>({label:q.board,date:q.observed_at,low:q.low_cny||q.value_cny,high:q.high_cny||q.value_cny,index:Math.max(0,rows.findIndex(r=>r.date>=q.observed_at))}));
+}
 function renderChart(){
   const rows=chartRows(),svg=$('price-chart');selected=Math.min(Math.max(selected,0),rows.length-1);
   const bounds={left:85,right:780,top:17,bottom:225};
-  const low=Math.min(...rows.map(p=>p.bid)),high=Math.max(...rows.map(p=>p.ask));
+  const quotes=chartQuotes(rows),low=Math.min(...rows.map(p=>p.bid),...quotes.map(q=>q.low)),high=Math.max(...rows.map(p=>p.ask),...quotes.map(q=>q.high));
   const pad=Math.max((high-low)*.17,500),min=low-pad,max=high+pad;
   const x=i=>bounds.left+i/(rows.length-1||1)*(bounds.right-bounds.left);
   const y=p=>bounds.bottom-(p-min)/(max-min)*(bounds.bottom-bounds.top);
@@ -26,11 +32,12 @@ function renderChart(){
   const maxActivity=Math.max(...rows.map(p=>p.activity),1);
   const bars=rows.map((p,i)=>`<rect x="${x(i)-3}" y="${241-p.activity/maxActivity*16}" width="6" height="${p.activity/maxActivity*16}" rx="1" fill="${i===selected?'var(--amber)':'var(--border)'}" opacity=".55"/>`).join('');
   const p=rows[selected];
-  svg.innerHTML=`${grid}${bars}<path class="ask-line" d="${path('ask')}" fill="none" stroke="var(--blue)" stroke-width="2.3" stroke-linejoin="round"/><path class="bid-line" d="${path('bid')}" fill="none" stroke="var(--red)" stroke-width="2.3" stroke-linejoin="round"/>${labels}<line class="crosshair" x1="${x(selected)}" y1="${bounds.top}" x2="${x(selected)}" y2="243" stroke="var(--muted)" stroke-dasharray="3 4" stroke-width=".8"/><circle cx="${x(selected)}" cy="${y(p.ask)}" r="3.8" fill="var(--blue)" stroke="var(--text)" stroke-width="1.2"/><circle cx="${x(selected)}" cy="${y(p.bid)}" r="3.8" fill="var(--red)" stroke="var(--text)" stroke-width="1.2"/>`;
+  let lastLabel=-1e9;const marks=quotes.sort((a,b)=>a.index-b.index).map(q=>{const xx=x(q.index),top=y(q.high),bottom=y(q.low),crowded=xx-lastLabel<130,ly=crowded?bottom+16:top-6;if(!crowded)lastLabel=xx;return `<g class="quote-mark">${q.high>q.low?`<line x1="${xx}" y1="${top}" x2="${xx}" y2="${bottom}" stroke="var(--text)" stroke-width="1.4"/><line x1="${xx-4}" y1="${top}" x2="${xx+4}" y2="${top}" stroke="var(--text)" stroke-width="1.4"/><line x1="${xx-4}" y1="${bottom}" x2="${xx+4}" y2="${bottom}" stroke="var(--text)" stroke-width="1.4"/>`:`<circle cx="${xx}" cy="${top}" r="4" fill="var(--bg)" stroke="var(--text)" stroke-width="1.4"/>`}<text x="${xx+7}" y="${ly}" fill="var(--muted)" font-size="10">${esc(q.label)}</text></g>`;}).join('');
+  svg.innerHTML=`${grid}${bars}<path class="ask-line" d="${path('ask')}" fill="none" stroke="var(--blue)" stroke-width="2.3" stroke-linejoin="round"/><path class="bid-line" d="${path('bid')}" fill="none" stroke="var(--red)" stroke-width="2.3" stroke-linejoin="round"/>${labels}<line class="crosshair" x1="${x(selected)}" y1="${bounds.top}" x2="${x(selected)}" y2="243" stroke="var(--muted)" stroke-dasharray="3 4" stroke-width=".8"/><circle cx="${x(selected)}" cy="${y(p.ask)}" r="3.8" fill="var(--blue)" stroke="var(--text)" stroke-width="1.2"/><circle cx="${x(selected)}" cy="${y(p.bid)}" r="3.8" fill="var(--red)" stroke="var(--text)" stroke-width="1.2"/>${marks}`;
   $('chart-date').textContent=p.date;
   $('price-chart').dataset.points=rows.length;
   const tip=$('chart-tooltip');
-  tip.innerHTML=`<strong>${esc(p.date)}</strong><span style="color:var(--blue)">卖方均价 ${yuan(p.ask)}</span><span style="color:var(--red)">买方均价 ${yuan(p.bid)}</span><span>平台活跃度 ${number(p.activity)} 张</span>`;
+  tip.innerHTML=`<strong>${esc(p.date)}</strong><span style="color:var(--blue)">卖方均价 ${yuan(p.ask)}</span><span style="color:var(--red)">买方均价 ${yuan(p.bid)}</span><span>平台活跃度 ${number(p.activity)} 张</span>${quotes.filter(q=>q.index===selected).map(q=>`<span>${esc(q.label)} ${q.high>q.low?`${yuan(q.low)}-${number(q.high)}`:yuan(q.low)}（${esc(q.date.slice(5))}）</span>`).join('')}${p.collected?`<span>${esc(p.collected.slice(5))} 采集</span>`:''}`;
   const matrix=svg.getScreenCTM();
   if(matrix){const point=new DOMPoint(x(selected),0).matrixTransform(matrix),box=$('chart-container').getBoundingClientRect();tip.style.left=`${Math.max(4,Math.min(point.x-box.left+12,box.width-172))}px`;}
 }
@@ -117,7 +124,8 @@ async function load(){
   // Beijing times of the morning report and the daytime patrols, in minutes after midnight.
   const nextRun=()=>{const bj=new Date(Date.now()+8*3600000),now=bj.getUTCHours()*60+bj.getUTCMinutes(),slots=[420,450,550,670,790,910,1030,1150,1270];const s=slots.find(x=>x>now)??slots[0];return `${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;};
   $('run-state').textContent=stale?'更新超过36小时，请检查运行记录':`下次计划 ${nextRun()} · 渠道 ${state.channel_status==='ok'?'采集成功':'沿用上次记录'}`;
-  const template=market.template||{};
+  const template=market.template||{},record=market.record||[];
+  if(record.length>market.series.length)$('chart-note').textContent=`「全部」是平台自 ${record[0].date.slice(5).replace('-','/')} 起每天首次公布的数，共 ${record.length} 天，取自每日采集存档；平台后来改写的同一日期不覆盖首次读数。竖线和圆点是公开披露的大陆报价，标在原始日期上。`;
   if(template.synthetic){$('template-badge').textContent='模板存档 · 不计涨跌';$('template-warning').hidden=false;$('template-warning').textContent=`这条曲线${template.reasons.join('，')}。它的日涨跌不代表行情，只保留作存档。`;}
   $('min-ask').textContent=yuan(market.min_ask);$('max-bid').textContent=market.max_bid?yuan(market.max_bid):'暂无求购';$('activity').textContent=`${number(p.activity)} 张`;
   $('range-prices').textContent=`${(stats.period_high/10000).toFixed(2)} / ${(stats.period_low/10000).toFixed(2)} 万`;

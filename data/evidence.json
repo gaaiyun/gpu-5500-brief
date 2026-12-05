@@ -94,6 +94,15 @@
       "limitations": "价格为 TrendForce 转述 The Information 报道（原文付费墙，未直接核读），未披露税费、数量和交期；文中订单与产量数字来自路透匿名信源，不是 TrendForce 独立调研。"
     },
     {
+      "id": "youzu",
+      "name": "游族网络：关于签署日常经营重大合同的公告（巨潮资讯原件）",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-11-04/1225656231.PDF",
+      "published_at": "2026-11-04",
+      "kind": "issuer_filing",
+      "summary": "子公司游族信息与 A 公司签署《销售合同》，采购型号为 PRO5500(PCIe) 的 GPU 产品，合同金额 42.25 亿元（含税），订单价格可能随原厂或上级供应商调整；预付款加分批尾款，按原厂交期分批交付。",
+      "limitations": "公告未披露采购数量，无法折算单卡价格；合同金额不等于到货，交付受供应链和海外技术管制影响。"
+    },
+    {
       "id": "tansun",
       "name": "天阳科技：关于签订日常经营合同的公告，2026-070（公告 PDF 镜像）",
       "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-10/2026-10-13/12638891.PDF",
