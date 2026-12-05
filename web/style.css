@@ -231,6 +231,11 @@ footer a{color:var(--ink2)}
   .top-actions a:last-child{display:none}
   .topbar{flex-wrap:wrap}
   .topbar nav{order:3;width:100%;gap:22px;margin-top:14px;padding:8px 0}
+  .quote-strip{grid-template-columns:1fr 1fr;gap:16px 0}
+  .quote-strip>div{padding:0 12px 0 0}
+  .quote-strip>div+div{border-left:0;padding-left:0}
+  .quote-strip>div:nth-child(even){border-left:1px solid var(--border);padding-left:12px}
+  .quote-strip strong{font-size:30px}
 }
 @media(max-width:600px){
   body{font-size:14px}
@@ -248,10 +253,6 @@ footer a{color:var(--ink2)}
   .section-gap{margin-top:40px}
   .panel-heading{padding:10px 0 12px;gap:8px;flex-wrap:wrap}
   .panel-heading h2{font-size:20px}
-  .quote-strip{grid-template-columns:1fr 1fr;gap:16px 0}
-  .quote-strip>div{padding:0 12px 0 0}
-  .quote-strip>div+div{border-left:0;padding-left:0}
-  .quote-strip>div:nth-child(even){border-left:1px solid var(--border);padding-left:12px}
   .quote-strip strong{font-size:27px}
   .chart-legend{gap:12px}
   .chart-container{height:auto;aspect-ratio:800/280}
