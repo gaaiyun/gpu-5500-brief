@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T06:47:14+08:00",
+  "updated_at": "2026-12-06T07:05:51+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -24,22 +24,21 @@
   ],
   "items": [
     {
-      "id": "reuters-20261202-budget-shift",
-      "title": "路透：腾讯、阿里、字节将部分2027年英伟达预算转向国产芯片",
-      "published_at": "2026-12-02",
-      "publisher": "路透社（Yahoo Finance转载）",
+      "id": "opb-20261203-huang-senate",
+      "title": "黄仁勋出席参议院银行委员会听证，首次公开承认芯片曾被走私入华",
+      "published_at": "2026-12-03",
+      "publisher": "OPB",
       "source_type": "主流媒体",
       "scope": "context",
-      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html",
+      "url": "https://www.opb.org/article/2026/12/03/four-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony/",
       "grade": "B",
-      "summary": "路透12月2日援引四名知情人士：腾讯、阿里、字节正把2027年原计划用于英伟达芯片采购和算力租赁的部分预算转向国产芯片。腾讯正考虑把最多一半相关预算转出，其原计划明年在英伟达芯片上至少花300亿元。三家都未敲定转移幅度，国产产能能否跟上需求仍不确定；英伟达拒绝置评。",
-      "impact": "推断：三家大客户预算外流，会削弱它们对5500的抢货意愿，渠道期货溢价可能松动；但国产产能有限，短期内5500仍是少数可买的合规卡。",
-      "watch": "三家是否调整5500订单量",
-      "corroboration": [
-        "https://www.trendforce.com/news/2026/12/02/news-tencent-alibaba-bytedance-reportedly-shift-2027-nvidia-budgets-toward-domestic-ai-chips-as-u-s-curbs-tighten/"
-      ],
+      "summary": "12月3日参议院银行委员会听证会上，黄仁勋作为唯一证人，首次公开承认英伟达芯片曾被走私进入中国，同时称公司遵守出口管制，无法完全控制芯片在供应链中的流向。他介绍公司新设首席合规官等职位，董事会成立出口管制监督委员会。据知情人士，美国司法部已就可能的走私向英伟达发出传票。",
+      "impact": "推断：合规审查收紧会加大5500入境和灰色渠道到货的不确定性，已有取消订单的客户更可能观望。",
+      "watch": "美国对工作站卡是否出新限制",
+      "corroboration": [],
       "claims": [],
-      "checked_at": "2026-12-03"
+      "checked_at": "2026-12-06",
+      "ci_checked": "2026-12-06"
     },
     {
       "id": "theinformation-20261202-5500-cluster-training",
@@ -54,7 +53,26 @@
       "impact": "推断：训练用途让5500需求不只是工作站，对高密度整机的需求落空，但单卡抢货逻辑不变；256卡服务器暂停意味着大陆买家只能拿PCIe单卡自行组装。",
       "watch": "256卡服务器是否确认暂停",
       "corroboration": [
-        "https://www.techmeme.com/261202/p28"
+        "https://www.techmeme.com/261202/p28",
+        "https://en.sedaily.com/world/2026/12/03/chinas-ai-firms-order-10-million-desktop-gpus-from-nvidia"
+      ],
+      "claims": [],
+      "checked_at": "2026-12-03"
+    },
+    {
+      "id": "reuters-20261202-budget-shift",
+      "title": "路透：腾讯、阿里、字节将部分2027年英伟达预算转向国产芯片",
+      "published_at": "2026-12-02",
+      "publisher": "路透社（Yahoo Finance转载）",
+      "source_type": "主流媒体",
+      "scope": "context",
+      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html",
+      "grade": "B",
+      "summary": "路透12月2日援引四名知情人士：腾讯、阿里、字节正把2027年原计划用于英伟达芯片采购和算力租赁的部分预算转向国产芯片。腾讯正考虑把最多一半相关预算转出，其原计划明年在英伟达芯片上至少花300亿元。三家都未敲定转移幅度，国产产能能否跟上需求仍不确定；英伟达拒绝置评。",
+      "impact": "推断：三家大客户预算外流，会削弱它们对5500的抢货意愿，渠道期货溢价可能松动；但国产产能有限，短期内5500仍是少数可买的合规卡。",
+      "watch": "三家是否调整5500订单量",
+      "corroboration": [
+        "https://www.trendforce.com/news/2026/12/02/news-tencent-alibaba-bytedance-reportedly-shift-2027-nvidia-budgets-toward-domestic-ai-chips-as-u-s-curbs-tighten/"
       ],
       "claims": [],
       "checked_at": "2026-12-03"
@@ -392,28 +410,29 @@
         "https://thehill.com/policy/technology/6211351-chip-export-restrictions-momentum-nvidia-huang/"
       ],
       "checked_at": "2026-11-11"
-    },
-    {
-      "id": "cnbc-20261110-huang-probe",
-      "title": "英伟达董事会调查黄仁勋涉疑似中国间谍事件，新对华管制风险上升",
-      "published_at": "2026-11-10",
-      "publisher": "CNBC（另见雅虎财经转述）",
-      "source_type": "主流媒体",
-      "scope": "context",
-      "url": "https://www.cnbc.com/2026/11/10/jensen-huang-nvidia-china-ties.html",
-      "grade": "B",
-      "summary": "据法国《费加罗报》报道（法广转述），英伟达董事会周日启动调查，以确定其CEO是否成为“外国情报行动的目标”，结果尚不明朗。雅虎财经称英伟达可能面临新的美国对华先进芯片出口限制，并称有关报道称其CEO正被调查。CNBC称此事使英伟达的中国问题进一步复杂化。",
-      "impact": "推断：若美方因此收紧对华出口或追踪要求，5500目前的‘非管制’地位可能被重新审视，影响交付节奏；也可能令北京更谨慎对待英伟达采购批文。尚无针对5500的具体措施。",
-      "watch": "BIS是否动5500；11月18日财报口径",
-      "corroboration": [
-        "https://finance.yahoo.com/technology/articles/nvidia-faces-potential-us-chip-113730642.html",
-        "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261110-%E5%8D%B1%E9%99%A9%E7%9A%84%E5%85%B3%E7%B3%BB-%E8%8B%B1%E4%BC%9F%E8%BE%BEceo%E9%99%B7%E7%96%91%E4%BC%BC%E4%B8%AD%E5%9B%BD%E9%97%B4%E8%B0%8D%E4%BA%8B%E4%BB%B6%E9%9C%87%E8%8D%A1%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%A1%8C%E4%B8%9A"
-      ],
-      "claims": [],
-      "checked_at": "2026-11-11"
     }
   ],
   "leads": [
+    {
+      "title": "英伟达再度延迟10-Q：受控产品审查如何重塑AI芯片合规与算力供应链",
+      "publisher": "搜狐号",
+      "source_type": "公众号",
+      "url": "https://www.sohu.com/a/1110618574_128075",
+      "published_at": "2026-12-05",
+      "found_via": "reading_room",
+      "snippet": "2026年12月4日，英伟达向美国证券交易委员会提交申请，再次延迟提交最新季度10-Q。",
+      "seen_at": "2026-12-06"
+    },
+    {
+      "title": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河",
+      "publisher": "腾讯新闻",
+      "source_type": "公众号",
+      "url": "https://news.qq.com/rain/a/20261205A0C5I500",
+      "published_at": "2026-12-05",
+      "found_via": "reading_room",
+      "snippet": "据伯恩斯坦测算，DeepSeek在华为昇腾950DT上实现的单卡推理收入为每小时118元人民币，英伟达GB200为318元，前者约为后者的37%。",
+      "seen_at": "2026-12-06"
+    },
     {
       "title": "中企狂扫一千万颗阉割版显卡，黑市价被炒到天上",
       "publisher": "搜狐号",
@@ -423,6 +442,16 @@
       "found_via": "Bing 新闻",
       "snippet": "美国科技媒体The Information在12月2日披露了一组令人咋舌的数据：中国企业已经向英伟达下单超过1000万颗“RTX Pro 5500”专业显卡。这个数字不仅惊人，甚至显得有些荒诞，因为它几乎是英伟达未来一到两年该款产品总产能600万颗的近两倍。这种“订单远超产能”的极端供需失衡，直接把这款性能被大幅削弱的",
       "seen_at": "2026-12-05"
+    },
+    {
+      "title": "英伟达调查黄仁勋：利益冲突与出口管制风险如何传导至AI算力链",
+      "publisher": "腾讯新闻",
+      "source_type": "公众号",
+      "url": "https://news.qq.com/rain/a/20261205A064I500",
+      "published_at": "2026-12-04",
+      "found_via": "reading_room",
+      "snippet": "2026年12月4日，英伟达向美国证券交易委员会提交监管文件，宣布就首席执行官黄仁勋可能存在的利益冲突展开调查，并推迟一份关键季度财报。",
+      "seen_at": "2026-12-06"
     },
     {
       "title": "中国企业订购逾千万块英伟达GPU 韩国半导体业有望受益",
@@ -746,8 +775,8 @@
     }
   },
   "take": {
-    "date": "2026-12-05",
-    "text": "微盟11月26日公告两份采购合同，折合每张约8.6万-8.65万元，是首组公开的大陆合同价，落在8.5万-9万元基准内。路透称腾讯、阿里、字节正把部分2027年英伟达预算转向国产芯片；下一个节点是年底前首批数千颗到货。"
+    "date": "2026-12-06",
+    "text": "微盟公告的每张约8.6万-8.65万元仍是唯一公开合同价。黄仁勋12月3日在参议院承认芯片曾被走私，合规审查收紧，入境与到货的不确定性在加大；下一个节点是年底前首批数千颗到货。"
   },
   "sweep": {
     "date": "2026-12-06",
@@ -757,10 +786,6 @@
     "corroborated": 0,
     "model": null,
     "notes": [
-      "云端条目未通过复核 https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html：原文没有这些数字",
-      "云端条目未通过复核 https://news.qq.com/rain/a/20261106A05F7K00：原文没有这些数字",
-      "云端条目未通过复核 https://tech.ifeng.com/c/8xndamV9bOh：不是网页正文",
-      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }
