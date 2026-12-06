@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T12:11:25+08:00",
+  "updated_at": "2026-12-06T16:51:00+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -769,8 +769,12 @@
       "wechat": 0
     },
     "2026-12-04": {
-      "media": 8,
+      "media": 9,
       "wechat": 1
+    },
+    "2026-12-06": {
+      "media": 1,
+      "wechat": 0
     }
   },
   "take": {
