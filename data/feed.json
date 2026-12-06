@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T06:53:52+08:00",
+  "updated_at": "2026-12-07T07:06:22+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -413,6 +413,16 @@
   ],
   "leads": [
     {
+      "title": "卢特尼克同意12月17日就英伟达对华芯片出口出席参议院公开听证",
+      "publisher": "IBTimes",
+      "source_type": "主流媒体",
+      "url": "https://www.ibtimes.co.uk/lutnick-senate-hearing-nvidia-amd-chips-china-1836269",
+      "published_at": "2026-12-06",
+      "found_via": "云端条目未通过复核",
+      "snippet": "据IBTimes等媒体报道，商务部长卢特尼克此前退出参议院银行委员会听证，在议员威胁传唤后改口，同意12月17日出席公开听证。议员关注商务部暂停一项对华先进AI芯片出口规则，以及对Megaspeed的处理。",
+      "seen_at": "2026-12-07"
+    },
+    {
       "title": "英伟达再度延迟10-Q：受控产品审查如何重塑AI芯片合规与算力供应链",
       "publisher": "搜狐号",
       "source_type": "公众号",
@@ -551,6 +561,16 @@
       "found_via": "WebSearch",
       "snippet": "听证主题：Protecting America's AI Advantage: Oversight of U.S. Export Controls；证词内容未见报道。",
       "seen_at": "2026-12-03"
+    },
+    {
+      "title": "华为昇腾950被大厂抢疯了：中国移动470亿元排第一",
+      "publisher": "凤凰网科技",
+      "source_type": "其他",
+      "url": "https://tech.ifeng.com/c/8yYBAwt1WdB",
+      "published_at": "2026-12-03",
+      "found_via": "WebSearch",
+      "snippet": "转述博主采购榜单，截至11月30日中国移动470亿元居首；未获华为或中国移动确认，国产替代需求参考",
+      "seen_at": "2026-12-07"
     },
     {
       "title": "英伟达RTX PRO 5500成香饽饽！上海公司豪掷4.3亿元：一次采购5000张",
@@ -762,8 +782,8 @@
     }
   },
   "take": {
-    "date": "2026-12-06",
-    "text": "微盟公告的每张约8.6万-8.65万元仍是唯一公开合同价。黄仁勋12月3日在参议院承认芯片曾被走私，合规审查收紧，入境与到货的不确定性在加大；下一个节点是年底前首批数千颗到货。"
+    "date": "2026-12-07",
+    "text": "今天无新增5500价格或交付消息，微盟约8.6万-8.65万元仍是唯一公开合同价。卢特尼克12月17日出席听证，出口监管问责升温；下一个节点是年底前首批数千颗到货。"
   },
   "sweep": {
     "date": "2026-12-07",
@@ -773,7 +793,8 @@
     "corroborated": 0,
     "model": null,
     "notes": [
-      "GDELT \"RTX PRO 5500\" 失败：HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=12)",
+      "云端条目未通过复核 https://www.ibtimes.co.uk/lutnick-senate-hearing-nvidia-amd-chips-china-1836269：原文没有这些数字",
+      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }
