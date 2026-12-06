@@ -1,22 +1,42 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T06:53:52+08:00",
-  "agent": "actions-sweep+cloud-routine",
+  "updated_at": "2026-12-07T07:20:00+08:00",
+  "agent": "cloud-routine",
   "searched": [
-    "RTX Pro 5500 China shipment allocation",
-    "RTX PRO 5500 大陆 现货 报价 配额",
-    "Nvidia China RTX Pro 5500 Reuters Bloomberg December",
-    "英伟达 出口管制 BIS 中国 12月 RTX PRO 审批",
-    "丽台 PNY RTX PRO 5500 交付 渠道",
-    "GDDR7 价格 供应 12月 三星 SK海力士",
-    "Seoul Economic Daily China orders 10 million desktop GPUs Nvidia",
-    "The Information Nvidia RTX Pro 5500 10 million orders China",
-    "RTX 5090 RTX PRO 6000 大陆 价格 12月 涨价",
-    "算力租赁 采购公告 RTX PRO 5500 上市公司 12月",
-    "Nvidia Huang Senate hearing export controls China chips December 2026",
-    "寒武纪 昇腾 价格 供应 12月 国产算力卡 涨价"
+    "RTX PRO 5500 China shipment price",
+    "RTX Pro 5500 国内 现货 报价 到货",
+    "Nvidia China export BIS RTX Pro 5500 allocation Reuters",
+    "英伟达 5500 微盟 天阳科技 采购 公告 工作站显卡",
+    "英伟达 RTX PRO 5500 12月6日 最新",
+    "Nvidia China chips December 2026 smuggling Senate GAIN Act",
+    "昇腾950 价格 供应 寒武纪 12月",
+    "RTX 5090 国内 价格 12月 涨价 GDDR7",
+    "GDDR7 contract price December 2026 TrendForce",
+    "丽台 PNY 浪潮 联想 RTX PRO 5500 服务器 交付",
+    "算力租赁 价格 5500 GPU 公告 采购合同 12月",
+    "Lutnick December 17 Senate hearing Nvidia chips China",
+    "华为昇腾950 中国移动 470亿元",
+    "Bloomberg RTX Pro 5500 Chinese buyers 1% delivered"
   ],
   "items": [
+    {
+      "id": "ibtimes-20261206-lutnick-hearing",
+      "title": "卢特尼克同意12月17日就英伟达对华芯片出口出席参议院公开听证",
+      "published_at": "2026-12-06",
+      "publisher": "IBTimes",
+      "source_type": "主流媒体",
+      "scope": "context",
+      "url": "https://www.ibtimes.co.uk/lutnick-senate-hearing-nvidia-amd-chips-china-1836269",
+      "grade": "B",
+      "summary": "据IBTimes等媒体报道，商务部长卢特尼克此前退出参议院银行委员会听证，在议员威胁传唤后改口，同意12月17日出席公开听证。议员关注商务部暂停一项对华先进AI芯片出口规则，以及对Megaspeed的处理。",
+      "impact": "推断：出口监管审查在12月中旬进入问责阶段，5500虽属合规型号，入境和许可口径仍可能收紧，年底首批到货存在不确定性。",
+      "watch": "12月17日听证表态及对5500的口径",
+      "corroboration": [
+        "https://foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat",
+        "https://www.opb.org/article/2026/12/04/van-hollen-on-nvidia-political-corruption-and-what-comes-next/"
+      ],
+      "checked_at": "2026-12-07"
+    },
     {
       "id": "opb-20261203-huang-senate",
       "title": "黄仁勋出席参议院银行委员会听证，首次公开承认芯片曾被走私入华",
@@ -407,6 +427,15 @@
   ],
   "leads": [
     {
+      "title": "华为昇腾950被大厂抢疯了：中国移动470亿元排第一",
+      "publisher": "凤凰网科技",
+      "source_type": "其他",
+      "url": "https://tech.ifeng.com/c/8yYBAwt1WdB",
+      "published_at": "2026-12-03",
+      "found_via": "WebSearch",
+      "snippet": "转述博主采购榜单，截至11月30日中国移动470亿元居首；未获华为或中国移动确认，国产替代需求参考"
+    },
+    {
       "title": "英伟达再度延迟10-Q：受控产品审查如何重塑AI芯片合规与算力供应链",
       "publisher": "搜狐号",
       "source_type": "公众号",
@@ -756,8 +785,8 @@
     }
   },
   "take": {
-    "date": "2026-12-06",
-    "text": "微盟公告的每张约8.6万-8.65万元仍是唯一公开合同价。黄仁勋12月3日在参议院承认芯片曾被走私，合规审查收紧，入境与到货的不确定性在加大；下一个节点是年底前首批数千颗到货。"
+    "date": "2026-12-07",
+    "text": "今天无新增5500价格或交付消息，微盟约8.6万-8.65万元仍是唯一公开合同价。卢特尼克12月17日出席听证，出口监管问责升温；下一个节点是年底前首批数千颗到货。"
   },
   "sweep": {
     "date": "2026-12-07",
