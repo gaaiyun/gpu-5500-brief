@@ -1,5 +1,39 @@
 [
  {
+  "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF",
+  "title": "摩尔线程：摩尔线程关于面向大模型训练的20,000卡全功能GPU产品交付及智算集群点亮进展的自愿性披露公告",
+  "publisher": "巨潮资讯",
+  "source_type": "公告",
+  "published_at": "2026-12-07",
+  "scope": "context",
+  "snippets": [
+   "证券代码：688795证券简称：摩尔线程公告编号：2026-047摩尔线程智能科技（北京）股份有限公司关于面向大模型训练的20,000卡全功能GPU产品交付及智",
+   "摩尔线程智能科技（北京）股份有限公司（以下简称“公司”）全功能GPU产品MTTS5000首次在单体智算集群层面实现20,000卡交付。",
+   "终端客户通过OEM及经销渠道向公司下达订单，公司主要提供基于MTTS5000的全功能GPU产品。",
+   "根据公司经营情况统计，公司就该项目累计订单对应的GPU产品数量已达20,000卡，相关订单涉及产品已全部完成交付。"
+  ],
+  "seen_at": "2026-12-07",
+  "found_via": "巨潮公告"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/gavin-baker-warns-huawei-may-165202005.html",
+  "title": "Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China S",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-06",
+  "scope": "context",
+  "snippets": [
+   "Huawei still needs far more power to match NVIDIA, and at 9.6x forward earnings,",
+   "5, Gavin Baker, managing partner and CIO of Atreides Management, posted on X : \"",
+   "Tencent may move up to half its Nvidia budget to Chinese chips , and Alibaba's T",
+   "Even so, analysts expect NVIDIA's revenue to more than triple in two years, from",
+   "TIKR tracks 63 analysts on Nvidia.",
+   "Chinese AI lab MiniMax says its 2.74-trillion-parameter M4 model, served on Huaw"
+  ],
+  "seen_at": "2026-12-07",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1110815674_100053070",
   "title": "7天6板！常山北明股价大涨业绩仍亏损，紧急澄清：前三季度华为昇 ...",
   "publisher": "搜狐号",
@@ -58,7 +92,7 @@
    "三、协议主要内容（一）协议主体甲方：广州市香江云瀚科技有限公司乙方：内蒙古云著智算产业园有限公司（二）协议主要内容1、业务内容：云著智算为香江云瀚提供数据中心资",
    "2、协议总金额：服务期限为5年，预计5年协议含税总金额约为人民币5.40亿元（依据协议服务期限、服务价格等要素测算，最终以实际结算为准）。"
   ],
-  "seen_at": "2026-12-06",
+  "seen_at": "2026-12-07",
   "found_via": "巨潮公告"
  },
  {
@@ -103,7 +137,7 @@
    "常山北明特别指出，2026年前三季度，公司向华为采购昇腾服务器的金额仅占公司采购总额的2.30%。",
    "2026年度常山集团为公司提供了最高11亿元的融资担保，公司前三季度支付担保费440万元。"
   ],
-  "seen_at": "2026-12-06",
+  "seen_at": "2026-12-07",
   "found_via": "Bing 新闻"
  },
  {
@@ -136,7 +170,7 @@
    "2025年，美国要求英伟达专为中国市场设计的较低性能H20芯片出口必须取得许可。",
    "同年12月，特朗普宣布与中国国家主席习近平达成协议，允许英伟达向中国获准客户供应性能更高的H200芯片，但更先进的Blackwell系列及未来Rubin处理器不"
   ],
-  "seen_at": "2026-12-06",
+  "seen_at": "2026-12-07",
   "found_via": "Bing 新闻"
  },
  {
@@ -173,6 +207,24 @@
    "\"Enterprise and sovereign customers are engaging Dell Technologies with more tha"
   ],
   "seen_at": "2026-12-06",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.sina.com.cn/wm/2026-12-04/doc-inkaxtck8620410.shtml",
+  "title": "黄仁勋最新发声！回应英伟达芯片流入中国问题",
+  "publisher": "新浪财经",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-04",
+  "scope": "context",
+  "snippets": [
+   "当地时间12月3日，英伟达公司首席执行官黄仁勋出席了美国国会参议院银行委员会举行的公开听证会，就人工智能 芯片 出口管制、 芯片 流向中国等问题接受议员质询。",
+   "听证会持续近4小时，美国两党议员均对英伟达 芯片 流入中国表示担忧。",
+   "03 / 美国议员称黄仁勋承认部分英伟达芯片被运到中国，外交部回应",
+   "03 / “量子威胁”担忧加剧，全球加密货币总市值跌破2万亿美元，24小时蒸发2000亿",
+   "06 / 建筑央企抢滩“六张网”： 水网、电网、算力网订单增长",
+   "08 / 12月4日收盘：道指终结连续七日上涨势头，英伟达股价下挫"
+  ],
+  "seen_at": "2026-12-07",
   "found_via": "Bing 新闻"
  },
  {
@@ -399,7 +451,7 @@
    "英伟达已向合作伙伴打过招呼，最终可能只能满足所订数量的5%至10%。",
    "对中国客户来说，RTX PRO 5500有一个很实在的优势：合规，能买。"
   ],
-  "seen_at": "2026-12-06",
+  "seen_at": "2026-12-07",
   "found_via": "人工转入"
  }
 ]
