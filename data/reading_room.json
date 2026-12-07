@@ -16,6 +16,35 @@
   "found_via": "巨潮公告"
  },
  {
+  "url": "https://news.qq.com/rain/a/20261207A06FIT00",
+  "title": "黄仁勋再遭羞辱式逼问：20秒告诉我 美国为什么要向中国卖芯片",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-06",
+  "scope": "context",
+  "snippets": [
+   "快科技12月7日消息，据报道， 近日英伟达CEO黄仁勋出席 美国参议院银行、住房和城市事务委员会 听证会。"
+  ],
+  "seen_at": "2026-12-07",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://news.qq.com/rain/a/20261207A067T800",
+  "title": "这不是口号！任正非在《纽约时报》直言：中国芯片终将会超越美国",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-06",
+  "scope": "context",
+  "snippets": [
+   "英伟达 出货67.8万颗，占百分之三十四；",
+   "2023年8月，搭载麒麟芯片的Mate 60 Pro上市，成为观察国产供应链进展的标志。",
+   "Epoch AI 2026年9月 发布、同月更新的研究估算，华为昇腾950的单芯片性能大约是英伟达H100的一半；",
+   "12月2日 路透社报道腾讯、阿里巴巴、字节跳动正打算把原本用于英伟达芯片和海外算力服务的预算转移到国产供应商身上。"
+  ],
+  "seen_at": "2026-12-07",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://finance.yahoo.com/technology/ai/articles/gavin-baker-warns-huawei-may-165202005.html",
   "title": "Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China S",
   "publisher": "雅虎财经",
@@ -75,6 +104,19 @@
    "英伟达延迟10-Q是一个信号，而不是终点。"
   ],
   "seen_at": "2026-12-06",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261205-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%87%8D%E6%9F%A5%E5%8F%B0%E6%B9%BE%E5%87%BA%E8%B4%A7-ai%E8%8A%AF%E7%89%87%E5%90%88%E8%A7%84%E9%A3%8E%E6%B3%A2%E7%89%B5%E5%8A%A8%E5%8F%B0%E6%B9%BE%E4%BE%9B%E5%BA%94%E9%93%BE",
+  "title": "英伟达重查台湾出货 AI芯片合规风波牵动台湾供应链",
+  "publisher": "法广",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-05",
+  "scope": "context",
+  "snippets": [
+   "根据英伟达提交的文件，公司需要更多时间完成季度10-Q报告，并计划在允许的延长期限内提交。"
+  ],
+  "seen_at": "2026-12-07",
   "found_via": "Bing 新闻"
  },
  {
