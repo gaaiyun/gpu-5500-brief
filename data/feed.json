@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T12:27:28+08:00",
+  "updated_at": "2026-12-07T17:47:00+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -777,7 +777,7 @@
       "wechat": 0
     },
     "2026-12-07": {
-      "media": 1,
+      "media": 4,
       "wechat": 0
     }
   },
@@ -794,7 +794,7 @@
     "model": null,
     "notes": [
       "云端条目未通过复核 https://www.ibtimes.co.uk/lutnick-senate-hearing-nvidia-amd-chips-china-1836269：原文没有这些数字",
-      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
+      "GDELT \"RTX PRO 5500\" 失败：HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=12)",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }
