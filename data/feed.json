@@ -1,40 +1,43 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T17:47:00+08:00",
-  "agent": "actions-sweep+cloud-routine",
+  "updated_at": "2026-12-07T19:30:00+08:00",
+  "agent": "cloud-routine",
   "searched": [
-    "RTX PRO 5500 China shipment price",
-    "RTX Pro 5500 国内 现货 报价 到货",
-    "Nvidia China export BIS RTX Pro 5500 allocation Reuters",
-    "英伟达 5500 微盟 天阳科技 采购 公告 工作站显卡",
-    "英伟达 RTX PRO 5500 12月6日 最新",
-    "Nvidia China chips December 2026 smuggling Senate GAIN Act",
+    "RTX PRO 5500 China shipment allocation",
+    "RTX PRO 5500 价格 现货 到货",
+    "英伟达 5500 中国 审批 海关 工信部",
+    "Nvidia China BIS Lutnick hearing December",
+    "RTX PRO 5500 采购公告 算力 GPU 订单",
     "昇腾950 价格 供应 寒武纪 12月",
-    "RTX 5090 国内 价格 12月 涨价 GDDR7",
-    "GDDR7 contract price December 2026 TrendForce",
-    "丽台 PNY 浪潮 联想 RTX PRO 5500 服务器 交付",
-    "算力租赁 价格 5500 GPU 公告 采购合同 12月",
-    "Lutnick December 17 Senate hearing Nvidia chips China",
-    "华为昇腾950 中国移动 470亿元",
-    "Bloomberg RTX Pro 5500 Chinese buyers 1% delivered"
+    "RTX 5090 RTX PRO 6000 大陆 价格 涨价",
+    "GDDR7 price supply shortage December 2026",
+    "The Information RTX Pro 5500 orders 10 million",
+    "Lutnick December 17 Senate Banking",
+    "丽台 PNY RTX PRO 5500 渠道 报价",
+    "算力租赁 价格 浪潮 新华三",
+    "Rubin TSMC capacity 5500 production cap",
+    "英伟达 10-Q 延迟 台湾 出货",
+    "Nvidia delays 10-Q Taiwan shipments",
+    "RTX PRO 5500 样卡 12月 交付"
   ],
   "items": [
     {
-      "id": "ibtimes-20261206-lutnick-hearing",
-      "title": "卢特尼克同意12月17日就英伟达对华芯片出口出席参议院公开听证",
-      "published_at": "2026-12-06",
-      "publisher": "IBTimes",
+      "id": "seekingalpha-20261204-nvda-10q-delay",
+      "title": "英伟达推迟提交10-Q，称正重新评估部分台湾受控产品出货",
+      "published_at": "2026-12-04",
+      "publisher": "Seeking Alpha",
       "source_type": "主流媒体",
       "scope": "context",
-      "url": "https://www.ibtimes.co.uk/lutnick-senate-hearing-nvidia-amd-chips-china-1836269",
+      "url": "https://seekingalpha.com/news/4679755-nvidia-delays-10-q-as-it-reevaluates-shipments-of-controlled-products",
       "grade": "B",
-      "summary": "据IBTimes等媒体报道，商务部长卢特尼克此前退出参议院银行委员会听证，在议员威胁传唤后改口，同意12月17日出席公开听证。议员关注商务部暂停一项对华先进AI芯片出口规则，以及对Megaspeed的处理。",
-      "impact": "推断：出口监管审查在12月中旬进入问责阶段，5500虽属合规型号，入境和许可口径仍可能收紧，年底首批到货存在不确定性。",
-      "watch": "12月17日听证表态及对5500的口径",
+      "summary": "英伟达12月4日提交12b-25延迟申报，称因董事会调查等原因无法按时提交10-Q；公司说正在重新评估部分在台湾的受控产品出货是否符合美国规定。据报道，延期期限到12月9日，董事会调查始于11月8日，已公布财报暂未发现错误。",
+      "impact": "推断：若台湾出货被重审，经台湾中转的货期可能拖长，5500到大陆的首批交付和渠道现货更难确定。",
+      "watch": "12月9日是否提交10-Q及台湾出货结论",
       "corroboration": [
-        "https://foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat",
-        "https://www.opb.org/article/2026/12/04/van-hollen-on-nvidia-political-corruption-and-what-comes-next/"
+        "https://www.thestandard.com.hk/finance/article/350521/Nvidia-delays-quarterly-filing-as-board-probes-CEO-Huang-export-control-practices",
+        "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-10-q-says-122219396.html"
       ],
+      "claims": [],
       "checked_at": "2026-12-07"
     },
     {
@@ -427,6 +430,24 @@
   ],
   "leads": [
     {
+      "title": "Lutnick will face senators under oath on Nvidia on 17 December",
+      "publisher": "The Next Web",
+      "source_type": "行业媒体",
+      "url": "https://thenextweb.com/news/lutnick-nvidia-senate-banking-17-december-sworn-interview",
+      "published_at": "2026-12-04",
+      "found_via": "WebSearch",
+      "snippet": "Lutnick将于12月17日在参议院银行委员会就英伟达芯片出口接受质询，形式（公开/闭门）报道不一"
+    },
+    {
+      "title": "Nvidia Delays 10-Q, Flags Taiwan Shipments and Weak Controls",
+      "publisher": "AI Weekly",
+      "source_type": "其他",
+      "url": "https://aiweekly.co/alerts/nvidia-delays-10-q-flags-taiwan-shipments-and-weak-controls",
+      "published_at": "2026-12-04",
+      "found_via": "WebSearch",
+      "snippet": "12b-25文件提到重新评估部分台湾受控产品出货"
+    },
+    {
       "title": "卢特尼克同意12月17日就英伟达对华芯片出口出席参议院公开听证",
       "publisher": "IBTimes",
       "source_type": "主流媒体",
@@ -797,7 +818,7 @@
   },
   "take": {
     "date": "2026-12-07",
-    "text": "今天无新增5500价格或交付消息，微盟约8.6万-8.65万元仍是唯一公开合同价。卢特尼克12月17日出席听证，出口监管问责升温；下一个节点是年底前首批数千颗到货。"
+    "text": "今天新增一条：英伟达因董事会调查推迟10-Q，并称重新评估部分台湾受控产品出货，5500首批交付时点更难判断。微盟约8.6万-8.65万元仍是唯一公开合同价；12月17日卢特尼克听证是下个节点。"
   },
   "sweep": {
     "date": "2026-12-07",
