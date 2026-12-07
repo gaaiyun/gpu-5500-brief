@@ -1,5 +1,52 @@
 [
  {
+  "url": "https://www.sohu.com/a/1111503737_122504552",
+  "title": "订单1000万、产能600万，英伟达桌面卡成国内AI训练备选方案",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-07",
+  "scope": "5500",
+  "snippets": [
+   "1000 万块 订单，对上 600 万块 产能——这个缺口，就是当下 AI 算力紧张最直白的注脚。",
+   "据三位知情人士中的一位及两位英伟达员工透露，国内公司已订购超过 1000 万块英伟达 RTX PRO 5500——一款面向桌面/工作站场景、符合现行出口规定的显",
+   "而这两位员工表示，英伟达目前的计划是未来一到两年内合计生产 600 万块。",
+   "业内高管预计单卡定价在 1.1 万美元 左右，仅这 600 万块的货值就约 660 亿美元。",
+   "这里有个绕不开的落差： 订单 1000 万，产能 600 万 。",
+   "围绕 RTX PRO 5500，英伟达还在做一件更\"重\"的事：开发配套整机架服务器，一个机架可容纳 256 颗芯片，售价约 600 万美元 （含芯片与其他部件）"
+  ],
+  "seen_at": "2026-12-08",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261207-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%A3%8E%E6%B3%A2%E5%8F%91%E9%85%B5-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E6%8B%9F%E6%94%B6%E7%B4%A7%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6",
+  "title": "英伟达风波发酵 美国国会拟收紧对华芯片出口管制",
+  "publisher": "法广",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-07",
+  "scope": "context",
+  "snippets": [
+   "提出法案的共和党参议员汤姆·科顿11月底说，就中国获取美国芯片而言，英伟达风波只是整个问题的一部分。"
+  ],
+  "seen_at": "2026-12-08",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+  "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+  "publisher": "CNBC",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-07",
+  "scope": "context",
+  "snippets": [
+   "Chip analyst Patrick Moorhead, who worked at AMD from 2000-2011, told CNBC, \"Unl",
+   "1 closed-door hearing, House leaders questioned Huang about his affair with Alic",
+   "2 interview that Teter couldn't give clear answers about Nvidia's export control",
+   "Nvidia holds more than 95% of the data center GPU market, while AMD has about 4."
+  ],
+  "seen_at": "2026-12-08",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF",
   "title": "摩尔线程：摩尔线程关于面向大模型训练的20,000卡全功能GPU产品交付及智算集群点亮进展的自愿性披露公告",
   "publisher": "巨潮资讯",
@@ -12,7 +59,7 @@
    "终端客户通过OEM及经销渠道向公司下达订单，公司主要提供基于MTTS5000的全功能GPU产品。",
    "根据公司经营情况统计，公司就该项目累计订单对应的GPU产品数量已达20,000卡，相关订单涉及产品已全部完成交付。"
   ],
-  "seen_at": "2026-12-07",
+  "seen_at": "2026-12-08",
   "found_via": "巨潮公告"
  },
  {
@@ -59,7 +106,7 @@
    "TIKR tracks 63 analysts on Nvidia.",
    "Chinese AI lab MiniMax says its 2.74-trillion-parameter M4 model, served on Huaw"
   ],
-  "seen_at": "2026-12-07",
+  "seen_at": "2026-12-08",
   "found_via": "Bing 新闻"
  },
  {
@@ -74,7 +121,7 @@
    "截至目前，2026年第四季度尚未结束， 公司全年经营成果仍受第四季度订单执行与收入确认、成本费用归集等因素影响，存在不确定性。",
    "公司根据项目需求采购华为昇腾服务器， 前三季度公司向华为采购昇腾服务器金额占公司采购总额的2.30%，相关业务规模较小，对公司业绩不构成重大影响。"
   ],
-  "seen_at": "2026-12-06",
+  "seen_at": "2026-12-08",
   "found_via": "Bing 新闻"
  },
  {
@@ -134,7 +181,7 @@
    "三、协议主要内容（一）协议主体甲方：广州市香江云瀚科技有限公司乙方：内蒙古云著智算产业园有限公司（二）协议主要内容1、业务内容：云著智算为香江云瀚提供数据中心资",
    "2、协议总金额：服务期限为5年，预计5年协议含税总金额约为人民币5.40亿元（依据协议服务期限、服务价格等要素测算，最终以实际结算为准）。"
   ],
-  "seen_at": "2026-12-07",
+  "seen_at": "2026-12-08",
   "found_via": "巨潮公告"
  },
  {
@@ -493,7 +540,7 @@
    "英伟达已向合作伙伴打过招呼，最终可能只能满足所订数量的5%至10%。",
    "对中国客户来说，RTX PRO 5500有一个很实在的优势：合规，能买。"
   ],
-  "seen_at": "2026-12-07",
+  "seen_at": "2026-12-08",
   "found_via": "人工转入"
  }
 ]
