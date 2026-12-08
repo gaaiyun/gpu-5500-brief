@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T19:30:00+08:00",
-  "agent": "cloud-routine",
+  "updated_at": "2026-12-08T19:51:33+08:00",
+  "agent": "actions-sweep+cloud-routine",
   "searched": [
     "RTX PRO 5500 China shipment allocation",
     "RTX PRO 5500 价格 现货 到货",
@@ -22,23 +22,99 @@
   ],
   "items": [
     {
-      "id": "seekingalpha-20261204-nvda-10q-delay",
-      "title": "英伟达推迟提交10-Q，称正重新评估部分台湾受控产品出货",
-      "published_at": "2026-12-04",
-      "publisher": "Seeking Alpha",
-      "source_type": "主流媒体",
-      "scope": "context",
-      "url": "https://seekingalpha.com/news/4679755-nvidia-delays-10-q-as-it-reevaluates-shipments-of-controlled-products",
+      "id": "finance-20261208-1cde69",
+      "title": "英伟达 RTX PRO 5500 或无法对华供货",
+      "published_at": "2026-12-08",
+      "publisher": "新浪财经",
+      "source_type": "行业媒体",
+      "url": "https://finance.sina.com.cn/wm/2026-12-08/doc-inkcmeei6682982.shtml",
       "grade": "B",
-      "summary": "英伟达12月4日提交12b-25延迟申报，称因董事会调查等原因无法按时提交10-Q；公司说正在重新评估部分在台湾的受控产品出货是否符合美国规定。据报道，延期期限到12月9日，董事会调查始于11月8日，已公布财报暂未发现错误。",
-      "impact": "推断：若台湾出货被重审，经台湾中转的货期可能拖长，5500到大陆的首批交付和渠道现货更难确定。",
-      "watch": "12月9日是否提交10-Q及台湾出货结论",
-      "corroboration": [
-        "https://www.thestandard.com.hk/finance/article/350521/Nvidia-delays-quarterly-filing-as-board-probes-CEO-Huang-export-control-practices",
-        "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-10-q-says-122219396.html"
-      ],
+      "summary": "《金融时报》报道，一名数据中心高管透露，英伟达已告知中国客户，RTX PRO 5500 GPU 发货的可能性不大。过去 5 个月，RTX 5090 在中国的价格已从 2 万元上涨至 5 万元，涨幅达 150%。",
+      "impact": "RTX PRO 5500 发货受阻可能直接导致国内相关采购计划搁置或延期，影响企业算力部署。",
+      "watch": "核实英伟达是否已正式通知客户无法发货，以及限制解除的可能性。",
+      "corroboration": [],
       "claims": [],
-      "checked_at": "2026-12-07"
+      "checked_at": "2026-12-08",
+      "found_via": "Bing 新闻"
+    },
+    {
+      "id": "sohu-20261208-5efa2b",
+      "title": "RTX PRO 5500，英伟达或暂停对国内发货",
+      "published_at": "2026-12-08",
+      "publisher": "搜狐号",
+      "source_type": "公众号",
+      "url": "https://www.sohu.com/a/1112000621_122504552",
+      "grade": "C",
+      "summary": "《金融时报》援引一名数据中心高管的话：英伟达已告知国内客户，RTX PRO 5500 不太可能发货。报道同时留了活口——英伟达重新评估业务后，这项限制有可能解除。业内估计英伟达 2027 年全球产能不超过 300 万张，规划未来一到两年生产约 600 万张。按每张约 1.1 万美元算，千万张订单对应约 1100 亿美元。",
+      "impact": "若英伟达暂停发货，国内企业将面临合规采购渠道收窄，可能被迫转向国产替代或寻找非官方渠道。",
+      "watch": "核实英伟达是否已正式通知客户无法发货，以及限制解除的可能性。",
+      "corroboration": [],
+      "claims": [
+        {
+          "text": "英伟达已告知国内客户，RTX PRO 5500 不太可能发货",
+          "status": "无出处",
+          "ref": ""
+        },
+        {
+          "text": "英伟达重新评估业务后，这项限制有可能解除",
+          "status": "无出处",
+          "ref": ""
+        },
+        {
+          "text": "英伟达 2027 年全球产能不超过 300 万张",
+          "status": "有出处",
+          "ref": "https://www.bnnbloomberg.ca/business/company-news/2026/10/20/bytedance-alibaba-tencent-place-over-us35-billion-worth-of-nvidia-chip-orders-reuters-exclusive/"
+        },
+        {
+          "text": "规划未来一到两年生产约 600 万张",
+          "status": "有出处",
+          "ref": "https://money.udn.com/money/story/5603/9856924"
+        },
+        {
+          "text": "按每张约 1.1 万美元算，千万张订单对应约 1100 亿美元",
+          "status": "无出处",
+          "ref": ""
+        }
+      ],
+      "checked_at": "2026-12-08",
+      "found_via": "Bing 新闻"
+    },
+    {
+      "id": "sohu-20261207-f013a9",
+      "title": "据称国内已订购超1000万张RTX PRO 5500，英伟达计划两年内产能600万张",
+      "published_at": "2026-12-07",
+      "publisher": "搜狐号",
+      "source_type": "公众号",
+      "url": "https://www.sohu.com/a/1111503737_122504552",
+      "grade": "C",
+      "summary": "据三位知情人士及两位英伟达员工透露，国内公司已订购超过1000万张RTX PRO 5500；英伟达计划未来一到两年内合计生产600万块；业内高管预计单卡定价约1.1万美元；机架服务器项目已暂停。",
+      "impact": "产能缺口（订单1000万 vs 产能600万）意味着即便价格稳定，实际到货量也可能受限，加剧交付不确定性。",
+      "watch": "核实订单与产能的具体统计口径及时间范围。",
+      "corroboration": [],
+      "claims": [
+        {
+          "text": "国内公司已订购超过1000万张RTX PRO 5500",
+          "status": "无出处",
+          "ref": ""
+        },
+        {
+          "text": "英伟达计划未来一到两年内合计生产600万块",
+          "status": "有出处",
+          "ref": "https://money.udn.com/money/story/5603/9856924"
+        },
+        {
+          "text": "业内高管预计单卡定价约1.1万美元",
+          "status": "有出处",
+          "ref": "https://money.udn.com/money/story/5603/9856924"
+        },
+        {
+          "text": "机架服务器项目已暂停",
+          "status": "无出处",
+          "ref": ""
+        }
+      ],
+      "checked_at": "2026-12-08",
+      "found_via": "Bing 新闻"
     },
     {
       "id": "opb-20261203-huang-senate",
@@ -366,86 +442,28 @@
         "https://www.cnbc.com/2026/11/13/nvidia-jensen-huang-washington-congress.html"
       ],
       "checked_at": "2026-11-14"
-    },
-    {
-      "id": "theinformation-20261112-remote-access-rule",
-      "title": "The Information：美国商务部拟定稿限制中国企业远程使用海外数据中心英伟达芯片的规则",
-      "published_at": "2026-11-12",
-      "publisher": "雅虎财经转引 The Information",
-      "source_type": "主流媒体",
-      "scope": "context",
-      "url": "https://finance.yahoo.com/technology/ai/articles/u-finalizing-rule-block-china-042215614.html",
-      "grade": "B",
-      "summary": "据 The Information 报道，美国商务部正在定稿一项规则，限制中国AI企业租用海外数据中心里的英伟达算力，原计划本月公布。据同一报道，BIS 还在考虑对按要求报告禁运国家客户及其算力规模的美国运营数据中心给予豁免，仍在与其他部门磋商。规则尚未发布。",
-      "impact": "推断：海外租算力这条路收窄后，中国买家更依赖境内到货的卡，5500不在出口限制内，大陆询价和订单压力可能加大。",
-      "watch": "规则是否在本月公布及适用国家范围；已被福布斯11-16更新",
-      "corroboration": [
-        "https://aiweekly.co/alerts/commerce-readies-rule-to-block-chinas-remote-ai-chip-access",
-        "https://www.forbes.com/sites/jonmarkman/2026/11/12/chinese-ai-firms-rush-to-rent-nvidia-chips-abroad-before-a-new-us-rule/",
-        "https://www.techtimes.com/articles/330620/20261113/chinese-firms-rush-reserve-nvidia-chip-capacity-reported-us-rule-requires-local-host-licenses.htm",
-        "https://qz.com/chinese-ai-firms-overseas-nvidia-capacity-crackdown-111226"
-      ],
-      "checked_at": "2026-11-14"
-    },
-    {
-      "id": "sohu-20261112-488c90",
-      "title": "杭州园林子公司拟采购3万片RTX PRO 5500 GPU",
-      "published_at": "2026-11-12",
-      "publisher": "搜狐号",
-      "source_type": "公众号",
-      "url": "https://www.sohu.com/a/1100664032_121010226",
-      "grade": "C",
-      "summary": "杭州园林控股子公司杭微天算11月11日公告，与云尖信息、华鲲振宇签署合同，拟合计采购3万片NVIDIA RTX PRO 5500 BLACKWELL GPU，具体数量以实际交付为准。",
-      "impact": "3万张的采购意向可能推高短期渠道需求，但公告提示交付存在较大不确定性，实际到货量可能低于预期。",
-      "watch": "核实3万张订单的最终交付进度及是否计入已收录的大厂订单总量。",
-      "corroboration": [],
-      "claims": [
-        {
-          "text": "拟合计采购3万片NVIDIA RTX PRO 5500 BLACKWELL GPU",
-          "status": "无出处",
-          "ref": ""
-        }
-      ],
-      "checked_at": "2026-11-14",
-      "found_via": "Bing 新闻"
-    },
-    {
-      "id": "thehill-20261111-ndaa-chip-limits",
-      "title": "美国国会借黄仁勋事件推动把对华芯片限制写入国防授权法案",
-      "published_at": "2026-11-11",
-      "publisher": "The Hill / 韩国时报转引路透",
-      "source_type": "主流媒体",
-      "scope": "context",
-      "url": "https://www.koreatimes.co.kr/world/20261111/us-lawmakers-push-for-tougher-china-export-controls-in-defense-bill-amid-nvidia-scrutiny",
-      "grade": "B",
-      "summary": "报道称，众议院民主党领袖杰弗里斯表示“强烈支持”参议院版国防授权法案（NDAA）中的芯片限制条款，议长约翰逊对政治新闻网Politico表示支持把出口管制写入法案。参议院版本含三项芯片出口法案。白宫未对相关措施置评。",
-      "impact": "推断：5500目前不在美方出口限制内，立法若落地主要抬高审批和交付的不确定性，对大陆报价偏向上行。",
-      "watch": "NDAA最终文本是否保留芯片条款",
-      "corroboration": [
-        "https://thehill.com/policy/technology/6210410-jeffries-backs-china-ai-chip-restrictions/",
-        "https://thehill.com/policy/technology/6211351-chip-export-restrictions-momentum-nvidia-huang/"
-      ],
-      "checked_at": "2026-11-11"
     }
   ],
   "leads": [
     {
-      "title": "Lutnick will face senators under oath on Nvidia on 17 December",
-      "publisher": "The Next Web",
-      "source_type": "行业媒体",
-      "url": "https://thenextweb.com/news/lutnick-nvidia-senate-banking-17-december-sworn-interview",
-      "published_at": "2026-12-04",
-      "found_via": "WebSearch",
-      "snippet": "Lutnick将于12月17日在参议院银行委员会就英伟达芯片出口接受质询，形式（公开/闭门）报道不一"
+      "title": "Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe",
+      "publisher": "Investing.com",
+      "source_type": "其他",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxON0luaG9iQXFuZWdkZzRhZjg4Y1I4WldsWGkzRlptcWkta3dPWXdiWGd2MWM5allRdWtVZGFUYzBlREc0TkV0RFhGVFdBbEpYV09ENW9VWm9JTVBnNE9QYUp3WkJGNkN5NWNfRXFPcTk2RG1xMTJreEUyZF9HeGVBVDJ1cWU4cGZSM1cxT0dMU2tHRjRqSXV5Z2hLY3Q0S3hrQ25nVHNlUnZfLXdQRUwxYWNoam1oNExDUjRtejNydWttQnlJbFlRdmtDWVZjMlk5N0N3dWIyd1dDcmJZV2d3QXpfd0w?oc=5",
+      "published_at": "2026-12-08",
+      "found_via": "Google 新闻",
+      "snippet": "",
+      "seen_at": "2026-12-08"
     },
     {
-      "title": "Nvidia Delays 10-Q, Flags Taiwan Shipments and Weak Controls",
-      "publisher": "AI Weekly",
+      "title": "Nvidia signals it is unlikely to ship RTX Pro 5500 chips to China as smuggling s",
+      "publisher": "PrimeXBT",
       "source_type": "其他",
-      "url": "https://aiweekly.co/alerts/nvidia-delays-10-q-flags-taiwan-shipments-and-weak-controls",
-      "published_at": "2026-12-04",
-      "found_via": "WebSearch",
-      "snippet": "12b-25文件提到重新评估部分台湾受控产品出货"
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2N6WGpHWlNvS0RlNUZXd2FPMVRDaXBlWTk2M0hsRGc5cEVvRF9mUW5vR25YQzRUY1FVdEtUV25rZUtzVENlRnZNWHQtNTcySGUzZEhrNUpoM2lNd2tuNF9OQndXcElwVGRuN0daZUhLUVlFSFNiem93cm5udUFRUVhJNVZpMjlzNFFJM3AtazVHcjJCTk5mZ0ozWjI1ZHc5NHFRaVc2X1l4LXc?oc=5",
+      "published_at": "2026-12-08",
+      "found_via": "Google 新闻",
+      "snippet": "",
+      "seen_at": "2026-12-08"
     },
     {
       "title": "卢特尼克同意12月17日就英伟达对华芯片出口出席参议院公开听证",
@@ -478,6 +496,16 @@
       "seen_at": "2026-12-06"
     },
     {
+      "title": "英伟达推迟提交10-Q，称正重新评估部分台湾受控产品出货",
+      "publisher": "Seeking Alpha",
+      "source_type": "主流媒体",
+      "url": "https://seekingalpha.com/news/4679755-nvidia-delays-10-q-as-it-reevaluates-shipments-of-controlled-products",
+      "published_at": "2026-12-04",
+      "found_via": "云端条目未通过复核",
+      "snippet": "英伟达12月4日提交12b-25延迟申报，称因董事会调查等原因无法按时提交10-Q；公司说正在重新评估部分在台湾的受控产品出货是否符合美国规定。据报道，延期期限到12月9日，董事会调查始于11月8日，已公布财报暂未发现错误。",
+      "seen_at": "2026-12-08"
+    },
+    {
       "title": "中企狂扫一千万颗阉割版显卡，黑市价被炒到天上",
       "publisher": "搜狐号",
       "source_type": "公众号",
@@ -496,6 +524,26 @@
       "found_via": "reading_room",
       "snippet": "2026年12月4日，英伟达向美国证券交易委员会提交监管文件，宣布就首席执行官黄仁勋可能存在的利益冲突展开调查，并推迟一份关键季度财报。",
       "seen_at": "2026-12-06"
+    },
+    {
+      "title": "Lutnick will face senators under oath on Nvidia on 17 December",
+      "publisher": "The Next Web",
+      "source_type": "行业媒体",
+      "url": "https://thenextweb.com/news/lutnick-nvidia-senate-banking-17-december-sworn-interview",
+      "published_at": "2026-12-04",
+      "found_via": "WebSearch",
+      "snippet": "Lutnick将于12月17日在参议院银行委员会就英伟达芯片出口接受质询，形式（公开/闭门）报道不一",
+      "seen_at": "2026-12-08"
+    },
+    {
+      "title": "Nvidia Delays 10-Q, Flags Taiwan Shipments and Weak Controls",
+      "publisher": "AI Weekly",
+      "source_type": "其他",
+      "url": "https://aiweekly.co/alerts/nvidia-delays-10-q-flags-taiwan-shipments-and-weak-controls",
+      "published_at": "2026-12-04",
+      "found_via": "WebSearch",
+      "snippet": "12b-25文件提到重新评估部分台湾受控产品出货",
+      "seen_at": "2026-12-08"
     },
     {
       "title": "中国企业订购逾千万块英伟达GPU 韩国半导体业有望受益",
@@ -646,63 +694,10 @@
       "found_via": "Bing 新闻",
       "snippet": "随着NVIDIA抢攻中国AI市场的计划受阻，三星电子（Samsung Electronics）与SK海力士（SK Hynix）原本期待的GDDR7需求成长，也增添不确定性。路 ...",
       "seen_at": "2026-11-26"
-    },
-    {
-      "title": "同一颗GB202芯片,两种截然不同的命运:RTX 5090与RTX PRO 5500深度解析!",
-      "publisher": "中能云计算",
-      "source_type": "公众号",
-      "url": "https://weixin.sogou.com/weixin?type=2&query=%E5%90%8C%E4%B8%80%E9%A2%97GB202%E8%8A%AF%E7%89%87%2C%E4%B8%A4%E7%A7%8D%E6%88%AA%E7%84%B6%E4%B8%8D%E5%90%8C%E7%9A%84%E5%91%BD%E8%BF%90%3ARTX%205090%E4%B8%8ERTX%20PRO%205500%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90%21",
-      "published_at": "2026-11-23",
-      "found_via": "搜狗微信",
-      "snippet": "RTX PRO 5500:容量与可靠性的胜利专业卡则选择了完全不同的路线.RTX PRO 5500将显存容量拔高到了惊人的84GB,是RTX ...",
-      "seen_at": "2026-11-24"
-    },
-    {
-      "title": "RTX PRO 5500与Intel CRI来了,国产加速卡如何应对?",
-      "publisher": "Quantum AI Infra",
-      "source_type": "公众号",
-      "url": "https://weixin.sogou.com/weixin?type=2&query=RTX%20PRO%205500%E4%B8%8EIntel%20CRI%E6%9D%A5%E4%BA%86%2C%E5%9B%BD%E4%BA%A7%E5%8A%A0%E9%80%9F%E5%8D%A1%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9%3F",
-      "published_at": "2026-11-23",
-      "found_via": "搜狗微信",
-      "snippet": "RTX PRO 5500与Intel产品示意图三句话RTX PRO 5500Intel CRI定... SMM在2026年10月13日记录过9.5万元/张预售报价.历史市场估...",
-      "seen_at": "2026-11-23"
-    },
-    {
-      "title": "同是84G显存|RTX PRO 5500和6000D怎么选",
-      "publisher": "昇伟线程",
-      "source_type": "公众号",
-      "url": "https://weixin.sogou.com/weixin?type=2&query=%E5%90%8C%E6%98%AF84G%E6%98%BE%E5%AD%98%7CRTX%20PRO%205500%E5%92%8C6000D%E6%80%8E%E4%B9%88%E9%80%89",
-      "published_at": "2026-11-23",
-      "found_via": "搜狗微信",
-      "snippet": "最近好多人问我:想在本地跑大模型、做渲染,RTX PRO 5500和6000D选哪个? 两张都是84G显存,看着像双胞胎,傻傻分不清. ...",
-      "seen_at": "2026-11-23"
-    },
-    {
-      "title": "专家访谈摘要:英伟达RTX Pro 5500供应缺口以及寒武纪、平头哥、壁仞等国产AI芯片竞争格局分析",
-      "publisher": "Alpha内参",
-      "source_type": "公众号",
-      "url": "https://weixin.sogou.com/weixin?type=2&query=%E4%B8%93%E5%AE%B6%E8%AE%BF%E8%B0%88%E6%91%98%E8%A6%81%3A%E8%8B%B1%E4%BC%9F%E8%BE%BERTX%20Pro%205500%E4%BE%9B%E5%BA%94%E7%BC%BA%E5%8F%A3%E4%BB%A5%E5%8F%8A%E5%AF%92%E6%AD%A6%E7%BA%AA%E3%80%81%E5%B9%B3%E5%A4%B4%E5%93%A5%E3%80%81%E5%A3%81%E4%BB%9E%E7%AD%89%E5%9B%BD%E4%BA%A7AI%E8%8A%AF%E7%89%87%E7%AB%9E%E4%BA%89%E6%A0%BC%E5%B1%80%E5%88%86%E6%9E%90",
-      "published_at": "2026-11-23",
-      "found_via": "搜狗微信",
-      "snippet": "访谈时间:2026年11月 | 受访人:行业专家 一、RTX Pro 5500的订单与供需缺口• 主要OEM厂商汇总的RTX Pro 5500在手订单接...",
-      "seen_at": "2026-11-23"
     }
   ],
-  "mentions": [
-    {
-      "date": "2026-11-23",
-      "publisher": "Quantum AI Infra",
-      "low": 95000,
-      "high": 95000,
-      "url": "https://weixin.sogou.com/weixin?type=2&query=RTX%20PRO%205500%E4%B8%8EIntel%20CRI%E6%9D%A5%E4%BA%86%2C%E5%9B%BD%E4%BA%A7%E5%8A%A0%E9%80%9F%E5%8D%A1%E5%A6%82%E4%BD%95%E5%BA%94%E5%AF%B9%3F",
-      "found_via": "搜狗微信"
-    }
-  ],
+  "mentions": [],
   "heat": {
-    "2026-11-07": {
-      "media": 8,
-      "wechat": 3
-    },
     "2026-11-08": {
       "media": 6,
       "wechat": 1
@@ -812,8 +807,12 @@
       "wechat": 0
     },
     "2026-12-07": {
-      "media": 4,
-      "wechat": 0
+      "media": 9,
+      "wechat": 1
+    },
+    "2026-12-08": {
+      "media": 14,
+      "wechat": 1
     }
   },
   "take": {
@@ -821,16 +820,19 @@
     "text": "今天新增一条：英伟达因董事会调查推迟10-Q，并称重新评估部分台湾受控产品出货，5500首批交付时点更难判断。微盟约8.6万-8.65万元仍是唯一公开合同价；12月17日卢特尼克听证是下个节点。"
   },
   "sweep": {
-    "date": "2026-12-07",
-    "candidates": 1,
-    "read": 0,
-    "added": [],
+    "date": "2026-12-08",
+    "candidates": 4,
+    "read": 3,
+    "added": [
+      "finance-20261208-1cde69",
+      "sohu-20261208-5efa2b"
+    ],
     "corroborated": 0,
-    "model": null,
+    "model": "@cf/zai-org/glm-4.7-flash",
     "notes": [
-      "云端条目未通过复核 https://www.ibtimes.co.uk/lutnick-senate-hearing-nvidia-amd-chips-china-1836269：原文没有这些数字",
-      "GDELT \"RTX PRO 5500\" 失败：HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=12)",
-      "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
+      "云端条目未通过复核 https://seekingalpha.com/news/4679755-nvidia-delays-10-q-as-it-reevaluates-shipments-of-controlled-products：原文没有这些数字",
+      "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300",
+      "无关：https://news.mydrivers.com/1/1171/1171770.htm"
     ]
   }
 }

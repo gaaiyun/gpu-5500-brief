@@ -1,5 +1,151 @@
 [
  {
+  "url": "https://www.sohu.com/a/1112011918_122541921",
+  "title": "黄仁勋遭两党轮番追问，英伟达想赚钱，美国却怕中国追上",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-08",
+  "scope": "context",
+  "snippets": [
+   "12 月 3 日，英伟达老板黄仁勋坐在美国参议院银行委员会的听证席上，两党议员轮流提问。",
+   "美国国会研究处 12 月 2 日发布的半导体出口管制报告，也梳理了英伟达对华政策变化、芯片经东南亚转运如何监管等问题。",
+   "英伟达在财务文件里说，有些 H200 虽然获准卖给指定的中国客户，但受国内采购限制，货还是卖不完。"
+  ],
+  "seen_at": "2026-12-08",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1112000621_122504552",
+  "title": "RTX PRO 5500，英伟达或暂停对国内发货",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-08",
+  "scope": "5500",
+  "snippets": [
+   "RTX PRO 5500，即使合规，英伟达可能也不向国内发货了。",
+   "12 月 8 日，《金融时报》援引一名数据中心高管的话：英伟达已告知国内客户，RTX PRO 5500 不太可能发货。",
+   "RTX PRO 5500 是英伟达 9 月推出的工作站级专业卡，基于 Blackwell 架构，配 84GB GDDR7 显存，定位是桌面工作站，不是数据中心卡",
+   "按同一评分换算，一张 H100 约等于 3.3 张 RTX PRO 5500，一张 B200 约等于 7.6 张。",
+   "业内估计英伟达 2027 年全球产能不超过 300 万张，规划未来一到两年生产约 600 万张。",
+   "按每张约 1.1 万美元算，千万张订单对应约 1100 亿美元——但这是意向订单，不是已经落袋的收入，真正到手的可能只有零头。"
+  ],
+  "seen_at": "2026-12-08",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1111892528_123405",
+  "title": "英伟达的缺口，正在被昇腾、平头哥、摩尔线程等国产芯片填补",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-08",
+  "scope": "context",
+  "snippets": [
+   "路透社引了四个知情人士的话，腾讯、阿里等正在改2027年的算力预算，原本买英伟达芯片和租算力的钱，有一部分转给国内厂商。",
+   "腾讯原计划2027年在英伟达芯片上至少花300亿元，现在考虑把买卡和租算力的预算最多一半转给国内供应商。",
+   "阿里更直接，吴泳铭说2027年以后，绝大部分新增AI芯片供应来自平头哥。",
+   "英伟达34%，出货降44%，华为28%，平头哥7%，昆仑芯4%，寒武纪5%。",
+   "到今年2月累计交付47万片，按IDC的口径，一季度在国内AI芯片厂商里排到第二。"
+  ],
+  "seen_at": "2026-12-08",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://news.mydrivers.com/1/1171/1171770.htm",
+  "title": "英伟达GPU越炒越贵！RTX 5090价格飙至5万元：涨幅超150%",
+  "publisher": "快科技",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-08",
+  "scope": "5500",
+  "snippets": [
+   "快科技12月8日消息，据报道， 随着美国加强打击通过东南亚向第三国转运受限制英伟达AI芯片的行为，第三方芯片采购商正在将目光转向欧洲，英国、法国、德国和丹麦等国",
+   "销售商透露， 英伟达RTX 5090显卡过去5个月的非官方渠道的价格从2万元上涨至5万元，涨幅达到150%。",
+   "此前获得美国出口许可的英伟达H200，以及面向专业计算市场的RTX Pro 5500，实际交付仍存在不确定性。",
+   "据国内某大型科技企业称，合计订购约200万颗RTX Pro 5500，但目前仍难以确认具体交付时间。"
+  ],
+  "seen_at": "2026-12-08",
+  "found_via": "快科技"
+ },
+ {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-facing-china-problem-050400104.html",
+  "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-08",
+  "scope": "context",
+  "snippets": [
+   "Futurum Group puts Nvidia's share of data center GPUs above 95%, against about 4",
+   "Licensing rules on its MI308 chip led to about $440 million in net inventory and",
+   "It lost another 4.98% Monday, closing at $428.69, as Nvidia's late filing added "
+  ],
+  "seen_at": "2026-12-08",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.sina.com.cn/wm/2026-12-08/doc-inkcmeei6682982.shtml",
+  "title": "英伟达 RTX PRO 5500 或无法对华供货！",
+  "publisher": "新浪财经",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-08",
+  "scope": "5500",
+  "snippets": [
+   "2026 年 12 月 8 日，据《金融时报》报道，一名数据中心高管透露，英伟达已告知中国客户，RTX PRO 5500 GPU 发货的可能性不大。",
+   "过去 5 个月，英伟达 RTX 5090 在中国的价格已从 2 万元上涨至 5 万元，涨幅达 150%。",
+   "RTX PRO 5500 是英伟达基于 Blackwell 架构推出的专业工作站 GPU，配备 84GB GDDR7 显存。",
+   "03 / 暗盘原油、黄金走高，比特币2日暴跌23%，加密货币市值跌破2万亿美元，美伊冲突传来最新消息",
+   "03 / 英伟达危机远未结束！",
+   "02 / 一笔400万元贷款牵出11个关联账户 警方破获空壳公司套贷案，受托支付风控闸门何以失守"
+  ],
+  "seen_at": "2026-12-08",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1111503737_122504552",
+  "title": "订单1000万、产能600万，英伟达桌面卡成国内AI训练备选方案",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-07",
+  "scope": "5500",
+  "snippets": [
+   "1000 万块 订单，对上 600 万块 产能——这个缺口，就是当下 AI 算力紧张最直白的注脚。",
+   "据三位知情人士中的一位及两位英伟达员工透露，国内公司已订购超过 1000 万块英伟达 RTX PRO 5500——一款面向桌面/工作站场景、符合现行出口规定的显",
+   "而这两位员工表示，英伟达目前的计划是未来一到两年内合计生产 600 万块。",
+   "业内高管预计单卡定价在 1.1 万美元 左右，仅这 600 万块的货值就约 660 亿美元。",
+   "这里有个绕不开的落差： 订单 1000 万，产能 600 万 。",
+   "围绕 RTX PRO 5500，英伟达还在做一件更\"重\"的事：开发配套整机架服务器，一个机架可容纳 256 颗芯片，售价约 600 万美元 （含芯片与其他部件）"
+  ],
+  "seen_at": "2026-12-08",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261207-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%A3%8E%E6%B3%A2%E5%8F%91%E9%85%B5-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E6%8B%9F%E6%94%B6%E7%B4%A7%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6",
+  "title": "英伟达风波发酵 美国国会拟收紧对华芯片出口管制",
+  "publisher": "法广",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-07",
+  "scope": "context",
+  "snippets": [
+   "提出法案的共和党参议员汤姆·科顿11月底说，就中国获取美国芯片而言，英伟达风波只是整个问题的一部分。"
+  ],
+  "seen_at": "2026-12-08",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+  "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+  "publisher": "CNBC",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-07",
+  "scope": "context",
+  "snippets": [
+   "Chip analyst Patrick Moorhead, who worked at AMD from 2000-2011, told CNBC, \"Unl",
+   "1 closed-door hearing, House leaders questioned Huang about his affair with Alic",
+   "2 interview that Teter couldn't give clear answers about Nvidia's export control",
+   "Nvidia holds more than 95% of the data center GPU market, while AMD has about 4."
+  ],
+  "seen_at": "2026-12-08",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF",
   "title": "摩尔线程：摩尔线程关于面向大模型训练的20,000卡全功能GPU产品交付及智算集群点亮进展的自愿性披露公告",
   "publisher": "巨潮资讯",
@@ -12,8 +158,19 @@
    "终端客户通过OEM及经销渠道向公司下达订单，公司主要提供基于MTTS5000的全功能GPU产品。",
    "根据公司经营情况统计，公司就该项目累计订单对应的GPU产品数量已达20,000卡，相关订单涉及产品已全部完成交付。"
   ],
-  "seen_at": "2026-12-07",
+  "seen_at": "2026-12-08",
   "found_via": "巨潮公告"
+ },
+ {
+  "url": "https://news.ifeng.com/c/8yfXvP3QSdM",
+  "title": "华为昇腾概念炒出“7天5板”！深圳华强：AI算力收入占比不足0.4%",
+  "publisher": "凤凰网",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-07",
+  "scope": "context",
+  "snippets": [],
+  "seen_at": "2026-12-08",
+  "found_via": "Bing 新闻"
  },
  {
   "url": "https://news.qq.com/rain/a/20261207A06FIT00",
@@ -59,7 +216,7 @@
    "TIKR tracks 63 analysts on Nvidia.",
    "Chinese AI lab MiniMax says its 2.74-trillion-parameter M4 model, served on Huaw"
   ],
-  "seen_at": "2026-12-07",
+  "seen_at": "2026-12-08",
   "found_via": "Bing 新闻"
  },
  {
@@ -74,7 +231,7 @@
    "截至目前，2026年第四季度尚未结束， 公司全年经营成果仍受第四季度订单执行与收入确认、成本费用归集等因素影响，存在不确定性。",
    "公司根据项目需求采购华为昇腾服务器， 前三季度公司向华为采购昇腾服务器金额占公司采购总额的2.30%，相关业务规模较小，对公司业绩不构成重大影响。"
   ],
-  "seen_at": "2026-12-06",
+  "seen_at": "2026-12-08",
   "found_via": "Bing 新闻"
  },
  {
@@ -116,7 +273,7 @@
   "snippets": [
    "根据英伟达提交的文件，公司需要更多时间完成季度10-Q报告，并计划在允许的延长期限内提交。"
   ],
-  "seen_at": "2026-12-07",
+  "seen_at": "2026-12-08",
   "found_via": "Bing 新闻"
  },
  {
@@ -134,7 +291,7 @@
    "三、协议主要内容（一）协议主体甲方：广州市香江云瀚科技有限公司乙方：内蒙古云著智算产业园有限公司（二）协议主要内容1、业务内容：云著智算为香江云瀚提供数据中心资",
    "2、协议总金额：服务期限为5年，预计5年协议含税总金额约为人民币5.40亿元（依据协议服务期限、服务价格等要素测算，最终以实际结算为准）。"
   ],
-  "seen_at": "2026-12-07",
+  "seen_at": "2026-12-08",
   "found_via": "巨潮公告"
  },
  {
@@ -477,23 +634,5 @@
   ],
   "seen_at": "2026-12-05",
   "found_via": "Bing 新闻"
- },
- {
-  "url": "https://news.qq.com/rain/a/20261021A07X2300",
-  "title": "2300多亿抢工作站显卡，大厂等它来救急",
-  "publisher": "腾讯新闻",
-  "source_type": "公众号",
-  "published_at": "2026-10-21",
-  "scope": "5500",
-  "snippets": [
-   "近日，据路透社报道，三家中国互联网大厂合计订购了超过300万块 英伟达 RTX PRO 5500 显卡。",
-   "按照每块约11400美元的目录价计算，这批订单的潜在金额超过350亿美元。",
-   "要知道，RTX PRO 5500是一张工作站显卡。",
-   "据报道，中国客户对这款卡的总订单已经超过600万块，而英伟达告诉合作伙伴，2027年这款卡的全球产量，可能不超过300万块。",
-   "英伟达已向合作伙伴打过招呼，最终可能只能满足所订数量的5%至10%。",
-   "对中国客户来说，RTX PRO 5500有一个很实在的优势：合规，能买。"
-  ],
-  "seen_at": "2026-12-07",
-  "found_via": "人工转入"
  }
 ]
