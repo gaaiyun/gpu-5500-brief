@@ -1,5 +1,38 @@
 [
  {
+  "url": "https://www.sohu.com/a/1112011918_122541921",
+  "title": "黄仁勋遭两党轮番追问，英伟达想赚钱，美国却怕中国追上",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-08",
+  "scope": "context",
+  "snippets": [
+   "12 月 3 日，英伟达老板黄仁勋坐在美国参议院银行委员会的听证席上，两党议员轮流提问。",
+   "美国国会研究处 12 月 2 日发布的半导体出口管制报告，也梳理了英伟达对华政策变化、芯片经东南亚转运如何监管等问题。",
+   "英伟达在财务文件里说，有些 H200 虽然获准卖给指定的中国客户，但受国内采购限制，货还是卖不完。"
+  ],
+  "seen_at": "2026-12-08",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1112000621_122504552",
+  "title": "RTX PRO 5500，英伟达或暂停对国内发货",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-08",
+  "scope": "5500",
+  "snippets": [
+   "RTX PRO 5500，即使合规，英伟达可能也不向国内发货了。",
+   "12 月 8 日，《金融时报》援引一名数据中心高管的话：英伟达已告知国内客户，RTX PRO 5500 不太可能发货。",
+   "RTX PRO 5500 是英伟达 9 月推出的工作站级专业卡，基于 Blackwell 架构，配 84GB GDDR7 显存，定位是桌面工作站，不是数据中心卡",
+   "按同一评分换算，一张 H100 约等于 3.3 张 RTX PRO 5500，一张 B200 约等于 7.6 张。",
+   "业内估计英伟达 2027 年全球产能不超过 300 万张，规划未来一到两年生产约 600 万张。",
+   "按每张约 1.1 万美元算，千万张订单对应约 1100 亿美元——但这是意向订单，不是已经落袋的收入，真正到手的可能只有零头。"
+  ],
+  "seen_at": "2026-12-08",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1111892528_123405",
   "title": "英伟达的缺口，正在被昇腾、平头哥、摩尔线程等国产芯片填补",
   "publisher": "搜狐号",
@@ -17,6 +50,22 @@
   "found_via": "Bing 新闻"
  },
  {
+  "url": "https://news.mydrivers.com/1/1171/1171770.htm",
+  "title": "英伟达GPU越炒越贵！RTX 5090价格飙至5万元：涨幅超150%",
+  "publisher": "快科技",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-08",
+  "scope": "5500",
+  "snippets": [
+   "快科技12月8日消息，据报道， 随着美国加强打击通过东南亚向第三国转运受限制英伟达AI芯片的行为，第三方芯片采购商正在将目光转向欧洲，英国、法国、德国和丹麦等国",
+   "销售商透露， 英伟达RTX 5090显卡过去5个月的非官方渠道的价格从2万元上涨至5万元，涨幅达到150%。",
+   "此前获得美国出口许可的英伟达H200，以及面向专业计算市场的RTX Pro 5500，实际交付仍存在不确定性。",
+   "据国内某大型科技企业称，合计订购约200万颗RTX Pro 5500，但目前仍难以确认具体交付时间。"
+  ],
+  "seen_at": "2026-12-08",
+  "found_via": "快科技"
+ },
+ {
   "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-facing-china-problem-050400104.html",
   "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
   "publisher": "雅虎财经",
@@ -27,6 +76,24 @@
    "Futurum Group puts Nvidia's share of data center GPUs above 95%, against about 4",
    "Licensing rules on its MI308 chip led to about $440 million in net inventory and",
    "It lost another 4.98% Monday, closing at $428.69, as Nvidia's late filing added "
+  ],
+  "seen_at": "2026-12-08",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.sina.com.cn/wm/2026-12-08/doc-inkcmeei6682982.shtml",
+  "title": "英伟达 RTX PRO 5500 或无法对华供货！",
+  "publisher": "新浪财经",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-08",
+  "scope": "5500",
+  "snippets": [
+   "2026 年 12 月 8 日，据《金融时报》报道，一名数据中心高管透露，英伟达已告知中国客户，RTX PRO 5500 GPU 发货的可能性不大。",
+   "过去 5 个月，英伟达 RTX 5090 在中国的价格已从 2 万元上涨至 5 万元，涨幅达 150%。",
+   "RTX PRO 5500 是英伟达基于 Blackwell 架构推出的专业工作站 GPU，配备 84GB GDDR7 显存。",
+   "03 / 暗盘原油、黄金走高，比特币2日暴跌23%，加密货币市值跌破2万亿美元，美伊冲突传来最新消息",
+   "03 / 英伟达危机远未结束！",
+   "02 / 一笔400万元贷款牵出11个关联账户 警方破获空壳公司套贷案，受托支付风控闸门何以失守"
   ],
   "seen_at": "2026-12-08",
   "found_via": "Bing 新闻"
@@ -93,6 +160,17 @@
   ],
   "seen_at": "2026-12-08",
   "found_via": "巨潮公告"
+ },
+ {
+  "url": "https://news.ifeng.com/c/8yfXvP3QSdM",
+  "title": "华为昇腾概念炒出“7天5板”！深圳华强：AI算力收入占比不足0.4%",
+  "publisher": "凤凰网",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-07",
+  "scope": "context",
+  "snippets": [],
+  "seen_at": "2026-12-08",
+  "found_via": "Bing 新闻"
  },
  {
   "url": "https://news.qq.com/rain/a/20261207A06FIT00",
@@ -195,7 +273,7 @@
   "snippets": [
    "根据英伟达提交的文件，公司需要更多时间完成季度10-Q报告，并计划在允许的延长期限内提交。"
   ],
-  "seen_at": "2026-12-07",
+  "seen_at": "2026-12-08",
   "found_via": "Bing 新闻"
  },
  {
@@ -556,23 +634,5 @@
   ],
   "seen_at": "2026-12-05",
   "found_via": "Bing 新闻"
- },
- {
-  "url": "https://news.qq.com/rain/a/20261021A07X2300",
-  "title": "2300多亿抢工作站显卡，大厂等它来救急",
-  "publisher": "腾讯新闻",
-  "source_type": "公众号",
-  "published_at": "2026-10-21",
-  "scope": "5500",
-  "snippets": [
-   "近日，据路透社报道，三家中国互联网大厂合计订购了超过300万块 英伟达 RTX PRO 5500 显卡。",
-   "按照每块约11400美元的目录价计算，这批订单的潜在金额超过350亿美元。",
-   "要知道，RTX PRO 5500是一张工作站显卡。",
-   "据报道，中国客户对这款卡的总订单已经超过600万块，而英伟达告诉合作伙伴，2027年这款卡的全球产量，可能不超过300万块。",
-   "英伟达已向合作伙伴打过招呼，最终可能只能满足所订数量的5%至10%。",
-   "对中国客户来说，RTX PRO 5500有一个很实在的优势：合规，能买。"
-  ],
-  "seen_at": "2026-12-08",
-  "found_via": "人工转入"
  }
 ]

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T16:28:07+08:00",
+  "updated_at": "2026-12-08T19:51:33+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -23,6 +23,64 @@
     "巨潮公告 GPU / 英伟达 / 算力 / 采购合同 / 日常经营合同 / 重大合同"
   ],
   "items": [
+    {
+      "id": "finance-20261208-1cde69",
+      "title": "英伟达 RTX PRO 5500 或无法对华供货",
+      "published_at": "2026-12-08",
+      "publisher": "新浪财经",
+      "source_type": "行业媒体",
+      "url": "https://finance.sina.com.cn/wm/2026-12-08/doc-inkcmeei6682982.shtml",
+      "grade": "B",
+      "summary": "《金融时报》报道，一名数据中心高管透露，英伟达已告知中国客户，RTX PRO 5500 GPU 发货的可能性不大。过去 5 个月，RTX 5090 在中国的价格已从 2 万元上涨至 5 万元，涨幅达 150%。",
+      "impact": "RTX PRO 5500 发货受阻可能直接导致国内相关采购计划搁置或延期，影响企业算力部署。",
+      "watch": "核实英伟达是否已正式通知客户无法发货，以及限制解除的可能性。",
+      "corroboration": [],
+      "claims": [],
+      "checked_at": "2026-12-08",
+      "found_via": "Bing 新闻"
+    },
+    {
+      "id": "sohu-20261208-5efa2b",
+      "title": "RTX PRO 5500，英伟达或暂停对国内发货",
+      "published_at": "2026-12-08",
+      "publisher": "搜狐号",
+      "source_type": "公众号",
+      "url": "https://www.sohu.com/a/1112000621_122504552",
+      "grade": "C",
+      "summary": "《金融时报》援引一名数据中心高管的话：英伟达已告知国内客户，RTX PRO 5500 不太可能发货。报道同时留了活口——英伟达重新评估业务后，这项限制有可能解除。业内估计英伟达 2027 年全球产能不超过 300 万张，规划未来一到两年生产约 600 万张。按每张约 1.1 万美元算，千万张订单对应约 1100 亿美元。",
+      "impact": "若英伟达暂停发货，国内企业将面临合规采购渠道收窄，可能被迫转向国产替代或寻找非官方渠道。",
+      "watch": "核实英伟达是否已正式通知客户无法发货，以及限制解除的可能性。",
+      "corroboration": [],
+      "claims": [
+        {
+          "text": "英伟达已告知国内客户，RTX PRO 5500 不太可能发货",
+          "status": "无出处",
+          "ref": ""
+        },
+        {
+          "text": "英伟达重新评估业务后，这项限制有可能解除",
+          "status": "无出处",
+          "ref": ""
+        },
+        {
+          "text": "英伟达 2027 年全球产能不超过 300 万张",
+          "status": "有出处",
+          "ref": "https://www.bnnbloomberg.ca/business/company-news/2026/10/20/bytedance-alibaba-tencent-place-over-us35-billion-worth-of-nvidia-chip-orders-reuters-exclusive/"
+        },
+        {
+          "text": "规划未来一到两年生产约 600 万张",
+          "status": "有出处",
+          "ref": "https://money.udn.com/money/story/5603/9856924"
+        },
+        {
+          "text": "按每张约 1.1 万美元算，千万张订单对应约 1100 亿美元",
+          "status": "无出处",
+          "ref": ""
+        }
+      ],
+      "checked_at": "2026-12-08",
+      "found_via": "Bing 新闻"
+    },
     {
       "id": "sohu-20261207-f013a9",
       "title": "据称国内已订购超1000万张RTX PRO 5500，英伟达计划两年内产能600万张",
@@ -386,48 +444,6 @@
         "https://www.cnbc.com/2026/11/13/nvidia-jensen-huang-washington-congress.html"
       ],
       "checked_at": "2026-11-14"
-    },
-    {
-      "id": "theinformation-20261112-remote-access-rule",
-      "title": "The Information：美国商务部拟定稿限制中国企业远程使用海外数据中心英伟达芯片的规则",
-      "published_at": "2026-11-12",
-      "publisher": "雅虎财经转引 The Information",
-      "source_type": "主流媒体",
-      "scope": "context",
-      "url": "https://finance.yahoo.com/technology/ai/articles/u-finalizing-rule-block-china-042215614.html",
-      "grade": "B",
-      "summary": "据 The Information 报道，美国商务部正在定稿一项规则，限制中国AI企业租用海外数据中心里的英伟达算力，原计划本月公布。据同一报道，BIS 还在考虑对按要求报告禁运国家客户及其算力规模的美国运营数据中心给予豁免，仍在与其他部门磋商。规则尚未发布。",
-      "impact": "推断：海外租算力这条路收窄后，中国买家更依赖境内到货的卡，5500不在出口限制内，大陆询价和订单压力可能加大。",
-      "watch": "规则是否在本月公布及适用国家范围；已被福布斯11-16更新",
-      "corroboration": [
-        "https://aiweekly.co/alerts/commerce-readies-rule-to-block-chinas-remote-ai-chip-access",
-        "https://www.forbes.com/sites/jonmarkman/2026/11/12/chinese-ai-firms-rush-to-rent-nvidia-chips-abroad-before-a-new-us-rule/",
-        "https://www.techtimes.com/articles/330620/20261113/chinese-firms-rush-reserve-nvidia-chip-capacity-reported-us-rule-requires-local-host-licenses.htm",
-        "https://qz.com/chinese-ai-firms-overseas-nvidia-capacity-crackdown-111226"
-      ],
-      "checked_at": "2026-11-14"
-    },
-    {
-      "id": "sohu-20261112-488c90",
-      "title": "杭州园林子公司拟采购3万片RTX PRO 5500 GPU",
-      "published_at": "2026-11-12",
-      "publisher": "搜狐号",
-      "source_type": "公众号",
-      "url": "https://www.sohu.com/a/1100664032_121010226",
-      "grade": "C",
-      "summary": "杭州园林控股子公司杭微天算11月11日公告，与云尖信息、华鲲振宇签署合同，拟合计采购3万片NVIDIA RTX PRO 5500 BLACKWELL GPU，具体数量以实际交付为准。",
-      "impact": "3万张的采购意向可能推高短期渠道需求，但公告提示交付存在较大不确定性，实际到货量可能低于预期。",
-      "watch": "核实3万张订单的最终交付进度及是否计入已收录的大厂订单总量。",
-      "corroboration": [],
-      "claims": [
-        {
-          "text": "拟合计采购3万片NVIDIA RTX PRO 5500 BLACKWELL GPU",
-          "status": "无出处",
-          "ref": ""
-        }
-      ],
-      "checked_at": "2026-11-14",
-      "found_via": "Bing 新闻"
     }
   ],
   "leads": [
@@ -797,8 +813,8 @@
       "wechat": 1
     },
     "2026-12-08": {
-      "media": 9,
-      "wechat": 0
+      "media": 14,
+      "wechat": 1
     }
   },
   "take": {
@@ -807,14 +823,18 @@
   },
   "sweep": {
     "date": "2026-12-08",
-    "candidates": 1,
-    "read": 0,
-    "added": [],
+    "candidates": 4,
+    "read": 3,
+    "added": [
+      "finance-20261208-1cde69",
+      "sohu-20261208-5efa2b"
+    ],
     "corroborated": 0,
-    "model": null,
+    "model": "@cf/zai-org/glm-4.7-flash",
     "notes": [
       "云端条目未通过复核 https://seekingalpha.com/news/4679755-nvidia-delays-10-q-as-it-reevaluates-shipments-of-controlled-products：原文没有这些数字",
-      "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
+      "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300",
+      "无关：https://news.mydrivers.com/1/1171/1171770.htm"
     ]
   }
 }
