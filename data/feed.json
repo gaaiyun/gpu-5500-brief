@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T07:06:13+08:00",
+  "updated_at": "2026-12-08T08:30:24+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -773,7 +773,7 @@
       "wechat": 0
     },
     "2026-12-07": {
-      "media": 4,
+      "media": 5,
       "wechat": 1
     },
     "2026-12-08": {
@@ -787,13 +787,11 @@
   },
   "sweep": {
     "date": "2026-12-08",
-    "candidates": 2,
-    "read": 1,
-    "added": [
-      "sohu-20261207-f013a9"
-    ],
+    "candidates": 1,
+    "read": 0,
+    "added": [],
     "corroborated": 0,
-    "model": "@cf/zai-org/glm-4.7-flash",
+    "model": null,
     "notes": [
       "云端条目未通过复核 https://seekingalpha.com/news/4679755-nvidia-delays-10-q-as-it-reevaluates-shipments-of-controlled-products：原文没有这些数字",
       "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
