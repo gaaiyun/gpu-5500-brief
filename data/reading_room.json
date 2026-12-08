@@ -1,5 +1,40 @@
 [
  {
+  "url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225714175.PDF",
+  "title": "阳光股份：关于签署日常经营重大合同的进展公告",
+  "publisher": "巨潮资讯",
+  "source_type": "公告",
+  "published_at": "2026-12-09",
+  "scope": "context",
+  "snippets": [
+   "3、本协议所涉及的服务器设备尚需统筹采购，受市场供需、行业政策及供应链稳定性影响，可能面临采购难度加大、成本波动、供应商无法持续稳定供货以及设备和配件无法按期齐",
+   "4、本协议总金额较高，服务器设备采购支出规模较大，采购资金来源于公司自有资金及自筹资金，若公司无法及时、足额筹集到相关款项，则本次采购存在因采购支付款项不能及时",
+   "5、本次采购资金主要来源于自有资金及自筹资金，预计会提升公司资产负债率；",
+   "二、协议进展情况鉴于双方已签订的《算力综合服务协议》《算力综合服务补充协议》，约定阳光金汇在2026年11月30日前完成算力综合服务的交付。",
+   "现双方确认截至2026年11月30日已交付合同约定总数量的51.8%，双方均同意剩余算力综合服务数量在不晚于2027年3月31日之前交付完毕。"
+  ],
+  "seen_at": "2026-12-09",
+  "found_via": "巨潮公告"
+ },
+ {
+  "url": "https://www.sohu.com/a/1112091916_122576076",
+  "title": "张召忠预测成真？如果美国芯片制裁三年，以后就不用再出口中国了",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-08",
+  "scope": "context",
+  "snippets": [
+   "近一年多围绕英伟达H200发生的一连串变化，就是这句老话的现实注脚。",
+   "他表示，北京正在拒绝包括英伟达H200在内的美国制造AI芯片，转而加大对本土半导体的投入。",
+   "这件事之所以重要，是因为在此几天前，也就是2025年12月8日，美国总统唐纳德·特朗普宣布，美国将允许英伟达恢复向中国出口H200芯片。",
+   "H200并不是英伟达最好的芯片。",
+   "它属于Hopper架构这一代，2023年推出，明显落后于英伟达最新的Blackwell系列和即将推出的Rubin系列。",
+   "有报道称，中国正在考虑一项规模最高可达700亿美元的激励计划，以加快本土芯片产业的发展。"
+  ],
+  "seen_at": "2026-12-09",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1112011918_122541921",
   "title": "黄仁勋遭两党轮番追问，英伟达想赚钱，美国却怕中国追上",
   "publisher": "搜狐号",
@@ -50,6 +85,22 @@
   "found_via": "Bing 新闻"
  },
  {
+  "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+  "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+  "publisher": "CNBC",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-08",
+  "scope": "context",
+  "snippets": [
+   "That includes two server deals worth about $150 million combined, according to a",
+   "One said manufacturers \"insisted\" two orders of Nvidia's B300 servers, worth aro",
+   "19, compliance procedures can be more stringent for Nvidia chip shipments outsid",
+   "Nvidia's website lists around 1,000 companies in its partner network, highlighti"
+  ],
+  "seen_at": "2026-12-09",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://news.mydrivers.com/1/1171/1171770.htm",
   "title": "英伟达GPU越炒越贵！RTX 5090价格飙至5万元：涨幅超150%",
   "publisher": "快科技",
@@ -62,8 +113,26 @@
    "此前获得美国出口许可的英伟达H200，以及面向专业计算市场的RTX Pro 5500，实际交付仍存在不确定性。",
    "据国内某大型科技企业称，合计订购约200万颗RTX Pro 5500，但目前仍难以确认具体交付时间。"
   ],
-  "seen_at": "2026-12-08",
+  "seen_at": "2026-12-09",
   "found_via": "快科技"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/articles/warning-nvidia-most-people-missed-203535621.html",
+  "title": "Warning for Nvidia: “Most People Missed” the New Chip Rule. Chinese Firms Use an Estimated 60% of So",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-08",
+  "scope": "context",
+  "snippets": [
+   "19 export rule gives data centers outside the US 90 days to get a license or mov",
+   "Chinese companies use an estimated 60% of Southeast Asia's computing power, so t",
+   "At 9.0x forward earnings, Nvidia already prices in more than losing those renter",
+   "19 got buried under a month of headlines about Nvidia ( NVDA:NASDAQ ) CEO Jensen",
+   "The threshold is low: SemiAnalysis puts it at about 200 GB300s, under three of N",
+   "TIKR tracks 64 analysts on Nvidia."
+  ],
+  "seen_at": "2026-12-09",
+  "found_via": "Bing 新闻"
  },
  {
   "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-facing-china-problem-050400104.html",
@@ -158,7 +227,7 @@
    "终端客户通过OEM及经销渠道向公司下达订单，公司主要提供基于MTTS5000的全功能GPU产品。",
    "根据公司经营情况统计，公司就该项目累计订单对应的GPU产品数量已达20,000卡，相关订单涉及产品已全部完成交付。"
   ],
-  "seen_at": "2026-12-08",
+  "seen_at": "2026-12-09",
   "found_via": "巨潮公告"
  },
  {
@@ -169,7 +238,7 @@
   "published_at": "2026-12-07",
   "scope": "context",
   "snippets": [],
-  "seen_at": "2026-12-08",
+  "seen_at": "2026-12-09",
   "found_via": "Bing 新闻"
  },
  {
@@ -291,7 +360,7 @@
    "三、协议主要内容（一）协议主体甲方：广州市香江云瀚科技有限公司乙方：内蒙古云著智算产业园有限公司（二）协议主要内容1、业务内容：云著智算为香江云瀚提供数据中心资",
    "2、协议总金额：服务期限为5年，预计5年协议含税总金额约为人民币5.40亿元（依据协议服务期限、服务价格等要素测算，最终以实际结算为准）。"
   ],
-  "seen_at": "2026-12-08",
+  "seen_at": "2026-12-09",
   "found_via": "巨潮公告"
  },
  {
@@ -561,76 +630,6 @@
    "根据DeepSeek披露的实际线上运行数据，在平均输入长度约为9.8万 Tokens （ 词元 ）的情况下，搭载 昇腾950DT 的算力平台 首字时延中位数 为",
    "今年4月DeepSeek-V4发布时，其技术报告中的一个细节备受关注：DeepSeek首次将华为昇腾NPU（神经网络处理器）与英伟达GPU（图形处理器）同时纳入",
    "DeepSeek在GitHub公开的项目文件显示，目前DeepInfer同时支持英伟达SM100架构GPU及华为昇腾950系列NPU，两个硬件平台分别基于CUD"
-  ],
-  "seen_at": "2026-12-05",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkatexq9598997.shtml",
-  "title": "黄仁勋最新声明：过度限制美方芯片供应，或将给对手企业创造本土 ...",
-  "publisher": "新浪财经",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-02",
-  "scope": "context",
-  "snippets": [
-   "当地时间12月1日，英伟达首席执行官黄仁勋赴美国国会参加众议院相关委员会 闭门听证会 。",
-   "据中国新闻社消息，当地时间12月1日上午，英伟达首席执行官黄仁勋穿西装打领带抵达美国国会，准备接受 闭门质询 。",
-   "据美国《财富》杂志12月1日报道，除英伟达 先进人工智能芯片 出口问题外，部分民主党议员还将重点追问黄仁勋与特朗普之间的关系，包括英伟达为特朗普推动的 白宫宴会",
-   "据路透社12月1日报道，就在黄仁勋赴国会接受质询之际，英伟达宣布推出面向 太空数据中心 的 超级计算机 ，并与美国企业家马斯克旗下的 太空探索技术公司（Spac",
-   "06 / 英伟达重磅大会召开在即，黄仁勋或缺席！",
-   "02 / “股神”巴菲特去世，享年96岁，生前捐赠逾720亿美元财富"
-  ],
-  "seen_at": "2026-12-05",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1108681856_120111001",
-  "title": "RTX Pro5500订单生变，GDDR7需求遇考验",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-01",
-  "scope": "5500",
-  "snippets": [
-   "闪德资讯获悉，据 供应链消息显示， 英伟达 RTX Pro 5500 面向中国市场的部分订单出现取消情况 ，引发存储产业链密切关注。",
-   "按照 300 万张的规模测算，这批订单理论上对应约 8400 万颗 GDDR7 存储芯片，三星、SK 海力士作为 GDDR7 主力供应商，订单预期随之受到扰动。",
-   "GDDR7 作为新一代高速图形显存，是 AI 算力、专业渲染场景的核心元器件，此前行业普遍看好 RTX Pro 5500 的放量会拉动 GDDR7 需求上行。",
-   "当前全球高端 GDDR7 整体供给依旧偏紧，单一区域订单调整，并不代表 GDDR7 整体市场需求进入下滑通道。",
-   "后续产业链将持续跟踪英伟达订单调整幅度，以及三星、SK 海力士是否随之修正 GDDR7 扩产计划，这也将影响接下来高端显存的报价与供需格局。"
-  ],
-  "seen_at": "2026-12-05",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://news.qq.com/rain/a/20261201A06SXS00",
-  "title": "英伟达RTX PRO 5500成香饽饽！上海公司豪掷4.3亿元：一次采购5000张",
-  "publisher": "腾讯新闻",
-  "source_type": "公众号",
-  "published_at": "2026-12-01",
-  "scope": "5500",
-  "snippets": [
-   "快科技12月1日消息，据报道， 上海企业微盟集团正在大举布局AI 算力基础设施 ，微盟集团11月26日发布公告，全资子公司 微盟智算 分别与英迈电子、上海赋欣签",
-   "具体来看， 微盟智算 向英迈电子采购4000张，金额约3.44亿元；",
-   "向上海赋欣采购1000张，金额8650万元。",
-   "硬件方面，RTX PRO 5500 Blackwell采用英伟达 Blackwell架构 ， 拥有21760个 CUDA核心 ，配备84GB GDDR7显存 ，",
-   "此次采购意味着微盟的业务布局开始从AI应用和数字营销向底层算力基础设施延伸，5000张专业GPU能否转化为稳定的算力服务收入，将成为后续值得关注的重点。"
-  ],
-  "seen_at": "2026-12-05",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://cj.sina.com.cn/articles/view/6517029999/18471fc6f00101j4hm",
-  "title": "4.3亿元！上海公司采购5000张英伟达GPU",
-  "publisher": "新浪财经",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-01",
-  "scope": "5500",
-  "snippets": [
-   "近日，上海SaaS与AI营销服务商微盟集团宣布，其全资子公司微盟智算分别与上海IT供应链服务商英迈电子、上海AI算力服务商赋欣科技签署GPU采购协议， 合计采购",
-   "其中，微盟智算与英迈电子签署第一份GPU采购协议，采购4000张GPU，金额约3.44亿元人民币；",
-   "微盟智算与赋欣科技签署第二份GPU采购协议，采购1000张GPU，金额为8650万元人民币。",
-   "根据公告，本次交易包含的两家GPU供应商，均向微盟智算提供英伟达RTX PRO 5500 Blackwell GPU。",
-   "英迈电子作为本次交易的供应商一，向微盟智算供货4000张GPU。",
-   "赋欣科技为供应商二，向微盟智算供货1000张GPU。"
   ],
   "seen_at": "2026-12-05",
   "found_via": "Bing 新闻"
