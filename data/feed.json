@@ -1,26 +1,41 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T19:51:33+08:00",
-  "agent": "actions-sweep+cloud-routine",
+  "updated_at": "2026-12-09T07:05:00+08:00",
+  "agent": "cloud-routine",
   "searched": [
-    "RTX PRO 5500 China shipment allocation",
-    "RTX PRO 5500 价格 现货 到货",
-    "英伟达 5500 中国 审批 海关 工信部",
-    "Nvidia China BIS Lutnick hearing December",
-    "RTX PRO 5500 采购公告 算力 GPU 订单",
-    "昇腾950 价格 供应 寒武纪 12月",
-    "RTX 5090 RTX PRO 6000 大陆 价格 涨价",
-    "GDDR7 price supply shortage December 2026",
-    "The Information RTX Pro 5500 orders 10 million",
-    "Lutnick December 17 Senate Banking",
-    "丽台 PNY RTX PRO 5500 渠道 报价",
-    "算力租赁 价格 浪潮 新华三",
-    "Rubin TSMC capacity 5500 production cap",
-    "英伟达 10-Q 延迟 台湾 出货",
-    "Nvidia delays 10-Q Taiwan shipments",
-    "RTX PRO 5500 样卡 12月 交付"
+    "RTX Pro 5500 China shipment Financial Times Nvidia",
+    "RTX PRO 5500 国内 报价 现货 渠道",
+    "Nvidia export controls China Lutnick hearing December 17",
+    "GDDR7 价格 供应 12月 英伟达 显存",
+    "RTX 5090 RTX PRO 6000 大陆 价格 算力租赁",
+    "昇腾 寒武纪 供应 价格 12月 订单",
+    "丽台 PNY 浪潮 新华三 RTX PRO 5500 服务器",
+    "Nvidia BIS Taiwan controlled products shipments 10-Q delay",
+    "Nvidia 1% China $70 billion RTX Pro 5500 Bloomberg 6 million",
+    "Megaspeed Nvidia Singapore diversion China Reuters December",
+    "英伟达 5500 中国 订单 取消 交付 延期 12月8日",
+    "TSMC Nvidia capacity allocation Rubin Blackwell workstation GPU December 2026",
+    "H200 China approval purchase restrictions Beijing guidance Nvidia December 2026",
+    "RTX Pro 5500 Europe smuggling Hong Kong price 5090"
   ],
   "items": [
+    {
+      "id": "thenextweb-20261204-nvidia-10q-delay",
+      "title": "英伟达推迟10-Q，称重新评估台湾部分受控产品出货",
+      "published_at": "2026-12-04",
+      "publisher": "The Next Web",
+      "source_type": "行业媒体",
+      "scope": "context",
+      "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation",
+      "grade": "B",
+      "summary": "据多家媒体报道，英伟达12月4日向SEC提交12b-25迟交通知，将推迟提交截至2026年10月25日的季度10-Q，理由包括重新评估台湾部分受控产品出货的合规性、财务报告控制存在重大缺陷，以及董事会对黄仁勋与前Megaspeed高管关系的调查。通知未说明涉及哪些出货和客户。",
+      "impact": "推断：若台湾出货复核拉长，受控产品的出货审批可能更谨慎，5500对华交付时点更难判断；暂无证据显示直接涉及5500。",
+      "watch": "10-Q补交内容与12月17日听证",
+      "corroboration": [
+        "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing"
+      ],
+      "checked_at": "2026-12-08"
+    },
     {
       "id": "finance-20261208-1cde69",
       "title": "英伟达 RTX PRO 5500 或无法对华供货",
@@ -816,11 +831,11 @@
     }
   },
   "take": {
-    "date": "2026-12-07",
-    "text": "今天新增一条：英伟达因董事会调查推迟10-Q，并称重新评估部分台湾受控产品出货，5500首批交付时点更难判断。微盟约8.6万-8.65万元仍是唯一公开合同价；12月17日卢特尼克听证是下个节点。"
+    "date": "2026-12-09",
+    "text": "FT称英伟达已告知中国客户5500不太可能发货，但限制或在重新评估后解除；叠加10-Q推迟与台湾受控产品出货复核，首批交付更难判断。微盟约8.6万-8.65万元仍是唯一公开合同价；下个节点是12月17日卢特尼克听证。"
   },
   "sweep": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "candidates": 4,
     "read": 3,
     "added": [
