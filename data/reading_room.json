@@ -1,5 +1,37 @@
 [
  {
+  "url": "https://www.sohu.com/a/1111892528_123405",
+  "title": "英伟达的缺口，正在被昇腾、平头哥、摩尔线程等国产芯片填补",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-08",
+  "scope": "context",
+  "snippets": [
+   "路透社引了四个知情人士的话，腾讯、阿里等正在改2027年的算力预算，原本买英伟达芯片和租算力的钱，有一部分转给国内厂商。",
+   "腾讯原计划2027年在英伟达芯片上至少花300亿元，现在考虑把买卡和租算力的预算最多一半转给国内供应商。",
+   "阿里更直接，吴泳铭说2027年以后，绝大部分新增AI芯片供应来自平头哥。",
+   "英伟达34%，出货降44%，华为28%，平头哥7%，昆仑芯4%，寒武纪5%。",
+   "到今年2月累计交付47万片，按IDC的口径，一季度在国内AI芯片厂商里排到第二。"
+  ],
+  "seen_at": "2026-12-08",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-facing-china-problem-050400104.html",
+  "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-08",
+  "scope": "context",
+  "snippets": [
+   "Futurum Group puts Nvidia's share of data center GPUs above 95%, against about 4",
+   "Licensing rules on its MI308 chip led to about $440 million in net inventory and",
+   "It lost another 4.98% Monday, closing at $428.69, as Nvidia's late filing added "
+  ],
+  "seen_at": "2026-12-08",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1111503737_122504552",
   "title": "订单1000万、产能600万，英伟达桌面卡成国内AI训练备选方案",
   "publisher": "搜狐号",

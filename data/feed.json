@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T13:20:48+08:00",
+  "updated_at": "2026-12-08T16:28:07+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -432,6 +432,26 @@
   ],
   "leads": [
     {
+      "title": "Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe",
+      "publisher": "Investing.com",
+      "source_type": "其他",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxON0luaG9iQXFuZWdkZzRhZjg4Y1I4WldsWGkzRlptcWkta3dPWXdiWGd2MWM5allRdWtVZGFUYzBlREc0TkV0RFhGVFdBbEpYV09ENW9VWm9JTVBnNE9QYUp3WkJGNkN5NWNfRXFPcTk2RG1xMTJreEUyZF9HeGVBVDJ1cWU4cGZSM1cxT0dMU2tHRjRqSXV5Z2hLY3Q0S3hrQ25nVHNlUnZfLXdQRUwxYWNoam1oNExDUjRtejNydWttQnlJbFlRdmtDWVZjMlk5N0N3dWIyd1dDcmJZV2d3QXpfd0w?oc=5",
+      "published_at": "2026-12-08",
+      "found_via": "Google 新闻",
+      "snippet": "",
+      "seen_at": "2026-12-08"
+    },
+    {
+      "title": "Nvidia signals it is unlikely to ship RTX Pro 5500 chips to China as smuggling s",
+      "publisher": "PrimeXBT",
+      "source_type": "其他",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2N6WGpHWlNvS0RlNUZXd2FPMVRDaXBlWTk2M0hsRGc5cEVvRF9mUW5vR25YQzRUY1FVdEtUV25rZUtzVENlRnZNWHQtNTcySGUzZEhrNUpoM2lNd2tuNF9OQndXcElwVGRuN0daZUhLUVlFSFNiem93cm5udUFRUVhJNVZpMjlzNFFJM3AtazVHcjJCTk5mZ0ozWjI1ZHc5NHFRaVc2X1l4LXc?oc=5",
+      "published_at": "2026-12-08",
+      "found_via": "Google 新闻",
+      "snippet": "",
+      "seen_at": "2026-12-08"
+    },
+    {
       "title": "卢特尼克同意12月17日就英伟达对华芯片出口出席参议院公开听证",
       "publisher": "IBTimes",
       "source_type": "主流媒体",
@@ -777,7 +797,7 @@
       "wechat": 1
     },
     "2026-12-08": {
-      "media": 2,
+      "media": 9,
       "wechat": 0
     }
   },
@@ -794,7 +814,6 @@
     "model": null,
     "notes": [
       "云端条目未通过复核 https://seekingalpha.com/news/4679755-nvidia-delays-10-q-as-it-reevaluates-shipments-of-controlled-products：原文没有这些数字",
-      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }
