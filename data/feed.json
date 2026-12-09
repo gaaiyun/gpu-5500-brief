@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T07:06:28+08:00",
+  "updated_at": "2026-12-09T08:03:28+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -149,8 +149,7 @@
       "corroboration": [
         "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing"
       ],
-      "checked_at": "2026-12-08",
-      "ci_checked": "2026-12-09"
+      "checked_at": "2026-12-08"
     },
     {
       "id": "opb-20261203-huang-senate",
@@ -448,13 +447,13 @@
   ],
   "leads": [
     {
-      "title": "Nvidia unlikely to ship RTX Pro 5500 chips to China as supply constraints intens",
-      "publisher": "www.msn.com",
+      "title": "Nvidia Unlikely to Ship RTX Pro 5500 Chips to China as Supply Constraints Intens",
+      "publisher": "Yahoo Finance",
       "source_type": "其他",
-      "url": "https://www.msn.com/en-us/technology/hardware-and-devices/nvidia-unlikely-to-ship-rtx-pro-5500-chips-to-china-as-supply-constraints-intensify-financial-times-reports/ar-AA2j6CJU",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ1M2dTJzZHh0Sml2QUVoYS1ZNktlNVFqWEstYVNwNVJGd2RBc3NGTWNvT3R1bV9LNk9EX082MHJqRm5SdGxLVXZ3S2lqNU56Tlo3cmpfN2k4SFVMSXNNRUEwcHJpWXgwUGJySkhRdDFqeU9YNkdsbVRuLUxoWjg2VTdsS1FUcXJWWkt6YmtLNmtoNm5tbUpF?oc=5",
       "published_at": "2026-12-08",
-      "found_via": "Bing 新闻",
-      "snippet": "Nvidia (NASDAQ:NVDA) has reportedly informed Chinese customers that shipments of its RTX Pro 5500 chips are unlikely to proceed, according to a Financial Times ",
+      "found_via": "Google 新闻",
+      "snippet": "",
       "seen_at": "2026-12-09"
     },
     {
@@ -823,15 +822,13 @@
   },
   "sweep": {
     "date": "2026-12-09",
-    "candidates": 2,
-    "read": 1,
-    "added": [
-      "news-20261208-7fa53f"
-    ],
+    "candidates": 1,
+    "read": 0,
+    "added": [],
     "corroborated": 0,
-    "model": "@cf/zai-org/glm-4.7-flash",
+    "model": null,
     "notes": [
-      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
+      "GDELT \"RTX PRO 5500\" 失败：HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=12)",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }
