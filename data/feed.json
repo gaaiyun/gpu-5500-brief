@@ -1,24 +1,40 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T20:43:05+08:00",
-  "agent": "actions-sweep+cloud-routine",
+  "updated_at": "2026-12-09T21:30:00+08:00",
+  "agent": "cloud-routine",
   "searched": [
-    "RTX Pro 5500 China shipment Financial Times Nvidia",
-    "RTX PRO 5500 国内 报价 现货 渠道",
-    "Nvidia export controls China Lutnick hearing December 17",
-    "GDDR7 价格 供应 12月 英伟达 显存",
-    "RTX 5090 RTX PRO 6000 大陆 价格 算力租赁",
-    "昇腾 寒武纪 供应 价格 12月 订单",
-    "丽台 PNY 浪潮 新华三 RTX PRO 5500 服务器",
-    "Nvidia BIS Taiwan controlled products shipments 10-Q delay",
-    "Nvidia 1% China $70 billion RTX Pro 5500 Bloomberg 6 million",
-    "Megaspeed Nvidia Singapore diversion China Reuters December",
-    "英伟达 5500 中国 订单 取消 交付 延期 12月8日",
-    "TSMC Nvidia capacity allocation Rubin Blackwell workstation GPU December 2026",
-    "H200 China approval purchase restrictions Beijing guidance Nvidia December 2026",
-    "RTX Pro 5500 Europe smuggling Hong Kong price 5090"
+    "RTX PRO 5500 China shipment Nvidia",
+    "RTX PRO 5500 现货 报价 渠道 12月",
+    "Nvidia China export BIS license Lutnick hearing December 17",
+    "RTX PRO 5500 采购公告 算力 订单 公司",
+    "Financial Times Nvidia RTX Pro 5500 unlikely to ship China",
+    "GDDR7 价格 供应 RTX PRO 5500 三星 美光",
+    "RTX 5090 RTX PRO 6000 中国 价格 12月 上涨",
+    "昇腾950 寒武纪 供货 价格 算力租赁 12月",
+    "Nvidia RTX Pro 5500 Citi China orders graphics DRAM",
+    "Nvidia 10-Q delay Taiwan controlled products shipments review",
+    "英伟达 5500 丽台 PNY 浪潮 新华三 联想 到货 样卡",
+    "Rubin TSMC capacity allocation workstation GPU",
+    "商务部 工信部 英伟达 采购 指导 RTX Pro 5500 审批",
+    "Nvidia chips smuggling Europe Hong Kong China RTX 5090 price"
   ],
   "items": [
+    {
+      "id": "sohu-20261208-ascend950dt-price",
+      "title": "路透称昇腾950DT报价破25万元，较两月前涨20%-50%",
+      "published_at": "2026-12-08",
+      "publisher": "搜狐号（转述路透社）",
+      "source_type": "行业媒体",
+      "scope": "context",
+      "url": "https://www.sohu.com/a/1112338354_122574973",
+      "grade": "B",
+      "summary": "据转述路透社消息，华为新一代昇腾950DT加速卡报价已突破25万元一张，比两个月前涨20%到50%。徐直军称昇腾最大限制是供货能力，订单已排到2027年。",
+      "impact": "推断：国产替代卡涨价且排期到2027年，会把买家推向可合规采购的5500，支撑其渠道报价；但若5500发货受阻，缺口难被国产卡补上。",
+      "watch": "昇腾950DT规模供货时间与5500首批到货谁先到",
+      "corroboration": [],
+      "claims": [],
+      "checked_at": "2026-12-09"
+    },
     {
       "id": "sohu-20261209-9cdd71",
       "title": "花旗：RTX PRO 5500中国订单超一千万片",
@@ -81,7 +97,10 @@
       "summary": "《金融时报》报道，一名数据中心高管透露，英伟达已告知中国客户，RTX PRO 5500 GPU 发货的可能性不大。过去 5 个月，RTX 5090 在中国的价格已从 2 万元上涨至 5 万元，涨幅达 150%。",
       "impact": "RTX PRO 5500 发货受阻可能直接导致国内相关采购计划搁置或延期，影响企业算力部署。",
       "watch": "核实英伟达是否已正式通知客户无法发货，以及限制解除的可能性。",
-      "corroboration": [],
+      "corroboration": [
+        "https://finance.yahoo.com/technology/ai/articles/nvidia-unlikely-ship-rtx-pro-113855978.html",
+        "https://www.investing.com/news/stock-market-news/nvidia-unlikely-to-ship-rtx-pro-5500-to-china-as-chip-smuggling-shifts-to-europe--report-93CH-5072614"
+      ],
       "claims": [],
       "checked_at": "2026-12-08",
       "found_via": "Bing 新闻"
@@ -459,6 +478,36 @@
     }
   ],
   "leads": [
+    {
+      "title": "Nvidia scandal puts Trump allies at odds ahead of Lutnick testimony",
+      "publisher": "Yahoo News",
+      "source_type": "其他",
+      "url": "https://www.yahoo.com/news/politics/articles/nvidia-scandal-puts-trump-allies-175944996.html",
+      "published_at": "2026-12-09",
+      "found_via": "WebSearch",
+      "snippet": "12月17日卢特尼克参议院银行委员会作证，形式（公开听证或记录访谈）各来源说法不一",
+      "seen_at": "2026-12-09"
+    },
+    {
+      "title": "Nvidia Taiwan shipments under compliance review, Asus and Compal deny shipment halt",
+      "publisher": "TechTimes",
+      "source_type": "其他",
+      "url": "https://www.techtimes.com/articles/332286/20261207/nvidia-taiwan-shipments-under-compliance-review-sec-notice-says-asus-compal-deny-shipment-halt.htm",
+      "published_at": "2026-12-07",
+      "found_via": "WebSearch",
+      "snippet": "英伟达10-Q延期至12月9日；华硕、仁宝否认出货暂停",
+      "seen_at": "2026-12-09"
+    },
+    {
+      "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit",
+      "publisher": "CNBC",
+      "source_type": "其他",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+      "published_at": "2026-12-08",
+      "found_via": "reading_room",
+      "snippet": "芯片分销商更偏向美国数据中心订单",
+      "seen_at": "2026-12-09"
+    },
     {
       "title": "Citi: RTX PRO 5500 orders in China exceed 10 million units; graphic DRAM demand ",
       "publisher": "富途牛牛",
@@ -841,7 +890,7 @@
   },
   "take": {
     "date": "2026-12-09",
-    "text": "FT称英伟达已告知中国客户5500不太可能发货，但限制或在重新评估后解除；叠加10-Q推迟与台湾受控产品出货复核，首批交付更难判断。微盟约8.6万-8.65万元仍是唯一公开合同价；下个节点是12月17日卢特尼克听证。"
+    "text": "FT称英伟达已告知中国客户5500不太可能发货，但限制或在重新评估后解除；昇腾950DT报价破25万元、排期到2027年，替代缺口补不上。微盟约8.6万-8.65万元仍是唯一公开合同价；下个节点是12月17日卢特尼克作证。"
   },
   "sweep": {
     "date": "2026-12-09",
