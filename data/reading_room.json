@@ -18,6 +18,24 @@
   "found_via": "Bing 新闻"
  },
  {
+  "url": "https://www.sohu.com/a/1112387488_122584648",
+  "title": "突发！美国媒体挖出黄仁勋最新“罪证”：英伟达和中国有秘密协议 ...",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-09",
+  "scope": "context",
+  "snippets": [
+   "报道直接把2020年英伟达收购以色列迈络思（Mellanox）时，和中国监管机构达成的常规反垄断附条件承诺，包装成一份专门用来帮中国绕开美国出口管制的“秘密协议",
+   "译文：英伟达与北京的 “秘密协议”，直到上周才对美国公开，作者：乔希・博斯韦尔 更新时间：美国东部时间 2026 年 12 月 7 日晚 8:33｜CBS 新闻",
+   "整件事的源头，是英伟达当年斥资约69亿美元收购迈络思。",
+   "迈络思主营高速互联网络设备，2019年营收13亿美元，其中3.72亿美元来自中国市场。",
+   "中国市场监管总局在2020年4月附条件批准这笔交易，一共设置七项约束条件，前五条完整公开：禁止搭售、不得歧视客户、保障产品互操作性、维持开源承诺、保护第三方厂商",
+   "早在 2024 年底，中国市场监管总局就已经宣布，对英伟达启动反垄断调查，核查它有没有兑现当年公平、持续供货的承诺。"
+  ],
+  "seen_at": "2026-12-10",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1112283346_122986145",
   "title": "英伟达对华秘密承诺曝光：继续供GPU、不把Mellanox技术迁回美国",
   "publisher": "搜狐号",
@@ -82,7 +100,7 @@
    "发生下述违约情形的，违约方应按以下约定向守约方支付违约金：（1）乙方逾期交付算力服务的，自逾期之日起，豆神智算应按照逾期交付部分对应的月服务费的万分之一（0.0",
    "5四、合同对上市公司的影响1.本次合同含税总金额为人民币30,912万元，服务期限为60个月。"
   ],
-  "seen_at": "2026-12-09",
+  "seen_at": "2026-12-10",
   "found_via": "巨潮公告"
  },
  {
@@ -99,7 +117,7 @@
    "二、协议进展情况鉴于双方已签订的《算力综合服务协议》《算力综合服务补充协议》，约定阳光金汇在2026年11月30日前完成算力综合服务的交付。",
    "现双方确认截至2026年11月30日已交付合同约定总数量的51.8%，双方均同意剩余算力综合服务数量在不晚于2027年3月31日之前交付完毕。"
   ],
-  "seen_at": "2026-12-09",
+  "seen_at": "2026-12-10",
   "found_via": "巨潮公告"
  },
  {
@@ -118,6 +136,21 @@
    "单卡 25 万元，接近一台高配新能源汽车的价格，但算力卡可以持续产生收益。"
   ],
   "seen_at": "2026-12-09",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-thought-could-dodge-160006121.html",
+  "title": "Jensen Huang Thought He Could Dodge Tough Questions on Nvidia’s China Chip Exports? Elizabeth Warren",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-09",
+  "scope": "context",
+  "snippets": [
+   "Nvidia shares fell 5.72% Monday.",
+   "He resigned last month before returning 11 days later, after Nvidia's board said",
+   "A $2,400 Social Security Boost?"
+  ],
+  "seen_at": "2026-12-10",
   "found_via": "Bing 新闻"
  },
  {
@@ -253,7 +286,7 @@
    "The threshold is low: SemiAnalysis puts it at about 200 GB300s, under three of N",
    "TIKR tracks 64 analysts on Nvidia."
   ],
-  "seen_at": "2026-12-09",
+  "seen_at": "2026-12-10",
   "found_via": "Bing 新闻"
  },
  {
@@ -366,7 +399,7 @@
    "终端客户通过OEM及经销渠道向公司下达订单，公司主要提供基于MTTS5000的全功能GPU产品。",
    "根据公司经营情况统计，公司就该项目累计订单对应的GPU产品数量已达20,000卡，相关订单涉及产品已全部完成交付。"
   ],
-  "seen_at": "2026-12-09",
+  "seen_at": "2026-12-10",
   "found_via": "巨潮公告"
  },
  {
@@ -614,42 +647,6 @@
    "截至2026年12月4日收盘，英伟达股价近一个月累计下跌约30%，当日收盘跌幅接近8%，盘后再跌约4%。"
   ],
   "seen_at": "2026-12-05",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html",
-  "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-04",
-  "scope": "context",
-  "snippets": [
-   "Operations: CoreWeave reports all its US$9.9b revenue from Data Processing, with",
-   "Market Cap: US$29.0b",
-   "CoreWeave matters for this AI infrastructure screen because it owns and operates",
-   "Operations: Dell Technologies reports about US$122.4b from Infrastructure Soluti",
-   "Market Cap: US$227.1b",
-   "\"Enterprise and sovereign customers are engaging Dell Technologies with more tha"
-  ],
-  "seen_at": "2026-12-06",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.sina.com.cn/wm/2026-12-04/doc-inkaxtck8620410.shtml",
-  "title": "黄仁勋最新发声！回应英伟达芯片流入中国问题",
-  "publisher": "新浪财经",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-04",
-  "scope": "context",
-  "snippets": [
-   "当地时间12月3日，英伟达公司首席执行官黄仁勋出席了美国国会参议院银行委员会举行的公开听证会，就人工智能 芯片 出口管制、 芯片 流向中国等问题接受议员质询。",
-   "听证会持续近4小时，美国两党议员均对英伟达 芯片 流入中国表示担忧。",
-   "03 / 美国议员称黄仁勋承认部分英伟达芯片被运到中国，外交部回应",
-   "03 / “量子威胁”担忧加剧，全球加密货币总市值跌破2万亿美元，24小时蒸发2000亿",
-   "06 / 建筑央企抢滩“六张网”： 水网、电网、算力网订单增长",
-   "08 / 12月4日收盘：道指终结连续七日上涨势头，英伟达股价下挫"
-  ],
-  "seen_at": "2026-12-07",
   "found_via": "Bing 新闻"
  }
 ]
