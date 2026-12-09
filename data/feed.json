@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T07:05:00+08:00",
-  "agent": "cloud-routine",
+  "updated_at": "2026-12-09T20:43:05+08:00",
+  "agent": "actions-sweep+cloud-routine",
   "searched": [
     "RTX Pro 5500 China shipment Financial Times Nvidia",
     "RTX PRO 5500 国内 报价 现货 渠道",
@@ -20,21 +20,55 @@
   ],
   "items": [
     {
-      "id": "thenextweb-20261204-nvidia-10q-delay",
-      "title": "英伟达推迟10-Q，称重新评估台湾部分受控产品出货",
-      "published_at": "2026-12-04",
-      "publisher": "The Next Web",
-      "source_type": "行业媒体",
-      "scope": "context",
-      "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation",
-      "grade": "B",
-      "summary": "据多家媒体报道，英伟达12月4日向SEC提交12b-25迟交通知，将推迟提交截至2026年10月25日的季度10-Q，理由包括重新评估台湾部分受控产品出货的合规性、财务报告控制存在重大缺陷，以及董事会对黄仁勋与前Megaspeed高管关系的调查。通知未说明涉及哪些出货和客户。",
-      "impact": "推断：若台湾出货复核拉长，受控产品的出货审批可能更谨慎，5500对华交付时点更难判断；暂无证据显示直接涉及5500。",
-      "watch": "10-Q补交内容与12月17日听证",
-      "corroboration": [
-        "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing"
+      "id": "sohu-20261209-9cdd71",
+      "title": "花旗：RTX PRO 5500中国订单超一千万片",
+      "published_at": "2026-12-09",
+      "publisher": "搜狐号",
+      "source_type": "公众号",
+      "url": "https://www.sohu.com/a/1112485140_313170",
+      "grade": "C",
+      "summary": "花旗12月7日援引The Information报道，RTX PRO 5500中国订单总量已超过约1000万片，高于路透社报道的约600万片。",
+      "impact": "超千万级订单量远超英伟达产能，可能加剧供需矛盾，推高二级市场价格或导致配额竞争。",
+      "watch": "核实The Information报道的具体订单数字及来源。",
+      "corroboration": [],
+      "claims": [
+        {
+          "text": "RTX PRO 5500中国订单总量已超过约1000万片",
+          "status": "有出处",
+          "ref": "https://www.sohu.com/a/1111503737_122504552"
+        },
+        {
+          "text": "中国科技公司拟将该GPU用于AI推理",
+          "status": "无出处",
+          "ref": ""
+        },
+        {
+          "text": "该行估计潜在DRAM需求约67亿Gb",
+          "status": "推算",
+          "ref": ""
+        }
       ],
-      "checked_at": "2026-12-08"
+      "checked_at": "2026-12-09",
+      "found_via": "Bing 新闻"
+    },
+    {
+      "id": "news-20261208-7fa53f",
+      "title": "快科技：RTX Pro 5500交付存在不确定性，大厂合计订购约200万颗",
+      "published_at": "2026-12-08",
+      "publisher": "快科技",
+      "source_type": "行业媒体",
+      "url": "https://news.mydrivers.com/1/1171/1171770.htm",
+      "grade": "B",
+      "summary": "快科技12月8日消息，据国内某大型科技企业称，合计订购约200万颗RTX Pro 5500，但目前仍难以确认具体交付时间。",
+      "impact": "大厂订单规模大但交付不确定，可能加剧国内AI算力采购的焦虑与观望情绪。",
+      "watch": "核实该大型科技企业的具体名称及订单细节。",
+      "corroboration": [
+        "https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcmknf6683697.shtml",
+        "https://www.leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html"
+      ],
+      "claims": [],
+      "checked_at": "2026-12-09",
+      "found_via": "快科技"
     },
     {
       "id": "finance-20261208-1cde69",
@@ -130,6 +164,23 @@
       ],
       "checked_at": "2026-12-08",
       "found_via": "Bing 新闻"
+    },
+    {
+      "id": "thenextweb-20261204-nvidia-10q-delay",
+      "title": "英伟达推迟10-Q，称重新评估台湾部分受控产品出货",
+      "published_at": "2026-12-04",
+      "publisher": "The Next Web",
+      "source_type": "行业媒体",
+      "scope": "context",
+      "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation",
+      "grade": "B",
+      "summary": "据多家媒体报道，英伟达12月4日向SEC提交12b-25迟交通知，将推迟提交截至2026年10月25日的季度10-Q，理由包括重新评估台湾部分受控产品出货的合规性、财务报告控制存在重大缺陷，以及董事会对黄仁勋与前Megaspeed高管关系的调查。通知未说明涉及哪些出货和客户。",
+      "impact": "推断：若台湾出货复核拉长，受控产品的出货审批可能更谨慎，5500对华交付时点更难判断；暂无证据显示直接涉及5500。",
+      "watch": "10-Q补交内容与12月17日听证",
+      "corroboration": [
+        "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing"
+      ],
+      "checked_at": "2026-12-08"
     },
     {
       "id": "opb-20261203-huang-senate",
@@ -405,61 +456,29 @@
       ],
       "claims": [],
       "checked_at": "2026-11-18"
-    },
-    {
-      "id": "forbes-20261116-bis-remote-access",
-      "title": "美国商务部发布远程访问规则：中国企业使用海外数据中心需许可",
-      "published_at": "2026-11-16",
-      "publisher": "福布斯（Forbes）",
-      "source_type": "主流媒体",
-      "scope": "context",
-      "url": "https://www.forbes.com/sites/zacharyfolk/2026/11/16/us-closes-loophole-that-allowed-china-to-remotely-access-nvidia-chips/",
-      "grade": "B",
-      "summary": "据多家媒体报道，美国商务部工业与安全局11月16日发布临时最终规则：为总部在中国等受限地区的公司提供超过12 million aggregate TPP算力的数据中心需要许可，现有运营商有90天申请；对新加坡、马来西亚、泰国、印尼和巴西的先进芯片出口另需许可。",
-      "impact": "推断：中国买家靠海外租算力补缺口的路径收窄，5500的大陆本地交付和现货价格更受关注；规则是否覆盖5500需看正文。",
-      "watch": "联邦公报正文与生效日；是否涉及5500",
-      "corroboration": [
-        "https://thenextweb.com/news/us-remote-access-ai-chips-rule-china-singapore-malaysia",
-        "https://fortune.com/2026/11/16/new-commerce-rule-nvidia-chip-singapore-malaysia-china/"
-      ],
-      "checked_at": "2026-11-16"
-    },
-    {
-      "id": "digitimes-20261113-malaysia-megaspeed",
-      "title": "DigiTimes：马来西亚调查英伟达GPU可能转口中国，涉Megaspeed关联方",
-      "published_at": "2026-11-13",
-      "publisher": "DigiTimes",
-      "source_type": "行业媒体",
-      "scope": "context",
-      "url": "https://www.digitimes.com/news/a20261113VL220/data-nvidia-gpu-ai-chip-investigation.html",
-      "grade": "B",
-      "summary": "DigiTimes 报道，马来西亚正在调查英伟达GPU是否经当地转口到中国，并针对与 Megaspeed 有关联的数据中心收紧审查。此前美国商务部和新加坡警方已对 Megaspeed 展开调查，Megaspeed 与英伟达均否认违规。",
-      "impact": "推断：东南亚转口与远程租用渠道审查收紧，中国买家更依赖境内到货的5500，大陆询价压力可能上升。",
-      "watch": "马来西亚是否发布具体措施",
-      "corroboration": [
-        "https://www.streetinsider.com/Reuters/US+senator+seeks+Commerce+Department+investigation+into+Singapore-based+Megaspeed/25449176.html"
-      ],
-      "checked_at": "2026-11-15"
-    },
-    {
-      "id": "nvidia-20261112-huang-resigns",
-      "title": "英伟达公告：黄仁勋辞去CEO及董事职务，CFO克雷斯任临时CEO",
-      "published_at": "2026-11-12",
-      "publisher": "NVIDIA 公告 / SEC 8-K",
-      "source_type": "官方",
-      "scope": "context",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
-      "grade": "A",
-      "summary": "英伟达在11月12日公告中称，黄仁勋辞去总裁、首席执行官和董事会成员职务，即刻生效。CFO科莱特·克雷斯在继续担任CFO的同时出任临时CEO，直至任命正式继任者。董事会启动永久CEO遴选，将考虑内部和外部人选，并任命哈维·琼斯为首任董事会主席。",
-      "impact": "推断：领导层空缺加上美国国会和商务部的对华收紧动向，5500的产能分配和审批节奏更难预判，大陆报价偏向上行。",
-      "watch": "11月18日财报会上对中国和产能的口径",
-      "corroboration": [
-        "https://www.cnbc.com/2026/11/13/nvidia-jensen-huang-washington-congress.html"
-      ],
-      "checked_at": "2026-11-14"
     }
   ],
   "leads": [
+    {
+      "title": "Citi: RTX PRO 5500 orders in China exceed 10 million units; graphic DRAM demand ",
+      "publisher": "富途牛牛",
+      "source_type": "其他",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUzF4NmhTVmxOb3cxYkRLdEZsQzVkeTZ1clRDcmEtNHdrMjBNT1lVOGU5NnNjR2Y0dXl3VHVJdEJUd2lOdzBSMUx6dmNDYUptQ2s0VWZvSWpadEVRa3RXOGRfN1dGTG4xbktaNzhRN2xKeWpoaVhOSnNhSWJZcG4zTmpkNjlhcVEzcDVNNXJPSE9lQWdfalMtX0l3?oc=5",
+      "published_at": "2026-12-09",
+      "found_via": "Google 新闻",
+      "snippet": "",
+      "seen_at": "2026-12-09"
+    },
+    {
+      "title": "Nvidia unlikely to ship RTX Pro 5500 chips to China as supply constraints intens",
+      "publisher": "www.msn.com",
+      "source_type": "其他",
+      "url": "https://www.msn.com/en-us/technology/hardware-and-devices/nvidia-unlikely-to-ship-rtx-pro-5500-chips-to-china-as-supply-constraints-intensify-financial-times-reports/ar-AA2j6CJU",
+      "published_at": "2026-12-08",
+      "found_via": "Bing 新闻",
+      "snippet": "Nvidia (NASDAQ:NVDA) has reportedly informed Chinese customers that shipments of its RTX Pro 5500 chips are unlikely to proceed, according to a Financial Times ",
+      "seen_at": "2026-12-09"
+    },
     {
       "title": "Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe",
       "publisher": "Investing.com",
@@ -509,16 +528,6 @@
       "found_via": "reading_room",
       "snippet": "据伯恩斯坦测算，DeepSeek在华为昇腾950DT上实现的单卡推理收入为每小时118元人民币，英伟达GB200为318元，前者约为后者的37%。",
       "seen_at": "2026-12-06"
-    },
-    {
-      "title": "英伟达推迟提交10-Q，称正重新评估部分台湾受控产品出货",
-      "publisher": "Seeking Alpha",
-      "source_type": "主流媒体",
-      "url": "https://seekingalpha.com/news/4679755-nvidia-delays-10-q-as-it-reevaluates-shipments-of-controlled-products",
-      "published_at": "2026-12-04",
-      "found_via": "云端条目未通过复核",
-      "snippet": "英伟达12月4日提交12b-25延迟申报，称因董事会调查等原因无法按时提交10-Q；公司说正在重新评估部分在台湾的受控产品出货是否符合美国规定。据报道，延期期限到12月9日，董事会调查始于11月8日，已公布财报暂未发现错误。",
-      "seen_at": "2026-12-08"
     },
     {
       "title": "中企狂扫一千万颗阉割版显卡，黑市价被炒到天上",
@@ -713,10 +722,6 @@
   ],
   "mentions": [],
   "heat": {
-    "2026-11-08": {
-      "media": 6,
-      "wechat": 1
-    },
     "2026-11-09": {
       "media": 5,
       "wechat": 0
@@ -828,6 +833,10 @@
     "2026-12-08": {
       "media": 14,
       "wechat": 1
+    },
+    "2026-12-09": {
+      "media": 5,
+      "wechat": 1
     }
   },
   "take": {
@@ -836,18 +845,16 @@
   },
   "sweep": {
     "date": "2026-12-09",
-    "candidates": 4,
-    "read": 3,
+    "candidates": 3,
+    "read": 2,
     "added": [
-      "finance-20261208-1cde69",
-      "sohu-20261208-5efa2b"
+      "sohu-20261209-9cdd71"
     ],
-    "corroborated": 0,
+    "corroborated": 1,
     "model": "@cf/zai-org/glm-4.7-flash",
     "notes": [
-      "云端条目未通过复核 https://seekingalpha.com/news/4679755-nvidia-delays-10-q-as-it-reevaluates-shipments-of-controlled-products：原文没有这些数字",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300",
-      "无关：https://news.mydrivers.com/1/1171/1171770.htm"
+      "重复报道 news-20261208-7fa53f：https://www.leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html"
     ]
   }
 }
