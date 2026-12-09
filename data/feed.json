@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T08:03:28+08:00",
+  "updated_at": "2026-12-09T10:01:47+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -447,13 +447,13 @@
   ],
   "leads": [
     {
-      "title": "Nvidia Unlikely to Ship RTX Pro 5500 Chips to China as Supply Constraints Intens",
-      "publisher": "Yahoo Finance",
+      "title": "Nvidia unlikely to ship RTX Pro 5500 chips to China as supply constraints intens",
+      "publisher": "www.msn.com",
       "source_type": "其他",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ1M2dTJzZHh0Sml2QUVoYS1ZNktlNVFqWEstYVNwNVJGd2RBc3NGTWNvT3R1bV9LNk9EX082MHJqRm5SdGxLVXZ3S2lqNU56Tlo3cmpfN2k4SFVMSXNNRUEwcHJpWXgwUGJySkhRdDFqeU9YNkdsbVRuLUxoWjg2VTdsS1FUcXJWWkt6YmtLNmtoNm5tbUpF?oc=5",
+      "url": "https://www.msn.com/en-us/technology/hardware-and-devices/nvidia-unlikely-to-ship-rtx-pro-5500-chips-to-china-as-supply-constraints-intensify-financial-times-reports/ar-AA2j6CJU",
       "published_at": "2026-12-08",
-      "found_via": "Google 新闻",
-      "snippet": "",
+      "found_via": "Bing 新闻",
+      "snippet": "Nvidia (NASDAQ:NVDA) has reportedly informed Chinese customers that shipments of its RTX Pro 5500 chips are unlikely to proceed, according to a Financial Times ",
       "seen_at": "2026-12-09"
     },
     {
@@ -829,6 +829,7 @@
     "model": null,
     "notes": [
       "GDELT \"RTX PRO 5500\" 失败：HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=12)",
+      "Google 新闻 \"RTX PRO 5500\" when:3d 失败：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20when%3A3d&hl=",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }
