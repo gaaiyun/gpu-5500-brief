@@ -1,5 +1,71 @@
 [
  {
+  "url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225719593.PDF",
+  "title": "特锐德：关于签订算力中心项目合同的公告",
+  "publisher": "巨潮资讯",
+  "source_type": "公告",
+  "published_at": "2026-12-10",
+  "scope": "context",
+  "snippets": [
+   "青岛特锐德电气股份有限公司（以下简称“公司”或“特锐德”）全资公司川开电气有限公司（以下简称“川开电气”）与互联网企业B，于近日签署了算力中心电力模块设备集中采",
+   "二、协议的主要内容1、合作双方甲方：互联网企业B乙方：川开电气有限公司2、合同金额合同总金额预估为5.5亿元~5.8亿元（含税），实际合同总价以实际生效订单为准",
+   "其中，公司的SST借力于特来电HVDC的架构设计能力、成熟的数字化规模化制造能力、稳定的供应链能力，是在特来电12年电力电子充电模块研发制造基础上的升级应用；"
+  ],
+  "seen_at": "2026-12-11",
+  "found_via": "巨潮公告"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reduces-jensen-huang-salary-105309685.html",
+  "title": "Nvidia Reduces Jensen Huang’s Salary to $1 as Regulatory Filings Detail Export-Control, Governance a",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-10",
+  "scope": "context",
+  "snippets": [
+   "Nvidia (NASDAQ:NVDA) has reduced Chief Executive Officer Jensen Huang's annual b",
+   "Huang agreed to forfeit approximately $189 million in unvested stock awards when",
+   "His target base salary for fiscal 2026 had been $1.5 million.",
+   "Nvidia's delayed quarterly Form 10-Q filing contained 14 pages of risk disclosur",
+   "Nvidia disclosed that it had purchased or committed to approximately $11 billion",
+   "Nvidia shares rose 2% in after-hours trading on Wednesday but have declined appr"
+  ],
+  "seen_at": "2026-12-10",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-prices-surge-china-111328883.html",
+  "title": "Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-10",
+  "scope": "context",
+  "snippets": [
+   "Nvidia's B300 servers were being advertised for $2.7 million each, messages on C",
+   "While not Nvidia's latest chip, the B300 can be deployed in large language model",
+   "Faced with this crackdown, some sellers have tried to organize auctions in Malay"
+  ],
+  "seen_at": "2026-12-10",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-000157919.html",
+  "title": "Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-10",
+  "scope": "context",
+  "snippets": [
+   "CEO Jensen Huang's base pay drops to $1 with no cash incentives or equity awards",
+   "Nvidia Corp.(NVDA) share price added 2.5% after-hours after the chipmaker filed ",
+   "Taiwanese buyers generated roughly $30.3 billion for Nvidia, accounting for more",
+   "Huang will receive a $1 annual base salary and no additional cash bonuses or sto",
+   "Even with the pay cut, Huang held an estimated $111.2 billion fortune at Wednesd",
+   "Meanwhile, CFO Colette Kress is slated to receive a $250,000 cash award and rest"
+  ],
+  "seen_at": "2026-12-10",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1112485140_313170",
   "title": "花旗：RTX PRO 5500中国订单超一千万片，图形DRAM需求获潜在上行，三星 ...",
   "publisher": "搜狐号",
@@ -15,6 +81,24 @@
    "测算上，基于约1000万片的报道订单，假设每颗GPU搭载84GB的GDDR7，该行估计潜在DRAM需求约67亿Gb (1000万×84GB×8)，相当于其当前全"
   ],
   "seen_at": "2026-12-09",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1112387488_122584648",
+  "title": "突发！美国媒体挖出黄仁勋最新“罪证”：英伟达和中国有秘密协议 ...",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-09",
+  "scope": "context",
+  "snippets": [
+   "报道直接把2020年英伟达收购以色列迈络思（Mellanox）时，和中国监管机构达成的常规反垄断附条件承诺，包装成一份专门用来帮中国绕开美国出口管制的“秘密协议",
+   "译文：英伟达与北京的 “秘密协议”，直到上周才对美国公开，作者：乔希・博斯韦尔 更新时间：美国东部时间 2026 年 12 月 7 日晚 8:33｜CBS 新闻",
+   "整件事的源头，是英伟达当年斥资约69亿美元收购迈络思。",
+   "迈络思主营高速互联网络设备，2019年营收13亿美元，其中3.72亿美元来自中国市场。",
+   "中国市场监管总局在2020年4月附条件批准这笔交易，一共设置七项约束条件，前五条完整公开：禁止搭售、不得歧视客户、保障产品互操作性、维持开源承诺、保护第三方厂商",
+   "早在 2024 年底，中国市场监管总局就已经宣布，对英伟达启动反垄断调查，核查它有没有兑现当年公平、持续供货的承诺。"
+  ],
+  "seen_at": "2026-12-11",
   "found_via": "Bing 新闻"
  },
  {
@@ -64,7 +148,7 @@
    "中国市场监管总局在2020年4月附条件批准这笔交易，一共设置七项约束条件，前五条完整公开：禁止搭售、不得歧视客户、保障产品互操作性、维持开源承诺、保护第三方厂商",
    "早在 2024 年底，中国市场监管总局就已经宣布，对英伟达启动反垄断调查，核查它有没有兑现当年公平、持续供货的承诺。"
   ],
-  "seen_at": "2026-12-09",
+  "seen_at": "2026-12-10",
   "found_via": "Bing 新闻"
  },
  {
@@ -82,7 +166,7 @@
    "发生下述违约情形的，违约方应按以下约定向守约方支付违约金：（1）乙方逾期交付算力服务的，自逾期之日起，豆神智算应按照逾期交付部分对应的月服务费的万分之一（0.0",
    "5四、合同对上市公司的影响1.本次合同含税总金额为人民币30,912万元，服务期限为60个月。"
   ],
-  "seen_at": "2026-12-09",
+  "seen_at": "2026-12-11",
   "found_via": "巨潮公告"
  },
  {
@@ -99,7 +183,7 @@
    "二、协议进展情况鉴于双方已签订的《算力综合服务协议》《算力综合服务补充协议》，约定阳光金汇在2026年11月30日前完成算力综合服务的交付。",
    "现双方确认截至2026年11月30日已交付合同约定总数量的51.8%，双方均同意剩余算力综合服务数量在不晚于2027年3月31日之前交付完毕。"
   ],
-  "seen_at": "2026-12-09",
+  "seen_at": "2026-12-11",
   "found_via": "巨潮公告"
  },
  {
@@ -118,6 +202,21 @@
    "单卡 25 万元，接近一台高配新能源汽车的价格，但算力卡可以持续产生收益。"
   ],
   "seen_at": "2026-12-09",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-thought-could-dodge-160006121.html",
+  "title": "Jensen Huang Thought He Could Dodge Tough Questions on Nvidia’s China Chip Exports? Elizabeth Warren",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-09",
+  "scope": "context",
+  "snippets": [
+   "Nvidia shares fell 5.72% Monday.",
+   "He resigned last month before returning 11 days later, after Nvidia's board said",
+   "A $2,400 Social Security Boost?"
+  ],
+  "seen_at": "2026-12-10",
   "found_via": "Bing 新闻"
  },
  {
@@ -253,7 +352,7 @@
    "The threshold is low: SemiAnalysis puts it at about 200 GB300s, under three of N",
    "TIKR tracks 64 analysts on Nvidia."
   ],
-  "seen_at": "2026-12-09",
+  "seen_at": "2026-12-11",
   "found_via": "Bing 新闻"
  },
  {
@@ -366,7 +465,7 @@
    "终端客户通过OEM及经销渠道向公司下达订单，公司主要提供基于MTTS5000的全功能GPU产品。",
    "根据公司经营情况统计，公司就该项目累计订单对应的GPU产品数量已达20,000卡，相关订单涉及产品已全部完成交付。"
   ],
-  "seen_at": "2026-12-09",
+  "seen_at": "2026-12-11",
   "found_via": "巨潮公告"
  },
  {
@@ -537,19 +636,6 @@
   "found_via": "Bing 新闻"
  },
  {
-  "url": "https://news.qq.com/rain/a/20261205A0536100",
-  "title": "6连板后，000158提示风险：向华为采购昇腾服务器金额占比2.3%",
-  "publisher": "腾讯新闻",
-  "source_type": "公众号",
-  "published_at": "2026-12-05",
-  "scope": "context",
-  "snippets": [
-   "公司根据项目需求采购华为昇腾服务器，前三季度公司向华为采购昇腾服务器金额占公司采购总额的2.3%，相关业务规模较小，对公司业绩不构成重大影响。"
-  ],
-  "seen_at": "2026-12-05",
-  "found_via": "Bing 新闻"
- },
- {
   "url": "https://www.sohu.com/a/1110495426_115362",
   "title": "资金疯狂追捧华为昇腾概念！常山北明，7天6板狂飙后紧急澄清",
   "publisher": "搜狐号",
@@ -561,93 +647,6 @@
    "公司澄清华为昇腾采购金额占比仅为2.30%",
    "常山北明特别指出，2026年前三季度，公司向华为采购昇腾服务器的金额仅占公司采购总额的2.30%。",
    "2026年度常山集团为公司提供了最高11亿元的融资担保，公司前三季度支付担保费440万元。"
-  ],
-  "seen_at": "2026-12-07",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1110403191_122986144",
-  "title": "中企狂扫一千万颗阉割版显卡，黑市价被炒到天上",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-04",
-  "scope": "5500",
-  "snippets": [
-   "美国科技媒体The Information在12月2日披露了一组令人咋舌的数据：中国企业已经向英伟达下单超过1000万颗“RTX Pro 5500”专业显卡。",
-   "这个数字不仅惊人，甚至显得有些荒诞，因为它几乎是英伟达未来一到两年该款产品总产能600万颗的近两倍。",
-   "当1000万颗的采购需求涌向一个年产量仅几百万颗的市场时，结果可想而知：正规渠道瞬间瘫痪，灰色市场成了唯一的泄洪口。",
-   "这1000万颗显卡的订单，实际上是中国AI产业在极限施压下的一种应激反应。"
-  ],
-  "seen_at": "2026-12-05",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.rfi.fr/cn/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%85%88%E8%BF%9B%E8%8A%AF%E7%89%87%E5%A6%82%E4%BD%95%E6%B5%81%E5%85%A5%E4%B8%AD%E5%9B%BD",
-  "title": "英伟达先进芯片如何流入中国？",
-  "publisher": "法广",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-04",
-  "scope": "context",
-  "snippets": [
-   "在英伟达首席执行官黄仁勋12月3日出席美国国会参议院听证会、就有关可能涉中国间谍婚外情及英伟达芯片走私丑闻面对质询之际，法新社梳理中美间在芯片领域的科技角力以及",
-   "英伟达设计的最初主要用于电子游戏3D图像处理的图形处理器（GPU），因其强大的处理巨量数据能力，已成为现在人工智能产业所需的核心硬件，被广泛应用于AI模型的训练",
-   "自2022年OpenAI推出对话式人工智能模型ChatGPT后，全球人工智能竞赛迅速升温，市场对高性能GPU的需求急剧增加，这也使得英伟达成为全球首家市值突破5",
-   "2025年，美国要求英伟达专为中国市场设计的较低性能H20芯片出口必须取得许可。",
-   "同年12月，特朗普宣布与中国国家主席习近平达成协议，允许英伟达向中国获准客户供应性能更高的H200芯片，但更先进的Blackwell系列及未来Rubin处理器不"
-  ],
-  "seen_at": "2026-12-07",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://news.qq.com/rain/a/20261205A064I500",
-  "title": "英伟达调查黄仁勋：利益冲突与出口管制风险如何传导至AI算力链",
-  "publisher": "腾讯新闻",
-  "source_type": "公众号",
-  "published_at": "2026-12-04",
-  "scope": "context",
-  "snippets": [
-   "2026年12月4日，英伟达向美国证券交易委员会提交监管文件，宣布就首席执行官黄仁勋可能存在的利益冲突展开调查，并推迟一份关键季度财报。",
-   "此前一天的12月3日，美国国会议员已就先进AI芯片是否在英伟达知情的情况下流向中国等问题向黄仁勋问询。",
-   "12月3日的国会听证，把调查的另外一条风险线推向公众：黄仁勋是否了解客户采购先进AI芯片后的真实流向，以及相关芯片是否绕过美国出口管制进入中国。",
-   "美国司法部近期指控该公司联合创始人Wally Liaw等三人，非法向中国出口价值25亿美元的英伟达芯片。",
-   "2025年，英伟达成为首家市值达到5万亿美元的上市公司，其季度业绩也长期被视为全球AI基础设施需求的重要风向标。",
-   "截至2026年12月4日收盘，英伟达股价近一个月累计下跌约30%，当日收盘跌幅接近8%，盘后再跌约4%。"
-  ],
-  "seen_at": "2026-12-05",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html",
-  "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-04",
-  "scope": "context",
-  "snippets": [
-   "Operations: CoreWeave reports all its US$9.9b revenue from Data Processing, with",
-   "Market Cap: US$29.0b",
-   "CoreWeave matters for this AI infrastructure screen because it owns and operates",
-   "Operations: Dell Technologies reports about US$122.4b from Infrastructure Soluti",
-   "Market Cap: US$227.1b",
-   "\"Enterprise and sovereign customers are engaging Dell Technologies with more tha"
-  ],
-  "seen_at": "2026-12-06",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.sina.com.cn/wm/2026-12-04/doc-inkaxtck8620410.shtml",
-  "title": "黄仁勋最新发声！回应英伟达芯片流入中国问题",
-  "publisher": "新浪财经",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-04",
-  "scope": "context",
-  "snippets": [
-   "当地时间12月3日，英伟达公司首席执行官黄仁勋出席了美国国会参议院银行委员会举行的公开听证会，就人工智能 芯片 出口管制、 芯片 流向中国等问题接受议员质询。",
-   "听证会持续近4小时，美国两党议员均对英伟达 芯片 流入中国表示担忧。",
-   "03 / 美国议员称黄仁勋承认部分英伟达芯片被运到中国，外交部回应",
-   "03 / “量子威胁”担忧加剧，全球加密货币总市值跌破2万亿美元，24小时蒸发2000亿",
-   "06 / 建筑央企抢滩“六张网”： 水网、电网、算力网订单增长",
-   "08 / 12月4日收盘：道指终结连续七日上涨势头，英伟达股价下挫"
   ],
   "seen_at": "2026-12-07",
   "found_via": "Bing 新闻"

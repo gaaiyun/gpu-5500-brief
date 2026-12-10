@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:30:00+08:00",
-  "agent": "cloud-routine",
+  "updated_at": "2026-12-11T04:48:25+08:00",
+  "agent": "actions-sweep+cloud-routine",
   "searched": [
     "RTX PRO 5500 China shipment Nvidia",
     "RTX PRO 5500 现货 报价 渠道 12月",
@@ -104,6 +104,22 @@
       "claims": [],
       "checked_at": "2026-12-08",
       "found_via": "Bing 新闻"
+    },
+    {
+      "id": "sohu-20261208-ascend950dt-price",
+      "title": "路透称昇腾950DT报价破25万元，较两月前涨20%-50%",
+      "published_at": "2026-12-08",
+      "publisher": "搜狐号（转述路透社）",
+      "source_type": "行业媒体",
+      "scope": "context",
+      "url": "https://www.sohu.com/a/1112338354_122574973",
+      "grade": "B",
+      "summary": "据转述路透社消息，华为新一代昇腾950DT加速卡报价已突破25万元一张，比两个月前涨20%到50%。徐直军称昇腾最大限制是供货能力，订单已排到2027年。",
+      "impact": "推断：国产替代卡涨价且排期到2027年，会把买家推向可合规采购的5500，支撑其渠道报价；但若5500发货受阻，缺口难被国产卡补上。",
+      "watch": "昇腾950DT规模供货时间与5500首批到货谁先到",
+      "corroboration": [],
+      "claims": [],
+      "checked_at": "2026-12-09"
     },
     {
       "id": "sohu-20261208-5efa2b",
@@ -456,25 +472,6 @@
       "corroboration": [],
       "claims": [],
       "checked_at": "2026-11-19"
-    },
-    {
-      "id": "nvidia-20261117-q3fy27-results",
-      "title": "英伟达财报：Q4指引不含中国数据中心算力收入，首份克雷斯任内财报",
-      "published_at": "2026-11-17",
-      "publisher": "NVIDIA 财报 / StockTitan",
-      "source_type": "官方",
-      "scope": "context",
-      "url": "https://www.stocktitan.net/news/NVDA/nvidia-announces-financial-results-for-third-quarter-fiscal-fpx9dw5egxqa.html",
-      "grade": "A",
-      "summary": "英伟达11月17日发布2027财年第三季度财报：营收115.8 billion美元，同比增长103%；预计下一季度营收为130.0 billion美元，上下浮动3%，并假设没有来自中国的数据中心算力收入。这是黄仁勋辞职后的首份财报，由临时CEO克雷斯主持。",
-      "impact": "推断：财报指引把中国数据中心算力排除在外，5500作为大陆买家仍能拿到的工作站卡，不受这条口径直接限制；产能仍由英伟达内部分配，是否倾斜到大陆看后续供货口径。",
-      "watch": "电话会纪要里有无5500供货和中国交付表述",
-      "corroboration": [
-        "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
-        "https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html"
-      ],
-      "claims": [],
-      "checked_at": "2026-11-18"
     }
   ],
   "leads": [
@@ -519,14 +516,24 @@
       "seen_at": "2026-12-09"
     },
     {
-      "title": "Nvidia unlikely to ship RTX Pro 5500 chips to China as supply constraints intens",
-      "publisher": "www.msn.com",
+      "title": "Nvidia scandal puts Trump allies at odds ahead of Lutnick testimony",
+      "publisher": "Yahoo News",
       "source_type": "其他",
-      "url": "https://www.msn.com/en-us/technology/hardware-and-devices/nvidia-unlikely-to-ship-rtx-pro-5500-chips-to-china-as-supply-constraints-intensify-financial-times-reports/ar-AA2j6CJU",
-      "published_at": "2026-12-08",
-      "found_via": "Bing 新闻",
-      "snippet": "Nvidia (NASDAQ:NVDA) has reportedly informed Chinese customers that shipments of its RTX Pro 5500 chips are unlikely to proceed, according to a Financial Times ",
+      "url": "https://www.yahoo.com/news/politics/articles/nvidia-scandal-puts-trump-allies-175944996.html",
+      "published_at": "2026-12-09",
+      "found_via": "WebSearch",
+      "snippet": "12月17日卢特尼克参议院银行委员会作证，形式（公开听证或记录访谈）各来源说法不一",
       "seen_at": "2026-12-09"
+    },
+    {
+      "title": "Nvidia Unlikely to Ship RTX Pro 5500 Chips to China as Supply Constraints Intens",
+      "publisher": "Yahoo Finance",
+      "source_type": "其他",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ1M2dTJzZHh0Sml2QUVoYS1ZNktlNVFqWEstYVNwNVJGd2RBc3NGTWNvT3R1bV9LNk9EX082MHJqRm5SdGxLVXZ3S2lqNU56Tlo3cmpfN2k4SFVMSXNNRUEwcHJpWXgwUGJySkhRdDFqeU9YNkdsbVRuLUxoWjg2VTdsS1FUcXJWWkt6YmtLNmtoNm5tbUpF?oc=5",
+      "published_at": "2026-12-08",
+      "found_via": "Google 新闻",
+      "snippet": "",
+      "seen_at": "2026-12-10"
     },
     {
       "title": "Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe",
@@ -547,6 +554,26 @@
       "found_via": "Google 新闻",
       "snippet": "",
       "seen_at": "2026-12-08"
+    },
+    {
+      "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit",
+      "publisher": "CNBC",
+      "source_type": "其他",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+      "published_at": "2026-12-08",
+      "found_via": "reading_room",
+      "snippet": "芯片分销商更偏向美国数据中心订单",
+      "seen_at": "2026-12-09"
+    },
+    {
+      "title": "Nvidia Taiwan shipments under compliance review, Asus and Compal deny shipment halt",
+      "publisher": "TechTimes",
+      "source_type": "其他",
+      "url": "https://www.techtimes.com/articles/332286/20261207/nvidia-taiwan-shipments-under-compliance-review-sec-notice-says-asus-compal-deny-shipment-halt.htm",
+      "published_at": "2026-12-07",
+      "found_via": "WebSearch",
+      "snippet": "英伟达10-Q延期至12月9日；华硕、仁宝否认出货暂停",
+      "seen_at": "2026-12-09"
     },
     {
       "title": "卢特尼克同意12月17日就英伟达对华芯片出口出席参议院公开听证",
@@ -747,38 +774,10 @@
       "found_via": "Bing 新闻",
       "snippet": "近日，上海SaaS与AI营销服务商微盟集团宣布，其全资子公司微盟智算分别与上海IT供应链服务商英迈电子、上海AI算力服务商赋欣科技签署GPU采购协议，合计采购5000张英伟达RTX PRO 5500 Blackwell GPU产品，总采购金额约4.305亿元人民币。",
       "seen_at": "2026-12-05"
-    },
-    {
-      "title": "CNBC：AI新云被告知若算力租给中国公司，将无法购买英伟达芯片",
-      "publisher": "CNBC",
-      "source_type": "主流媒体",
-      "url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
-      "published_at": "2026-11-26",
-      "found_via": "云端条目未通过复核",
-      "snippet": "CNBC援引知情人士称，英伟达告知购买GPU的新云厂商，若将所租用GPU中超过50%的算力提供给中国企业使用，英伟达将不会向这些客户出售芯片。知情人士称，自11月16日出台限制中国企业租用英伟达先进芯片访问权的新规以来，市场上出现了数量异常庞大的英伟达GPU。",
-      "seen_at": "2026-12-06"
-    },
-    {
-      "title": "RTX Pro 5500中国订单变量 三星、SK海力士GDDR7商机蒙尘",
-      "publisher": "gb-www.digitimes.com.tw",
-      "source_type": "其他",
-      "url": "https://gb-www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlId=1&id=0000776018_B7ILP4CW2DQRVZ7N1C0H0",
-      "published_at": "2026-11-25",
-      "found_via": "Bing 新闻",
-      "snippet": "随着NVIDIA抢攻中国AI市场的计划受阻，三星电子（Samsung Electronics）与SK海力士（SK Hynix）原本期待的GDDR7需求成长，也增添不确定性。路 ...",
-      "seen_at": "2026-11-26"
     }
   ],
   "mentions": [],
   "heat": {
-    "2026-11-09": {
-      "media": 5,
-      "wechat": 0
-    },
-    "2026-11-10": {
-      "media": 10,
-      "wechat": 2
-    },
     "2026-11-11": {
       "media": 4,
       "wechat": 2
@@ -884,8 +883,12 @@
       "wechat": 1
     },
     "2026-12-09": {
-      "media": 5,
+      "media": 8,
       "wechat": 1
+    },
+    "2026-12-10": {
+      "media": 2,
+      "wechat": 0
     }
   },
   "take": {
@@ -893,17 +896,14 @@
     "text": "FT称英伟达已告知中国客户5500不太可能发货，但限制或在重新评估后解除；昇腾950DT报价破25万元、排期到2027年，替代缺口补不上。微盟约8.6万-8.65万元仍是唯一公开合同价；下个节点是12月17日卢特尼克作证。"
   },
   "sweep": {
-    "date": "2026-12-09",
-    "candidates": 3,
-    "read": 2,
-    "added": [
-      "sohu-20261209-9cdd71"
-    ],
-    "corroborated": 1,
-    "model": "@cf/zai-org/glm-4.7-flash",
+    "date": "2026-12-11",
+    "candidates": 1,
+    "read": 0,
+    "added": [],
+    "corroborated": 0,
+    "model": null,
     "notes": [
-      "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300",
-      "重复报道 news-20261208-7fa53f：https://www.leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html"
+      "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }
 }

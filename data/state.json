@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-09T20:43:05+08:00",
-  "date": "2026-12-09",
+  "checked_at": "2026-12-11T04:48:25+08:00",
+  "date": "2026-12-11",
   "checks": [
     {
       "source_id": "weimob",
-      "checked_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
       "url": "https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml",
       "published_at": "2026-11-26",
       "status": "ok",
@@ -14,12 +14,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml",
-      "last_success_at": "2026-12-09T20:43:05+08:00",
+      "last_success_at": "2026-12-11T04:48:25+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "nandu",
-      "checked_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
       "url": "https://news.10jqka.com.cn/20261110/c681643247.shtml",
       "published_at": "2026-11-10",
       "status": "ok",
@@ -28,12 +28,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://news.10jqka.com.cn/20261110/c681643247.shtml",
-      "last_success_at": "2026-12-09T20:43:05+08:00",
+      "last_success_at": "2026-12-11T04:48:25+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "bloomberg",
-      "checked_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
       "url": "https://money.udn.com/money/story/5603/9856924",
       "published_at": "2026-11-04",
       "status": "ok",
@@ -42,12 +42,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://money.udn.com/money/story/5603/9856924",
-      "last_success_at": "2026-12-09T20:43:05+08:00",
+      "last_success_at": "2026-12-11T04:48:25+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "leiphone",
-      "checked_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
       "url": "https://www.leiphone.com/category/chips/STx9ZzfDNh5W80Bm.html",
       "published_at": "2026-10-20",
       "status": "ok",
@@ -56,12 +56,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://www.leiphone.com/category/chips/STx9ZzfDNh5W80Bm.html",
-      "last_success_at": "2026-12-09T20:43:05+08:00",
+      "last_success_at": "2026-12-11T04:48:25+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "yicai",
-      "checked_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
       "url": "https://finance.sina.com.cn/tech/roll/2026-10-09/doc-iniurfei2972823.shtml",
       "published_at": "2026-10-09",
       "status": "ok",
@@ -70,12 +70,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://finance.sina.com.cn/tech/roll/2026-10-09/doc-iniurfei2972823.shtml",
-      "last_success_at": "2026-12-09T20:43:05+08:00",
+      "last_success_at": "2026-12-11T04:48:25+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
       "url": "https://www.nvidia.com/en-eu/products/workstations/professional-desktop-gpus/rtx-pro-5500/",
       "published_at": null,
       "status": "ok",
@@ -88,12 +88,12 @@
       },
       "sha256": "05da004aa211d27fc31945f4bf7833a26e36248bea5d323ff18c6c9688308e8d",
       "final_url": "https://www.nvidia.com/en-eu/products/workstations/professional-desktop-gpus/rtx-pro-5500/",
-      "last_success_at": "2026-12-09T20:43:05+08:00",
+      "last_success_at": "2026-12-11T04:48:25+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "smm",
-      "checked_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
       "url": "https://news.smm.cn/news/104154895",
       "published_at": "2026-10-13",
       "status": "ok",
@@ -103,12 +103,12 @@
       },
       "sha256": "6af43aafc054904aedfd5e0fb8f250a43b829180a0ab0d6516d794a6834a2427",
       "final_url": "https://news.smm.cn/news/104154895",
-      "last_success_at": "2026-12-09T20:43:05+08:00",
+      "last_success_at": "2026-12-11T04:48:25+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "cls",
-      "checked_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
       "url": "https://www.cls.cn/detail/2500747",
       "published_at": "2026-10-09",
       "status": "ok",
@@ -117,12 +117,12 @@
       },
       "sha256": "03412743bcdfaf091c4a274cd4a8be8f44db26128f5d61d14285f4f1429f35cb",
       "final_url": "https://www.cls.cn/detail/2500747",
-      "last_success_at": "2026-12-09T20:43:05+08:00",
+      "last_success_at": "2026-12-11T04:48:25+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/10/20/bytedance-alibaba-tencent-place-over-us35-billion-worth-of-nvidia-chip-orders-reuters-exclusive/",
       "published_at": "2026-10-20",
       "status": "ok",
@@ -131,12 +131,12 @@
       },
       "sha256": "03412743bcdfaf091c4a274cd4a8be8f44db26128f5d61d14285f4f1429f35cb",
       "final_url": "https://www.bnnbloomberg.ca/business/company-news/2026/10/20/bytedance-alibaba-tencent-place-over-us35-billion-worth-of-nvidia-chip-orders-reuters-exclusive/",
-      "last_success_at": "2026-12-09T20:43:05+08:00",
+      "last_success_at": "2026-12-11T04:48:25+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "trendforce",
-      "checked_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
       "url": "https://www.trendforce.com/news/2026/10/21/news-nvidia-rtx-pro-5500-reportedly-draws-35b-in-china-orders-with-supply-seen-at-just-5-10/",
       "published_at": "2026-10-21",
       "status": "ok",
@@ -145,12 +145,12 @@
       },
       "sha256": "03412743bcdfaf091c4a274cd4a8be8f44db26128f5d61d14285f4f1429f35cb",
       "final_url": "https://www.trendforce.com/news/2026/10/21/news-nvidia-rtx-pro-5500-reportedly-draws-35b-in-china-orders-with-supply-seen-at-just-5-10/",
-      "last_success_at": "2026-12-09T20:43:05+08:00",
+      "last_success_at": "2026-12-11T04:48:25+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "youzu",
-      "checked_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
       "url": "https://static.cninfo.com.cn/finalpage/2026-11-04/1225656231.PDF",
       "published_at": "2026-11-04",
       "status": "ok",
@@ -159,12 +159,12 @@
       },
       "sha256": "00d90998fd271a0c272cf7d90cf6c33cbe589b0deb6de648d0356a8290a613d4",
       "final_url": "https://static.cninfo.com.cn/finalpage/2026-11-04/1225656231.PDF",
-      "last_success_at": "2026-12-09T20:43:05+08:00",
+      "last_success_at": "2026-12-11T04:48:25+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "tansun",
-      "checked_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
       "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-10/2026-10-13/12638891.PDF",
       "published_at": "2026-10-13",
       "status": "ok",
@@ -173,12 +173,12 @@
       },
       "sha256": "122d27eb4b3682cd76c2c5b3743935f9cab91bed346e1d7c7b60d478a3ddd4e8",
       "final_url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-10/2026-10-13/12638891.PDF",
-      "last_success_at": "2026-12-09T20:43:05+08:00",
+      "last_success_at": "2026-12-11T04:48:25+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "qudao",
-      "checked_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
       "url": "https://qudao.co/api/trends?timeframe=daily",
       "published_at": null,
       "market": {
@@ -186,24 +186,6 @@
         "model": "RTX PRO 5500 84G",
         "unit": "张",
         "series": [
-          {
-            "date": "2026-11-26",
-            "mid": 86000,
-            "ask": 86000,
-            "bid": 86000,
-            "high": 86000,
-            "low": 86000,
-            "activity": 0
-          },
-          {
-            "date": "2026-11-27",
-            "mid": 86000,
-            "ask": 86000,
-            "bid": 86000,
-            "high": 86000,
-            "low": 86000,
-            "activity": 0
-          },
           {
             "date": "2026-11-28",
             "mid": 86000,
@@ -311,10 +293,28 @@
             "high": 86000,
             "low": 86000,
             "activity": 0
+          },
+          {
+            "date": "2026-12-10",
+            "mid": 86000,
+            "ask": 86000,
+            "bid": 86000,
+            "high": 86000,
+            "low": 86000,
+            "activity": 0
+          },
+          {
+            "date": "2026-12-11",
+            "mid": 86000,
+            "ask": 86000,
+            "bid": 86000,
+            "high": 86000,
+            "low": 86000,
+            "activity": 0
           }
         ],
         "latest": {
-          "date": "2026-12-09",
+          "date": "2026-12-11",
           "mid": 86000,
           "ask": 86000,
           "bid": 86000,
@@ -342,18 +342,18 @@
         },
         "source_url": "https://qudao.co/api/trends?timeframe=daily",
         "homepage": "https://qudao.co/",
-        "collected_at": "2026-12-09T20:43:05+08:00",
+        "collected_at": "2026-12-11T04:48:25+08:00",
         "age_days": 0,
         "verification": "platform_reference",
         "independent_market_samples": false,
-        "data_sha256": "2955ccacbdb16f9e8a8de7edc41c55498a06f98a242221af87a4f5eccfb19b2d",
+        "data_sha256": "73c7e995fd13ebf05deafc09d7eb50ee9fcf5691be178c9ba683b0445f207af1",
         "watchlist": [
           {
             "name": "NVIDIA RTX PRO 6000 D 84GB 专业卡",
             "model": "RTX PRO 6000 D 84G",
             "unit": "片",
             "latest": {
-              "date": "2026-12-09",
+              "date": "2026-12-11",
               "mid": 71500,
               "ask": 71500,
               "bid": 75100,
@@ -368,11 +368,11 @@
               "day_pct": 0.0,
               "week_pct": 5.147058823529416,
               "period_high": 75100,
-              "period_low": 66500,
+              "period_low": 68000,
               "fixed_offset_points": 0,
               "point_count": 14,
               "activity_cycle": false,
-              "unrecorded_points": 7
+              "unrecorded_points": 9
             },
             "quote_date": "2026-12-09",
             "min_ask": 71500,
@@ -383,7 +383,7 @@
             "model": "RTX PRO 5000 72G",
             "unit": "片",
             "latest": {
-              "date": "2026-12-09",
+              "date": "2026-12-11",
               "mid": 69500,
               "ask": 69500,
               "bid": 73000,
@@ -394,15 +394,15 @@
             "stats": {
               "spread": -3500,
               "spread_pct": -4.912280701754386,
-              "day_change": 1000,
-              "day_pct": 1.4598540145985384,
+              "day_change": 0,
+              "day_pct": 0.0,
               "week_pct": 3.731343283582089,
               "period_high": 73000,
               "period_low": 66000,
               "fixed_offset_points": 0,
               "point_count": 14,
               "activity_cycle": false,
-              "unrecorded_points": 7
+              "unrecorded_points": 9
             },
             "quote_date": "2026-12-09",
             "min_ask": 69500,
@@ -413,7 +413,7 @@
             "model": "RTX PRO 6000 工作站 96G",
             "unit": "片",
             "latest": {
-              "date": "2026-12-09",
+              "date": "2026-12-11",
               "mid": 147000,
               "ask": 147000,
               "bid": 154350,
@@ -432,7 +432,7 @@
               "fixed_offset_points": 0,
               "point_count": 14,
               "activity_cycle": false,
-              "unrecorded_points": 7
+              "unrecorded_points": 9
             },
             "quote_date": "2026-12-09",
             "min_ask": 147000,
@@ -443,7 +443,7 @@
             "model": "RTX 5090 涡轮",
             "unit": "片",
             "latest": {
-              "date": "2026-12-09",
+              "date": "2026-12-11",
               "mid": 59500,
               "ask": 59500,
               "bid": 62500,
@@ -454,15 +454,15 @@
             "stats": {
               "spread": -3000,
               "spread_pct": -4.918032786885246,
-              "day_change": 1000,
-              "day_pct": 1.7094017094017033,
+              "day_change": 0,
+              "day_pct": 0.0,
               "week_pct": 5.3097345132743445,
               "period_high": 62500,
-              "period_low": 55000,
+              "period_low": 55500,
               "fixed_offset_points": 0,
               "point_count": 14,
               "activity_cycle": false,
-              "unrecorded_points": 7
+              "unrecorded_points": 9
             },
             "quote_date": "2026-12-09",
             "min_ask": 59500,
@@ -473,7 +473,7 @@
             "model": "RTX 5090 风扇",
             "unit": "片",
             "latest": {
-              "date": "2026-12-09",
+              "date": "2026-12-11",
               "mid": 58000,
               "ask": 58000,
               "bid": 60900,
@@ -488,11 +488,11 @@
               "day_pct": 0.0,
               "week_pct": 4.504504504504503,
               "period_high": 60900,
-              "period_low": 53500,
+              "period_low": 54500,
               "fixed_offset_points": 0,
               "point_count": 14,
               "activity_cycle": false,
-              "unrecorded_points": 7
+              "unrecorded_points": 9
             },
             "quote_date": "2026-12-09",
             "min_ask": 58000,
@@ -531,57 +531,58 @@
       "status": "ok",
       "signals": {
         "reference_only": true,
-        "latest_date": "2026-12-09",
+        "latest_date": "2026-12-11",
         "ask": 86000,
         "bid": 86000,
         "note": "公开行情 API 已接入；平台参考口径"
       },
-      "sha256": "2955ccacbdb16f9e8a8de7edc41c55498a06f98a242221af87a4f5eccfb19b2d",
+      "sha256": "73c7e995fd13ebf05deafc09d7eb50ee9fcf5691be178c9ba683b0445f207af1",
       "final_url": "https://qudao.co/api/trends?timeframe=daily",
-      "last_success_at": "2026-12-09T20:43:05+08:00",
-      "changed_since_last": false
+      "last_success_at": "2026-12-11T04:48:25+08:00",
+      "changed_since_last": true
     }
   ],
   "feeds": [
     {
       "id": "cn",
       "status": "ok",
-      "checked_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
       "url": "https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20when%3A21d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "count": 6
     },
     {
       "id": "price",
       "status": "ok",
-      "checked_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
       "url": "https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20%28%E4%BB%B7%E6%A0%BC%20OR%20%E6%8A%A5%E4%BB%B7%20OR%20%E4%BA%A4%E4%BB%98%20OR%20price%20OR%20delivery%29%20when%3A21d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-      "count": 3
+      "count": 4
     },
     {
       "id": "global",
       "status": "ok",
-      "checked_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
       "url": "https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20%28Reuters%20OR%20NVIDIA%20OR%20supply%29%20when%3A21d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-      "count": 4
+      "count": 3
     },
     {
       "id": "major",
       "status": "ok",
-      "checked_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
       "url": "https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20%28site%3Areuters.com%20OR%20site%3Abloomberg.com%20OR%20site%3Acls.cn%20OR%20site%3Ayicai.com%20OR%20site%3Astcn.com%20OR%20site%3Ajiemian.com%20OR%20site%3A21jingji.com%20OR%20site%3Atrendforce.com%20OR%20site%3Adigitimes.com%29%20when%3A21d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "count": 0
     }
   ],
   "headlines": [],
   "headlines_carried_forward": false,
-  "headline_collection_at": "2026-12-09T20:43:05+08:00",
+  "headline_collection_at": "2026-12-11T04:48:25+08:00",
   "forecast_review": {
     "status": "review_required",
-    "anchor_age_days": 13,
+    "anchor_age_days": 15,
     "reasons": [
+      "价格锚点已距今 15 天，缺少直接卖方复询",
       "官方上市标记变化，需要人工复核"
     ],
-    "reviewed_at": "2026-12-09",
+    "reviewed_at": "2026-12-11",
     "issued_at": "2026-12-05",
     "version": "2026-12-05-v4",
     "numeric_forecast_active": true,
@@ -592,24 +593,6 @@
     "model": "RTX PRO 5500 84G",
     "unit": "张",
     "series": [
-      {
-        "date": "2026-11-26",
-        "mid": 86000,
-        "ask": 86000,
-        "bid": 86000,
-        "high": 86000,
-        "low": 86000,
-        "activity": 0
-      },
-      {
-        "date": "2026-11-27",
-        "mid": 86000,
-        "ask": 86000,
-        "bid": 86000,
-        "high": 86000,
-        "low": 86000,
-        "activity": 0
-      },
       {
         "date": "2026-11-28",
         "mid": 86000,
@@ -717,10 +700,28 @@
         "high": 86000,
         "low": 86000,
         "activity": 0
+      },
+      {
+        "date": "2026-12-10",
+        "mid": 86000,
+        "ask": 86000,
+        "bid": 86000,
+        "high": 86000,
+        "low": 86000,
+        "activity": 0
+      },
+      {
+        "date": "2026-12-11",
+        "mid": 86000,
+        "ask": 86000,
+        "bid": 86000,
+        "high": 86000,
+        "low": 86000,
+        "activity": 0
       }
     ],
     "latest": {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "mid": 86000,
       "ask": 86000,
       "bid": 86000,
@@ -748,18 +749,18 @@
     },
     "source_url": "https://qudao.co/api/trends?timeframe=daily",
     "homepage": "https://qudao.co/",
-    "collected_at": "2026-12-09T20:43:05+08:00",
+    "collected_at": "2026-12-11T04:48:25+08:00",
     "age_days": 0,
     "verification": "platform_reference",
     "independent_market_samples": false,
-    "data_sha256": "2955ccacbdb16f9e8a8de7edc41c55498a06f98a242221af87a4f5eccfb19b2d",
+    "data_sha256": "73c7e995fd13ebf05deafc09d7eb50ee9fcf5691be178c9ba683b0445f207af1",
     "watchlist": [
       {
         "name": "NVIDIA RTX PRO 6000 D 84GB 专业卡",
         "model": "RTX PRO 6000 D 84G",
         "unit": "片",
         "latest": {
-          "date": "2026-12-09",
+          "date": "2026-12-11",
           "mid": 71500,
           "ask": 71500,
           "bid": 75100,
@@ -774,11 +775,11 @@
           "day_pct": 0.0,
           "week_pct": 5.147058823529416,
           "period_high": 75100,
-          "period_low": 66500,
+          "period_low": 68000,
           "fixed_offset_points": 0,
           "point_count": 14,
           "activity_cycle": false,
-          "unrecorded_points": 7
+          "unrecorded_points": 9
         },
         "quote_date": "2026-12-09",
         "min_ask": 71500,
@@ -789,7 +790,7 @@
         "model": "RTX PRO 5000 72G",
         "unit": "片",
         "latest": {
-          "date": "2026-12-09",
+          "date": "2026-12-11",
           "mid": 69500,
           "ask": 69500,
           "bid": 73000,
@@ -800,15 +801,15 @@
         "stats": {
           "spread": -3500,
           "spread_pct": -4.912280701754386,
-          "day_change": 1000,
-          "day_pct": 1.4598540145985384,
+          "day_change": 0,
+          "day_pct": 0.0,
           "week_pct": 3.731343283582089,
           "period_high": 73000,
           "period_low": 66000,
           "fixed_offset_points": 0,
           "point_count": 14,
           "activity_cycle": false,
-          "unrecorded_points": 7
+          "unrecorded_points": 9
         },
         "quote_date": "2026-12-09",
         "min_ask": 69500,
@@ -819,7 +820,7 @@
         "model": "RTX PRO 6000 工作站 96G",
         "unit": "片",
         "latest": {
-          "date": "2026-12-09",
+          "date": "2026-12-11",
           "mid": 147000,
           "ask": 147000,
           "bid": 154350,
@@ -838,7 +839,7 @@
           "fixed_offset_points": 0,
           "point_count": 14,
           "activity_cycle": false,
-          "unrecorded_points": 7
+          "unrecorded_points": 9
         },
         "quote_date": "2026-12-09",
         "min_ask": 147000,
@@ -849,7 +850,7 @@
         "model": "RTX 5090 涡轮",
         "unit": "片",
         "latest": {
-          "date": "2026-12-09",
+          "date": "2026-12-11",
           "mid": 59500,
           "ask": 59500,
           "bid": 62500,
@@ -860,15 +861,15 @@
         "stats": {
           "spread": -3000,
           "spread_pct": -4.918032786885246,
-          "day_change": 1000,
-          "day_pct": 1.7094017094017033,
+          "day_change": 0,
+          "day_pct": 0.0,
           "week_pct": 5.3097345132743445,
           "period_high": 62500,
-          "period_low": 55000,
+          "period_low": 55500,
           "fixed_offset_points": 0,
           "point_count": 14,
           "activity_cycle": false,
-          "unrecorded_points": 7
+          "unrecorded_points": 9
         },
         "quote_date": "2026-12-09",
         "min_ask": 59500,
@@ -879,7 +880,7 @@
         "model": "RTX 5090 风扇",
         "unit": "片",
         "latest": {
-          "date": "2026-12-09",
+          "date": "2026-12-11",
           "mid": 58000,
           "ask": 58000,
           "bid": 60900,
@@ -894,11 +895,11 @@
           "day_pct": 0.0,
           "week_pct": 4.504504504504503,
           "period_high": 60900,
-          "period_low": 53500,
+          "period_low": 54500,
           "fixed_offset_points": 0,
           "point_count": 14,
           "activity_cycle": false,
-          "unrecorded_points": 7
+          "unrecorded_points": 9
         },
         "quote_date": "2026-12-09",
         "min_ask": 58000,
@@ -940,13 +941,13 @@
     "provider": "chinamoney",
     "label": "人民币汇率中间价",
     "url": "https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/fx/ccpr.json",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "rates": {
-      "USD": 6.7081,
-      "EUR": 7.2655,
-      "GBP": 8.7054
+      "USD": 6.7053,
+      "EUR": 7.2817,
+      "GBP": 8.7249
     },
-    "checked_at": "2026-12-09T20:43:05+08:00",
+    "checked_at": "2026-12-11T04:48:25+08:00",
     "error": ""
   },
   "fx_history": {
@@ -1164,6 +1165,11 @@
       "USD": 6.7081,
       "EUR": 7.2655,
       "GBP": 8.7054
+    },
+    "2026-12-10": {
+      "USD": 6.7053,
+      "EUR": 7.2817,
+      "GBP": 8.7249
     }
   },
   "listings": [
@@ -1171,8 +1177,8 @@
       "id": "fr_pny_pb",
       "status": "ok",
       "price": 16469.95,
-      "checked_at": "2026-12-09T20:43:05+08:00",
-      "last_success_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
+      "last_success_at": "2026-12-11T04:48:25+08:00",
       "price_since": "2026-09-30",
       "stock": "In stock in over 15 days",
       "stock_since": "2026-11-04"
@@ -1181,8 +1187,8 @@
       "id": "uk_gbics_sb",
       "status": "failed",
       "price": 12810.0,
-      "checked_at": "2026-12-09T20:43:05+08:00",
-      "last_success_at": "2026-12-09T15:50:41+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
+      "last_success_at": "2026-12-10T14:24:14+08:00",
       "price_since": "2026-10-29",
       "stock": "Pre order now for stock allocation",
       "stock_since": "2026-11-04",
@@ -1192,8 +1198,8 @@
       "id": "fr_ldlc_oem",
       "status": "ok",
       "price": 18259.95,
-      "checked_at": "2026-12-09T20:43:05+08:00",
-      "last_success_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
+      "last_success_at": "2026-12-11T04:48:25+08:00",
       "price_since": "2026-11-26",
       "previous_price": 18260.0,
       "stock": "In stock in over 15 days",
@@ -1203,8 +1209,8 @@
       "id": "de_lieske_sb",
       "status": "ok",
       "price": 13963.75,
-      "checked_at": "2026-12-09T20:43:05+08:00",
-      "last_success_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
+      "last_success_at": "2026-12-11T04:48:25+08:00",
       "price_since": "2026-12-05",
       "previous_price": 13940.36,
       "stock": "ready for dispatch within 20 working days",
@@ -1219,7 +1225,7 @@
         "kind": "媒体报道",
         "url": "https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml",
         "date": "2026-11-26",
-        "age_days": 13,
+        "age_days": 15,
         "since": "2026-11-26",
         "native": "¥86,000–86,500",
         "low": 86000,
@@ -1237,7 +1243,7 @@
         "kind": "媒体报道",
         "url": "https://news.10jqka.com.cn/20261110/c681643247.shtml",
         "date": "2026-11-10",
-        "age_days": 29,
+        "age_days": 31,
         "since": "2026-11-10",
         "native": "¥90,000",
         "low": 90000,
@@ -1255,7 +1261,7 @@
         "kind": "媒体报道",
         "url": "https://www.trendforce.com/news/2026/10/21/news-nvidia-rtx-pro-5500-reportedly-draws-35b-in-china-orders-with-supply-seen-at-just-5-10/",
         "date": "2026-10-21",
-        "age_days": 49,
+        "age_days": 51,
         "since": "2026-10-21",
         "native": "¥85,000–90,000",
         "low": 85000,
@@ -1273,7 +1279,7 @@
         "kind": "媒体报道",
         "url": "https://www.leiphone.com/category/chips/STx9ZzfDNh5W80Bm.html",
         "date": "2026-10-20",
-        "age_days": 50,
+        "age_days": 52,
         "since": "2026-10-20",
         "native": "¥85,000–87,000",
         "low": 85000,
@@ -1291,7 +1297,7 @@
         "kind": "媒体报道",
         "url": "https://news.smm.cn/news/104154895",
         "date": "2026-10-13",
-        "age_days": 57,
+        "age_days": 59,
         "since": "2026-10-13",
         "native": "¥95,000",
         "low": 95000,
@@ -1309,7 +1315,7 @@
         "kind": "媒体报道",
         "url": "https://www.cls.cn/detail/2500747",
         "date": "2026-10-09",
-        "age_days": 61,
+        "age_days": 63,
         "since": "2026-10-09",
         "native": "¥85,000",
         "low": 85000,
@@ -1327,7 +1333,7 @@
         "kind": "媒体报道",
         "url": "https://finance.sina.com.cn/tech/roll/2026-10-09/doc-iniurfei2972823.shtml",
         "date": "2026-10-09",
-        "age_days": 61,
+        "age_days": 63,
         "since": "2026-10-09",
         "native": "¥89,999",
         "low": 89999,
@@ -1345,7 +1351,7 @@
         "kind": "渠道挂牌",
         "url": "https://qudao.co/",
         "date": "2026-09-22",
-        "age_days": 78,
+        "age_days": 80,
         "since": "2026-09-22",
         "native": "¥86,000",
         "low": 86000,
@@ -1363,15 +1369,15 @@
         "kind": "订单报道",
         "url": "https://www.bnnbloomberg.ca/business/company-news/2026/10/20/bytedance-alibaba-tencent-place-over-us35-billion-worth-of-nvidia-chip-orders-reuters-exclusive/",
         "date": "2026-10-20",
-        "age_days": 50,
+        "age_days": 52,
         "since": "2026-10-20",
         "native": "$11,400",
-        "low": 86414,
-        "high": 86414,
-        "cny": 76472,
-        "cny_vat": 86414,
+        "low": 86378,
+        "high": 86378,
+        "cny": 76440,
+        "cny_vat": 86378,
         "converted": true,
-        "text": "≈¥86,414 含税",
+        "text": "≈¥86,378 含税",
         "note": "匿名信源；按当日汇率折算，不是新报价，未含关税",
         "quote_key": "reuters_usd:11400"
       },
@@ -1381,15 +1387,15 @@
         "kind": "订单报道",
         "url": "https://money.udn.com/money/story/5603/9856924",
         "date": "2026-11-04",
-        "age_days": 35,
+        "age_days": 37,
         "since": "2026-11-04",
         "native": "超过 $11,000",
-        "low": 83382,
-        "high": 83382,
-        "cny": 73789,
-        "cny_vat": 83382,
+        "low": 83347,
+        "high": 83347,
+        "cny": 73758,
+        "cny_vat": 83347,
         "converted": true,
-        "text": "≈¥83,382 含税",
+        "text": "≈¥83,347 含税",
         "note": "匿名信源；每颗超过 1.1 万美元，是下限；按当日汇率折算，不是新报价，未含关税",
         "quote_key": "bloomberg_usd:11000"
       },
@@ -1399,18 +1405,18 @@
         "kind": "海外零售",
         "url": "https://www.ldlc.com/en/product/PB00754753.html",
         "date": "2026-09-30",
-        "age_days": 70,
+        "age_days": 72,
         "since": "2026-09-30",
         "native": "€16,469.95（含当地增值税 20%）",
-        "low": 112682,
-        "high": 112682,
-        "cny": 99719,
-        "cny_vat": 112682,
+        "low": 112933,
+        "high": 112933,
+        "cny": 99941,
+        "cny_vat": 112933,
         "converted": true,
-        "text": "≈¥112,682 含税",
+        "text": "≈¥112,933 含税",
         "note": "页面写“In stock in over 15 days”；LDLC 零售价（盒装版；9 月 30 日起 Materiel.net 同价），去掉法国 20% 增值税后折算，未含关税运费",
         "quote_key": "16469.95EUR",
-        "checked": "2026-12-09",
+        "checked": "2026-12-11",
         "check_status": "ok",
         "repriced": false,
         "price": 16469.95,
@@ -1422,18 +1428,18 @@
         "kind": "海外零售",
         "url": "https://www.gbics.com/vcnrtxpro5500-sb-nvidia-rtx-pro-5500-blackwell-workstation-edition-oem-version/?setCurrencyId=1",
         "date": "2026-10-29",
-        "age_days": 41,
+        "age_days": 43,
         "since": "2026-10-29",
         "native": "£12,810.00（含当地增值税 20%）",
-        "low": 105011,
-        "high": 105011,
-        "cny": 92930,
-        "cny_vat": 105011,
+        "low": 105246,
+        "high": 105246,
+        "cny": 93138,
+        "cny_vat": 105246,
         "converted": true,
-        "text": "≈¥105,011 含税",
+        "text": "≈¥105,246 含税",
         "note": "页面写“Pre order now for stock allocation”；页面描述写 78GB 与 84GB 不符；去掉英国 20% 增值税后折算",
         "quote_key": "12810.0GBP",
-        "checked": "2026-12-09",
+        "checked": "2026-12-10",
         "check_status": "failed",
         "repriced": false,
         "price": 12810.0,
@@ -1445,18 +1451,18 @@
         "kind": "海外零售",
         "url": "https://www.ldlc.com/en/product/PB00754752.html",
         "date": "2026-11-26",
-        "age_days": 13,
+        "age_days": 15,
         "since": "2026-11-26",
         "native": "€18,259.95（含当地增值税 20%）",
-        "low": 124929,
-        "high": 124929,
-        "cny": 110556,
-        "cny_vat": 124929,
+        "low": 125207,
+        "high": 125207,
+        "cny": 110803,
+        "cny_vat": 125207,
         "converted": true,
-        "text": "≈¥124,929 含税",
+        "text": "≈¥125,207 含税",
         "note": "页面写“In stock in over 15 days”；LDLC 零售价（OEM 版），去掉法国 20% 增值税后折算，未含关税运费",
         "quote_key": "18259.95EUR",
-        "checked": "2026-12-09",
+        "checked": "2026-12-11",
         "check_status": "ok",
         "repriced": true,
         "price": 18259.95,
@@ -1468,18 +1474,18 @@
         "kind": "海外零售",
         "url": "https://industry-electronics.com/pny/vcnrtxpro5500-sb-nvidia-rtx-pro-5500-blackwell-84gb-workstation-edition-oem-version-lieske_2141333.htm",
         "date": "2026-12-05",
-        "age_days": 4,
+        "age_days": 6,
         "since": "2026-12-05",
         "native": "€13,963.75（不含增值税）",
-        "low": 114643,
-        "high": 114643,
-        "cny": 101454,
-        "cny_vat": 114643,
+        "low": 114898,
+        "high": 114898,
+        "cny": 101680,
+        "cny_vat": 114898,
         "converted": true,
-        "text": "≈¥114,643 含税",
+        "text": "≈¥114,898 含税",
         "note": "页面写“ready for dispatch within 20 working days”；企业采购网店，页面写缺货、已向上游订货；按净价折算，未含关税运费",
         "quote_key": "13963.75EUR",
-        "checked": "2026-12-09",
+        "checked": "2026-12-11",
         "check_status": "ok",
         "repriced": true,
         "price": 13963.75,
@@ -1491,13 +1497,13 @@
       "provider": "chinamoney",
       "label": "人民币汇率中间价",
       "url": "https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/fx/ccpr.json",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "rates": {
-        "USD": 6.7081,
-        "EUR": 7.2655,
-        "GBP": 8.7054
+        "USD": 6.7053,
+        "EUR": 7.2817,
+        "GBP": 8.7249
       },
-      "checked_at": "2026-12-09T20:43:05+08:00",
+      "checked_at": "2026-12-11T04:48:25+08:00",
       "error": ""
     },
     "domestic": {
@@ -1512,69 +1518,49 @@
         "id": "reuters_usd",
         "label": "路透订单价",
         "kind": "汇率",
-        "delta": 11,
-        "text": "路透订单价 +11 元"
+        "delta": -36,
+        "text": "路透订单价 -36 元"
       },
       {
         "id": "bloomberg_usd",
         "label": "彭博单价下限",
         "kind": "汇率",
-        "delta": 10,
-        "text": "彭博单价下限 +10 元"
+        "delta": -35,
+        "text": "彭博单价下限 -35 元"
       },
       {
         "id": "fr_pny_pb",
         "label": "法国零售 PNY 盒装版",
         "kind": "汇率",
-        "delta": 451,
-        "text": "法国零售 PNY 盒装版 +451 元"
+        "delta": 251,
+        "text": "法国零售 PNY 盒装版 +251 元"
       },
       {
         "id": "uk_gbics_sb",
         "label": "英国零售 OEM 版",
         "kind": "汇率",
-        "delta": 270,
-        "text": "英国零售 OEM 版 +270 元"
+        "delta": 235,
+        "text": "英国零售 OEM 版 +235 元"
       },
       {
         "id": "fr_ldlc_oem",
         "label": "法国零售 PNY OEM 版",
         "kind": "汇率",
-        "delta": 501,
-        "text": "法国零售 PNY OEM 版 +501 元"
+        "delta": 278,
+        "text": "法国零售 PNY OEM 版 +278 元"
       },
       {
         "id": "de_lieske_sb",
         "label": "德国 B2B OEM 版",
         "kind": "汇率",
-        "delta": 460,
-        "text": "德国 B2B OEM 版 +460 元"
+        "delta": 255,
+        "text": "德国 B2B OEM 版 +255 元"
       }
     ],
-    "summary": "今日无新报价；最近一次报价更新是 德国 B2B OEM 版（2026-12-05）。汇率折算（含税）变动：路透订单价 +11 元，彭博单价下限 +10 元，法国零售 PNY 盒装版 +451 元，英国零售 OEM 版 +270 元，法国零售 PNY OEM 版 +501 元，德国 B2B OEM 版 +460 元（人民币汇率中间价 2026-12-09）。"
+    "summary": "今日无新报价；最近一次报价更新是 德国 B2B OEM 版（2026-12-05）。汇率折算（含税）变动：路透订单价 -36 元，彭博单价下限 -35 元，法国零售 PNY 盒装版 +251 元，英国零售 OEM 版 +235 元，法国零售 PNY OEM 版 +278 元，德国 B2B OEM 版 +255 元（人民币汇率中间价 2026-12-10）。"
   },
   "quotes_rejected": [],
   "price_series": [
-    {
-      "date": "2026-11-10",
-      "low": 85000,
-      "high": 95000,
-      "channel": 86000,
-      "usd_vat": 86525,
-      "events": [
-        "南都三名卖家报价"
-      ],
-      "team": []
-    },
-    {
-      "date": "2026-11-11",
-      "low": 85000,
-      "high": 95000,
-      "channel": 86000,
-      "usd_vat": 86555,
-      "events": [],
-      "team": []
-    },
     {
       "date": "2026-11-12",
       "low": 85000,
@@ -1829,29 +1815,43 @@
       "usd_vat": 86414,
       "events": [],
       "team": []
+    },
+    {
+      "date": "2026-12-10",
+      "low": 85000,
+      "high": 95000,
+      "channel": 86000,
+      "usd_vat": 86378,
+      "events": [],
+      "team": []
+    },
+    {
+      "date": "2026-12-11",
+      "low": 85000,
+      "high": 95000,
+      "channel": 86000,
+      "usd_vat": 86378,
+      "events": [],
+      "team": []
     }
   ],
   "daily_brief": {
     "items": [
-      {
-        "title": "今日点评",
-        "text": "FT称英伟达已告知中国客户5500不太可能发货，但限制或在重新评估后解除；叠加10-Q推迟与台湾受控产品出货复核，首批交付更难判断。微盟约8.6万-8.65万元仍是唯一公开合同价；下个节点是12月17日卢特尼克听证。（AI 据下列证据整理）"
-      },
       {
         "title": "大陆报价",
         "text": "已披露的大陆单卡报价在 85,000-95,000 元之间（8 条来源），最新一条是 微盟采购合同（2026-11-26）。"
       },
       {
         "title": "供应与交付",
-        "text": "彭博（11-04）：约 600 万颗订单，未来 4 个月预计只到约 1%；英伟达称排期冲突，产能转向 Rubin 等下一代。首批数千颗年底前（还有 22 天）；第二批数万颗约 2027 年 2 月；累计约 70 万颗到 2027 年底，可能因产能调整而变化。目前只有前两批获确认，累计数是买方估计。"
+        "text": "彭博（11-04）：约 600 万颗订单，未来 4 个月预计只到约 1%；英伟达称排期冲突，产能转向 Rubin 等下一代。首批数千颗年底前（还有 20 天）；第二批数万颗约 2027 年 2 月；累计约 70 万颗到 2027 年底，可能因产能调整而变化。目前只有前两批获确认，累计数是买方估计。"
       },
       {
         "title": "接下来",
-        "text": "12-31 首批数千颗到货截止（还有 22 天，彭博所述，首个可核实的供应节点）；02-28 第二批数万颗到货（还有 81 天，彭博所述第二个获确认的供应节点）。"
+        "text": "12-31 首批数千颗到货截止（还有 20 天，彭博所述，首个可核实的供应节点）；02-28 第二批数万颗到货（还有 79 天，彭博所述第二个获确认的供应节点）。"
       },
       {
         "title": "讨论热度",
-        "text": "昨日检索到 15 篇新文章（媒体 14、公众号 1），此前 7 日日均 7.6 篇。搜索结果有上限，只看相对变化。"
+        "text": "昨日检索到 2 篇新文章（媒体 2、公众号 0），此前 7 日日均 9.9 篇。搜索结果有上限，只看相对变化。"
       },
       {
         "title": "当前预测",
@@ -1859,11 +1859,11 @@
       },
       {
         "title": "折算对照",
-        "text": "路透所述订单价 $11,400，按人民币汇率中间价 6.7081（2026-12-09）折合 76,472 元，加 13% 增值税约 86,414 元。彭博所述单价超过 $11,000，同样折算约 83,382 元起。汇率变了这些数才变，不是新报价。"
+        "text": "路透所述订单价 $11,400，按人民币汇率中间价 6.7053（2026-12-10）折合 76,440 元，加 13% 增值税约 86,378 元。彭博所述单价超过 $11,000，同样折算约 83,347 元起。汇率变了这些数才变，不是新报价。"
       },
       {
         "title": "今日变化",
-        "text": "今日无新报价；最近一次报价更新是 德国 B2B OEM 版（2026-12-05）。汇率折算（含税）变动：路透订单价 +11 元，彭博单价下限 +10 元，法国零售 PNY 盒装版 +451 元，英国零售 OEM 版 +270 元，法国零售 PNY OEM 版 +501 元，德国 B2B OEM 版 +460 元（人民币汇率中间价 2026-12-09）。"
+        "text": "今日无新报价；最近一次报价更新是 德国 B2B OEM 版（2026-12-05）。汇率折算（含税）变动：路透订单价 -36 元，彭博单价下限 -35 元，法国零售 PNY 盒装版 +251 元，英国零售 OEM 版 +235 元，法国零售 PNY OEM 版 +278 元，德国 B2B OEM 版 +255 元（人民币汇率中间价 2026-12-10）。"
       },
       {
         "title": "渠道挂价",
@@ -1995,7 +1995,7 @@
         "source_id": "nvidia",
         "source": "NVIDIA 官网产品页",
         "title": "产品状态与上市节点",
-        "date": "2026-12-09",
+        "date": "2026-12-11",
         "kind": "官方页面",
         "url": "https://www.nvidia.com/en-eu/products/workstations/professional-desktop-gpus/rtx-pro-5500/",
         "summary": "RTX PRO 5500为84GB GDDR7工作站卡。本轮状态：Coming Soon 标记变化，需核验；不自动认定上市。",
@@ -2004,7 +2004,7 @@
       }
     ],
     "model": null,
-    "generated_at": "2026-12-09T20:43:05+08:00",
+    "generated_at": "2026-12-11T04:48:25+08:00",
     "error": "400 Client Error: Bad Request for url: https://gpu-5500-intelligence.gaaiyun-risk-selfcheck.workers.dev/summarize"
   },
   "feed": {
@@ -2043,7 +2043,7 @@
         "scope": "5500",
         "tier": "快讯",
         "checked_at": "2026-12-09",
-        "age_days": 0
+        "age_days": 2
       },
       {
         "id": "news-20261208-7fa53f",
@@ -2066,7 +2066,7 @@
         "scope": "5500",
         "tier": "核实",
         "checked_at": "2026-12-09",
-        "age_days": 1
+        "age_days": 3
       },
       {
         "id": "finance-20261208-1cde69",
@@ -2080,13 +2080,36 @@
         "impact": "RTX PRO 5500 发货受阻可能直接导致国内相关采购计划搁置或延期，影响企业算力部署。",
         "watch": "核实英伟达是否已正式通知客户无法发货，以及限制解除的可能性。",
         "grade_label": "单一可信来源",
-        "corroboration": [],
+        "corroboration": [
+          "https://finance.yahoo.com/technology/ai/articles/nvidia-unlikely-ship-rtx-pro-113855978.html",
+          "https://www.investing.com/news/stock-market-news/nvidia-unlikely-to-ship-rtx-pro-5500-to-china-as-chip-smuggling-shifts-to-europe--report-93CH-5072614"
+        ],
         "claims": [],
         "price_cny": null,
         "scope": "5500",
         "tier": "核实",
         "checked_at": "2026-12-08",
-        "age_days": 1
+        "age_days": 3
+      },
+      {
+        "id": "sohu-20261208-ascend950dt-price",
+        "title": "路透称昇腾950DT报价破25万元，较两月前涨20%-50%",
+        "published_at": "2026-12-08",
+        "publisher": "搜狐号（转述路透社）",
+        "source_type": "行业媒体",
+        "url": "https://www.sohu.com/a/1112338354_122574973",
+        "grade": "B",
+        "summary": "据转述路透社消息，华为新一代昇腾950DT加速卡报价已突破25万元一张，比两个月前涨20%到50%。徐直军称昇腾最大限制是供货能力，订单已排到2027年。",
+        "impact": "推断：国产替代卡涨价且排期到2027年，会把买家推向可合规采购的5500，支撑其渠道报价；但若5500发货受阻，缺口难被国产卡补上。",
+        "watch": "昇腾950DT规模供货时间与5500首批到货谁先到",
+        "grade_label": "单一可信来源",
+        "corroboration": [],
+        "claims": [],
+        "price_cny": null,
+        "scope": "context",
+        "tier": "核实",
+        "checked_at": "2026-12-09",
+        "age_days": 3
       },
       {
         "id": "sohu-20261208-5efa2b",
@@ -2132,7 +2155,7 @@
         "scope": "5500",
         "tier": "快讯",
         "checked_at": "2026-12-08",
-        "age_days": 1
+        "age_days": 3
       },
       {
         "id": "sohu-20261207-f013a9",
@@ -2173,7 +2196,7 @@
         "scope": "5500",
         "tier": "快讯",
         "checked_at": "2026-12-08",
-        "age_days": 2
+        "age_days": 4
       },
       {
         "id": "thenextweb-20261204-nvidia-10q-delay",
@@ -2195,7 +2218,7 @@
         "scope": "context",
         "tier": "核实",
         "checked_at": "2026-12-08",
-        "age_days": 5
+        "age_days": 7
       },
       {
         "id": "opb-20261203-huang-senate",
@@ -2215,7 +2238,7 @@
         "scope": "context",
         "tier": "核实",
         "checked_at": "2026-12-06",
-        "age_days": 6
+        "age_days": 8
       },
       {
         "id": "theinformation-20261202-5500-cluster-training",
@@ -2238,7 +2261,7 @@
         "scope": "5500",
         "tier": "核实",
         "checked_at": "2026-12-03",
-        "age_days": 7
+        "age_days": 9
       },
       {
         "id": "reuters-20261202-budget-shift",
@@ -2260,7 +2283,7 @@
         "scope": "context",
         "tier": "核实",
         "checked_at": "2026-12-03",
-        "age_days": 7
+        "age_days": 9
       },
       {
         "id": "sohu-20261201-e0b063",
@@ -2286,7 +2309,7 @@
         "scope": "5500",
         "tier": "快讯",
         "checked_at": "2026-12-05",
-        "age_days": 8
+        "age_days": 10
       },
       {
         "id": "nvidia-20261130-compliance-programs",
@@ -2308,7 +2331,7 @@
         "scope": "context",
         "tier": "核实",
         "checked_at": "2026-12-03",
-        "age_days": 9
+        "age_days": 11
       },
       {
         "id": "finance-20261126-53baf3",
@@ -2334,7 +2357,7 @@
         "scope": "5500",
         "tier": "核实",
         "checked_at": "2026-12-05",
-        "age_days": 13
+        "age_days": 15
       },
       {
         "id": "sohu-20261126-7c6753",
@@ -2373,7 +2396,7 @@
         "scope": "5500",
         "tier": "快讯",
         "checked_at": "2026-11-27",
-        "age_days": 13
+        "age_days": 15
       },
       {
         "id": "ithome-20261125-rtx50-supply-cut",
@@ -2395,7 +2418,7 @@
         "scope": "context",
         "tier": "核实",
         "checked_at": "2026-11-26",
-        "age_days": 14
+        "age_days": 16
       },
       {
         "id": "news-20261125-acab0d",
@@ -2415,28 +2438,6 @@
         "scope": "5500",
         "tier": "核实",
         "checked_at": "2026-11-25",
-        "age_days": 14
-      },
-      {
-        "id": "reuters-20261123-5500-cancellations",
-        "title": "路透：部分中国客户开始取消RTX PRO 5500订单，担心该卡无法入境",
-        "published_at": "2026-11-23",
-        "publisher": "路透社（经英为财情转载）",
-        "source_type": "主流媒体",
-        "url": "https://www.investing.com/news/stock-market-news/how-nvidias-billiondollar-turnaround-in-china-is-threatened-by-huangs-exit-5044929",
-        "grade": "B",
-        "summary": "路透援引两名知情人士称，部分中国客户已开始取消RTX PRO 5500订单，原因是担心该卡可能不被允许进入中国。路透表示无法确定取消规模，也无法确定美国或中国是否会限制发货。报道发生在黄仁勋辞职之后。",
-        "impact": "推断：取消若扩大，会释放部分已排队的配额，但也说明买家对交付和入境风险的定价在上升；大陆报价短期可能分化。",
-        "watch": "取消规模，以及北京是否表态放行",
-        "grade_label": "单一可信来源",
-        "corroboration": [
-          "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/11/23/how-nvidias-billion-dollar-turnaround-in-china-is-threatened-by-huangs-exit/"
-        ],
-        "claims": [],
-        "price_cny": null,
-        "scope": "5500",
-        "tier": "核实",
-        "checked_at": "2026-11-24",
         "age_days": 16
       }
     ],
@@ -2451,13 +2452,22 @@
         "snippet": ""
       },
       {
-        "title": "Nvidia unlikely to ship RTX Pro 5500 chips to China as supply constraints intens",
-        "publisher": "www.msn.com",
+        "title": "Nvidia scandal puts Trump allies at odds ahead of Lutnick testimony",
+        "publisher": "Yahoo News",
         "source_type": "其他",
-        "url": "https://www.msn.com/en-us/technology/hardware-and-devices/nvidia-unlikely-to-ship-rtx-pro-5500-chips-to-china-as-supply-constraints-intensify-financial-times-reports/ar-AA2j6CJU",
+        "url": "https://www.yahoo.com/news/politics/articles/nvidia-scandal-puts-trump-allies-175944996.html",
+        "published_at": "2026-12-09",
+        "found_via": "WebSearch",
+        "snippet": "12月17日卢特尼克参议院银行委员会作证，形式（公开听证或记录访谈）各来源说法不一"
+      },
+      {
+        "title": "Nvidia Unlikely to Ship RTX Pro 5500 Chips to China as Supply Constraints Intens",
+        "publisher": "Yahoo Finance",
+        "source_type": "其他",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ1M2dTJzZHh0Sml2QUVoYS1ZNktlNVFqWEstYVNwNVJGd2RBc3NGTWNvT3R1bV9LNk9EX082MHJqRm5SdGxLVXZ3S2lqNU56Tlo3cmpfN2k4SFVMSXNNRUEwcHJpWXgwUGJySkhRdDFqeU9YNkdsbVRuLUxoWjg2VTdsS1FUcXJWWkt6YmtLNmtoNm5tbUpF?oc=5",
         "published_at": "2026-12-08",
-        "found_via": "Bing 新闻",
-        "snippet": "Nvidia (NASDAQ:NVDA) has reportedly informed Chinese customers that shipments of its RTX Pro 5500 chips are unlikely to proceed, according to a Financial Times"
+        "found_via": "Google 新闻",
+        "snippet": ""
       },
       {
         "title": "Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe",
@@ -2476,6 +2486,24 @@
         "published_at": "2026-12-08",
         "found_via": "Google 新闻",
         "snippet": ""
+      },
+      {
+        "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit",
+        "publisher": "CNBC",
+        "source_type": "其他",
+        "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+        "published_at": "2026-12-08",
+        "found_via": "reading_room",
+        "snippet": "芯片分销商更偏向美国数据中心订单"
+      },
+      {
+        "title": "Nvidia Taiwan shipments under compliance review, Asus and Compal deny shipment h",
+        "publisher": "TechTimes",
+        "source_type": "其他",
+        "url": "https://www.techtimes.com/articles/332286/20261207/nvidia-taiwan-shipments-under-compliance-review-sec-notice-says-asus-compal-deny-shipment-halt.htm",
+        "published_at": "2026-12-07",
+        "found_via": "WebSearch",
+        "snippet": "英伟达10-Q延期至12月9日；华硕、仁宝否认出货暂停"
       },
       {
         "title": "卢特尼克同意12月17日就英伟达对华芯片出口出席参议院公开听证",
@@ -2656,54 +2684,25 @@
         "published_at": "2026-12-01",
         "found_via": "Bing 新闻",
         "snippet": "近日，上海SaaS与AI营销服务商微盟集团宣布，其全资子公司微盟智算分别与上海IT供应链服务商英迈电子、上海AI算力服务商赋欣科技签署GPU采购协议，合计采购5000张英伟达RTX PRO 5500 Blackwell GPU产品，总采购金额约4.305亿元人民币。"
-      },
-      {
-        "title": "CNBC：AI新云被告知若算力租给中国公司，将无法购买英伟达芯片",
-        "publisher": "CNBC",
-        "source_type": "主流媒体",
-        "url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
-        "published_at": "2026-11-26",
-        "found_via": "云端条目未通过复核",
-        "snippet": "CNBC援引知情人士称，英伟达告知购买GPU的新云厂商，若将所租用GPU中超过50%的算力提供给中国企业使用，英伟达将不会向这些客户出售芯片。知情人士称，自11月16日出台限制中国企业租用英伟达先进芯片访问权的新规以来，市场上出现了数量异常庞大的英伟达GPU。"
-      },
-      {
-        "title": "RTX Pro 5500中国订单变量 三星、SK海力士GDDR7商机蒙尘",
-        "publisher": "gb-www.digitimes.com.tw",
-        "source_type": "其他",
-        "url": "https://gb-www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlId=1&id=0000776018_B7ILP4CW2DQRVZ7N1C0H0",
-        "published_at": "2026-11-25",
-        "found_via": "Bing 新闻",
-        "snippet": "随着NVIDIA抢攻中国AI市场的计划受阻，三星电子（Samsung Electronics）与SK海力士（SK Hynix）原本期待的GDDR7需求成长，也增添不确定性。路 ..."
       }
     ],
     "rejected": [],
-    "updated_at": "2026-12-09T20:43:05+08:00",
+    "updated_at": "2026-12-11T04:48:25+08:00",
     "agent": "actions-sweep+cloud-routine",
     "sweep": {
-      "date": "2026-12-09",
-      "candidates": 3,
-      "read": 2,
-      "added": [
-        "sohu-20261209-9cdd71"
-      ],
-      "corroborated": 1,
-      "model": "@cf/zai-org/glm-4.7-flash",
+      "date": "2026-12-11",
+      "candidates": 1,
+      "read": 0,
+      "added": [],
+      "corroborated": 0,
+      "model": null,
       "notes": [
-        "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300",
-        "重复报道 news-20261208-7fa53f：https://www.leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html"
+        "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
       ]
     },
     "mentions": [],
     "channel": [],
     "heat": {
-      "2026-11-09": {
-        "media": 5,
-        "wechat": 0
-      },
-      "2026-11-10": {
-        "media": 10,
-        "wechat": 2
-      },
       "2026-11-11": {
         "media": 4,
         "wechat": 2
@@ -2809,46 +2808,41 @@
         "wechat": 1
       },
       "2026-12-09": {
-        "media": 5,
+        "media": 8,
         "wechat": 1
+      },
+      "2026-12-10": {
+        "media": 2,
+        "wechat": 0
       }
     },
-    "take": {
-      "date": "2026-12-09",
-      "text": "FT称英伟达已告知中国客户5500不太可能发货，但限制或在重新评估后解除；叠加10-Q推迟与台湾受控产品出货复核，首批交付更难判断。微盟约8.6万-8.65万元仍是唯一公开合同价；下个节点是12月17日卢特尼克听证。"
-    }
+    "take": null
   },
   "digest": {
-    "headline": "今日 4 条新报价或新动态",
+    "headline": "今日无新报价，距最近一次新报价 6 天（德国 B2B OEM 版，2026-12-05）",
     "items": [
       {
-        "tag": "情报",
-        "text": "[C 待核实线索] 花旗：RTX PRO 5500中国订单超一千万片（搜狐号）",
-        "url": "https://www.sohu.com/a/1112485140_313170"
+        "tag": "检索",
+        "text": "今日检索到 1 篇可读来源，读正文 0 篇，新增 0 条"
       },
       {
-        "tag": "情报",
-        "text": "[B 单一可信来源] 快科技：RTX Pro 5500交付存在不确定性，大厂合计订购约200万颗（快科技）",
-        "url": "https://news.mydrivers.com/1/1171/1171770.htm"
+        "tag": "近7天",
+        "text": "12-08 路透称昇腾950DT报价破25万元，较两月前涨20%-50%",
+        "url": "https://www.sohu.com/a/1112338354_122574973"
       },
       {
-        "tag": "情报",
-        "text": "[B 单一可信来源] 英伟达 RTX PRO 5500 或无法对华供货（新浪财经）",
+        "tag": "近7天",
+        "text": "12-08 英伟达 RTX PRO 5500 或无法对华供货",
         "url": "https://finance.sina.com.cn/wm/2026-12-08/doc-inkcmeei6682982.shtml"
       },
       {
-        "tag": "情报",
-        "text": "[C 待核实线索] RTX PRO 5500，英伟达或暂停对国内发货（搜狐号）",
-        "url": "https://www.sohu.com/a/1112000621_122504552"
-      },
-      {
-        "tag": "线索",
-        "text": "4 条未核实线索，如：Citi: RTX PRO 5500 orders in China exceed 10 million units; graphic DRAM demand（富途牛牛）",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUzF4NmhTVmxOb3cxYkRLdEZsQzVkeTZ1clRDcmEtNHdrMjBNT1lVOGU5NnNjR2Y0dXl3VHVJdEJUd2lOdzBSMUx6dmNDYUptQ2s0VWZvSWpadEVRa3RXOGRfN1dGTG4xbktaNzhRN2xKeWpoaVhOSnNhSWJZcG4zTmpkNjlhcVEzcDVNNXJPSE9lQWdfalMtX0l3?oc=5"
+        "tag": "近7天",
+        "text": "12-08 快科技：RTX Pro 5500交付存在不确定性，大厂合计订购约200万颗",
+        "url": "https://news.mydrivers.com/1/1171/1171770.htm"
       }
     ],
-    "quiet": false,
-    "days_since_quote": 4,
+    "quiet": true,
+    "days_since_quote": 6,
     "last_quote": {
       "label": "德国 B2B OEM 版",
       "date": "2026-12-05"
