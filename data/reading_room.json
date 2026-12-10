@@ -1,5 +1,19 @@
 [
  {
+  "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261210-%E6%B0%91%E8%B0%83-%E8%BF%91%E5%8D%8A%E7%BE%8E%E5%9B%BD%E6%B0%91%E4%BC%97%E8%AE%A4%E4%B8%BA%E9%BB%84%E4%BB%81%E5%8B%8B%E4%B8%8D%E5%BA%94%E9%87%8D%E6%8E%8C%E8%8B%B1%E4%BC%9F%E8%BE%BE",
+  "title": "民调：近半美国民众认为黄仁勋不应重掌英伟达",
+  "publisher": "法广",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-10",
+  "scope": "context",
+  "snippets": [
+   "根据美国政治新闻网站Politico公布的最新民调，47%的受访者认为黄仁勋不应重新出任英伟达执行长，只有28%认为他回任是正确决定。",
+   "在自认属于“让美国再次伟大”（MAGA）阵营的特朗普支持者中，50%认为黄仁勋重新领导英伟达是正确决定，31%则认为他不应回任。"
+  ],
+  "seen_at": "2026-12-11",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225719593.PDF",
   "title": "特锐德：关于签订算力中心项目合同的公告",
   "publisher": "巨潮资讯",
@@ -13,6 +27,20 @@
   ],
   "seen_at": "2026-12-11",
   "found_via": "巨潮公告"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-vows-tighter-control-ai-202807438.html",
+  "title": "Nvidia vows tighter control of AI chips after China smuggling scandal",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-10",
+  "scope": "context",
+  "snippets": [
+   "Mr Huang's comments came a day after Nvidia confirmed that his salary would be c",
+   "Mr Huang's net worth remains around $110bn."
+  ],
+  "seen_at": "2026-12-11",
+  "found_via": "Bing 新闻"
  },
  {
   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reduces-jensen-huang-salary-105309685.html",
@@ -618,37 +646,5 @@
   ],
   "seen_at": "2026-12-09",
   "found_via": "巨潮公告"
- },
- {
-  "url": "https://news.qq.com/rain/a/20261205A0C5I500",
-  "title": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河",
-  "publisher": "腾讯新闻",
-  "source_type": "公众号",
-  "published_at": "2026-12-05",
-  "scope": "context",
-  "snippets": [
-   "据伯恩斯坦测算，DeepSeek在华为 昇腾950DT 上实现的单卡推理收入为每小时118元人民币，英伟达 GB200 为318元，前者约为后者的37%。",
-   "报告援引渠道调研称，中国的 HBM3E 价格较全球合约价有5倍溢价， GB200 机柜价格溢价达3倍，涨至约1200万美元一台。",
-   "在这一价格假设下， 即便利用率只有60%，DeepSeek在华为芯片上仍能实现79%的 毛利率 ， 回本周期 仅11.4个月。",
-   "支撑训练的是华为的 UB-Mesh网络架构 ，可将8192颗950DT连接成一个 SuperPoD ，算力达到英伟达 VR300 NVL72 的6.8倍。"
-  ],
-  "seen_at": "2026-12-06",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1110495426_115362",
-  "title": "资金疯狂追捧华为昇腾概念！常山北明，7天6板狂飙后紧急澄清",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-04",
-  "scope": "context",
-  "snippets": [
-   "2026年12月3日与12月4日，公司股票收盘价格涨幅偏离值累计超过20%，触及股票交易异常波动标准。",
-   "公司澄清华为昇腾采购金额占比仅为2.30%",
-   "常山北明特别指出，2026年前三季度，公司向华为采购昇腾服务器的金额仅占公司采购总额的2.30%。",
-   "2026年度常山集团为公司提供了最高11亿元的融资担保，公司前三季度支付担保费440万元。"
-  ],
-  "seen_at": "2026-12-07",
-  "found_via": "Bing 新闻"
  }
 ]
