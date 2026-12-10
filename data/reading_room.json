@@ -1,5 +1,23 @@
 [
  {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-000157919.html",
+  "title": "Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-10",
+  "scope": "context",
+  "snippets": [
+   "CEO Jensen Huang's base pay drops to $1 with no cash incentives or equity awards",
+   "Nvidia Corp.(NVDA) share price added 2.5% after-hours after the chipmaker filed ",
+   "Taiwanese buyers generated roughly $30.3 billion for Nvidia, accounting for more",
+   "Huang will receive a $1 annual base salary and no additional cash bonuses or sto",
+   "Even with the pay cut, Huang held an estimated $111.2 billion fortune at Wednesd",
+   "Meanwhile, CFO Colette Kress is slated to receive a $250,000 cash award and rest"
+  ],
+  "seen_at": "2026-12-10",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1112485140_313170",
   "title": "花旗：RTX PRO 5500中国订单超一千万片，图形DRAM需求获潜在上行，三星 ...",
   "publisher": "搜狐号",
@@ -82,7 +100,7 @@
    "中国市场监管总局在2020年4月附条件批准这笔交易，一共设置七项约束条件，前五条完整公开：禁止搭售、不得歧视客户、保障产品互操作性、维持开源承诺、保护第三方厂商",
    "早在 2024 年底，中国市场监管总局就已经宣布，对英伟达启动反垄断调查，核查它有没有兑现当年公平、持续供货的承诺。"
   ],
-  "seen_at": "2026-12-09",
+  "seen_at": "2026-12-10",
   "found_via": "Bing 新闻"
  },
  {
@@ -149,24 +167,6 @@
    "Nvidia shares fell 5.72% Monday.",
    "He resigned last month before returning 11 days later, after Nvidia's board said",
    "A $2,400 Social Security Boost?"
-  ],
-  "seen_at": "2026-12-10",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-000157919.html",
-  "title": "Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-09",
-  "scope": "context",
-  "snippets": [
-   "CEO Jensen Huang's base pay drops to $1 with no cash incentives or equity awards",
-   "Nvidia Corp.(NVDA) share price added 2.5% after-hours after the chipmaker filed ",
-   "Taiwanese buyers generated roughly $30.3 billion for Nvidia, accounting for more",
-   "Huang will receive a $1 annual base salary and no additional cash bonuses or sto",
-   "Even with the pay cut, Huang held an estimated $111.2 billion fortune at Wednesd",
-   "Meanwhile, CFO Colette Kress is slated to receive a $250,000 cash award and rest"
   ],
   "seen_at": "2026-12-10",
   "found_via": "Bing 新闻"
