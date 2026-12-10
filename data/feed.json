@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T19:26:34+08:00",
+  "updated_at": "2026-12-11T04:48:25+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -732,24 +732,10 @@
       "found_via": "Bing 新闻",
       "snippet": "近日，上海SaaS与AI营销服务商微盟集团宣布，其全资子公司微盟智算分别与上海IT供应链服务商英迈电子、上海AI算力服务商赋欣科技签署GPU采购协议，合计采购5000张英伟达RTX PRO 5500 Blackwell GPU产品，总采购金额约4.305亿元人民币。",
       "seen_at": "2026-12-05"
-    },
-    {
-      "title": "CNBC：AI新云被告知若算力租给中国公司，将无法购买英伟达芯片",
-      "publisher": "CNBC",
-      "source_type": "主流媒体",
-      "url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
-      "published_at": "2026-11-26",
-      "found_via": "云端条目未通过复核",
-      "snippet": "CNBC援引知情人士称，英伟达告知购买GPU的新云厂商，若将所租用GPU中超过50%的算力提供给中国企业使用，英伟达将不会向这些客户出售芯片。知情人士称，自11月16日出台限制中国企业租用英伟达先进芯片访问权的新规以来，市场上出现了数量异常庞大的英伟达GPU。",
-      "seen_at": "2026-12-06"
     }
   ],
   "mentions": [],
   "heat": {
-    "2026-11-10": {
-      "media": 10,
-      "wechat": 2
-    },
     "2026-11-11": {
       "media": 4,
       "wechat": 2
@@ -868,14 +854,13 @@
     "text": "FT称英伟达已告知中国客户5500不太可能发货，但限制或在重新评估后解除；昇腾950DT报价破25万元、排期到2027年，替代缺口补不上。微盟约8.6万-8.65万元仍是唯一公开合同价；下个节点是12月17日卢特尼克作证。"
   },
   "sweep": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "candidates": 1,
     "read": 0,
     "added": [],
     "corroborated": 0,
     "model": null,
     "notes": [
-      "GDELT \"RTX PRO 5500\" 失败：HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=12)",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }
