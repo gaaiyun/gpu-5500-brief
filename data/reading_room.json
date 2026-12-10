@@ -1,5 +1,38 @@
 [
  {
+  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reduces-jensen-huang-salary-105309685.html",
+  "title": "Nvidia Reduces Jensen Huang’s Salary to $1 as Regulatory Filings Detail Export-Control, Governance a",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-10",
+  "scope": "context",
+  "snippets": [
+   "Nvidia (NASDAQ:NVDA) has reduced Chief Executive Officer Jensen Huang's annual b",
+   "Huang agreed to forfeit approximately $189 million in unvested stock awards when",
+   "His target base salary for fiscal 2026 had been $1.5 million.",
+   "Nvidia's delayed quarterly Form 10-Q filing contained 14 pages of risk disclosur",
+   "Nvidia disclosed that it had purchased or committed to approximately $11 billion",
+   "Nvidia shares rose 2% in after-hours trading on Wednesday but have declined appr"
+  ],
+  "seen_at": "2026-12-10",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-prices-surge-china-111328883.html",
+  "title": "Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-10",
+  "scope": "context",
+  "snippets": [
+   "Nvidia's B300 servers were being advertised for $2.7 million each, messages on C",
+   "While not Nvidia's latest chip, the B300 can be deployed in large language model",
+   "Faced with this crackdown, some sellers have tried to organize auctions in Malay"
+  ],
+  "seen_at": "2026-12-10",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-000157919.html",
   "title": "Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review",
   "publisher": "雅虎财经",
@@ -612,39 +645,6 @@
    "公司澄清华为昇腾采购金额占比仅为2.30%",
    "常山北明特别指出，2026年前三季度，公司向华为采购昇腾服务器的金额仅占公司采购总额的2.30%。",
    "2026年度常山集团为公司提供了最高11亿元的融资担保，公司前三季度支付担保费440万元。"
-  ],
-  "seen_at": "2026-12-07",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1110403191_122986144",
-  "title": "中企狂扫一千万颗阉割版显卡，黑市价被炒到天上",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-04",
-  "scope": "5500",
-  "snippets": [
-   "美国科技媒体The Information在12月2日披露了一组令人咋舌的数据：中国企业已经向英伟达下单超过1000万颗“RTX Pro 5500”专业显卡。",
-   "这个数字不仅惊人，甚至显得有些荒诞，因为它几乎是英伟达未来一到两年该款产品总产能600万颗的近两倍。",
-   "当1000万颗的采购需求涌向一个年产量仅几百万颗的市场时，结果可想而知：正规渠道瞬间瘫痪，灰色市场成了唯一的泄洪口。",
-   "这1000万颗显卡的订单，实际上是中国AI产业在极限施压下的一种应激反应。"
-  ],
-  "seen_at": "2026-12-05",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.rfi.fr/cn/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%85%88%E8%BF%9B%E8%8A%AF%E7%89%87%E5%A6%82%E4%BD%95%E6%B5%81%E5%85%A5%E4%B8%AD%E5%9B%BD",
-  "title": "英伟达先进芯片如何流入中国？",
-  "publisher": "法广",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-04",
-  "scope": "context",
-  "snippets": [
-   "在英伟达首席执行官黄仁勋12月3日出席美国国会参议院听证会、就有关可能涉中国间谍婚外情及英伟达芯片走私丑闻面对质询之际，法新社梳理中美间在芯片领域的科技角力以及",
-   "英伟达设计的最初主要用于电子游戏3D图像处理的图形处理器（GPU），因其强大的处理巨量数据能力，已成为现在人工智能产业所需的核心硬件，被广泛应用于AI模型的训练",
-   "自2022年OpenAI推出对话式人工智能模型ChatGPT后，全球人工智能竞赛迅速升温，市场对高性能GPU的需求急剧增加，这也使得英伟达成为全球首家市值突破5",
-   "2025年，美国要求英伟达专为中国市场设计的较低性能H20芯片出口必须取得许可。",
-   "同年12月，特朗普宣布与中国国家主席习近平达成协议，允许英伟达向中国获准客户供应性能更高的H200芯片，但更先进的Blackwell系列及未来Rubin处理器不"
   ],
   "seen_at": "2026-12-07",
   "found_via": "Bing 新闻"
