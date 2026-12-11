@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T16:11:48+08:00",
+  "updated_at": "2026-12-11T20:14:09+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -867,6 +867,10 @@
     "2026-12-10": {
       "media": 3,
       "wechat": 0
+    },
+    "2026-12-11": {
+      "media": 1,
+      "wechat": 0
     }
   },
   "take": {
@@ -882,6 +886,7 @@
     "model": null,
     "notes": [
       "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
+      "快科技 RSS 失败：HTTPSConnectionPool(host='rss.mydrivers.com', port=443): Read timed out. (read timeout=28)",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }
