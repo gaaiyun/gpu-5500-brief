@@ -1,5 +1,23 @@
 [
  {
+  "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722734.PDF",
+  "title": "迈信林：江苏迈信林航空科技股份有限公司关于采购合同的进展暨签署和解协议的公告",
+  "publisher": "巨潮资讯",
+  "source_type": "公告",
+  "published_at": "2026-12-12",
+  "scope": "context",
+  "snippets": [
+   "证券代码：688685证券简称：迈信林公告编号：2026-051江苏迈信林航空科技股份有限公司关于采购合同的进展暨签署和解协议的公告本公司董事会及全体董事保证本",
+   "一、采购合同的签署、履约、签订补充协议及解除的情况江苏迈信林航空科技股份有限公司（以下简称“公司”）于2026年6月26日与行云科技股份有限公司（以下简称“行云",
+   "具体内容分别详见公司于2026年6月30日、2026年9月23日、2026年10月9日、2026年11月3日、2026年12月2日在上海证券交易所网站（www.",
+   "截至本公告披露日，行云科技已依约向公司支付8,000万元。",
+   "《和解协议》主要内容如下：（一）合同解除的确认双方一致确认《采购合同》及《补充协议》（以下合称“原协议”）于2026年12月1日解除。",
+   "（二）付款安排行云科技按以下金额及时间节点向公司退还订金合计人民币贰亿陆仟陆佰捌拾捌万元整（¥266,880,000.00元）、支付补偿款人民币伍仟零贰拾万元整"
+  ],
+  "seen_at": "2026-12-12",
+  "found_via": "巨潮公告"
+ },
+ {
   "url": "https://www.sohu.com/a/1113498380_122656896",
   "title": "碾压英伟达！华为芯片再开源，欧美集体变脸，中国算力机会来了",
   "publisher": "搜狐号",
@@ -14,7 +32,7 @@
    "由于美国禁止高端高带宽内存向中国出口，伯恩斯坦直接假设华为采购相关内存组件的价格高达国际正常批发价的整整5倍；",
    "同时英伟达GB200服务器机柜同样被美国政府禁止直接对华销售，国内企业通过特殊渠道层层转手采购并承担高额合规成本，导致整台机柜在中国市场的实际到手总价飙升至美国"
   ],
-  "seen_at": "2026-12-11",
+  "seen_at": "2026-12-12",
   "found_via": "Bing 新闻"
  },
  {
@@ -49,7 +67,7 @@
    "3.违约责任：甲方未按约交付质押财产、擅自处分质押财产或者作出虚假陈述保证的，乙方有权要求甲方限期改正、补充担保，或者直接行使本合同约定的质权，甲方并应赔偿乙方",
    "四、公司于2026年12月11日与迈信林《和解协议》的主要内容甲方：江苏迈信林航空科技股份有限公司乙方：行云科技股份有限公司1.合同解除确认：双方一致确认《采购"
   ],
-  "seen_at": "2026-12-11",
+  "seen_at": "2026-12-12",
   "found_via": "巨潮公告"
  },
  {
@@ -67,7 +85,7 @@
    "5、违约责任：（1）乙方逾期发货，按未交付产品总价日万分之二支付违约金；",
    "同时，公司可围绕客户4差异化算力部署需求，提供从方案设计、整机集成、交付实施到运维保障的全流程服务，有助于深化与客户的业务合作、巩固优质客户资源，为后续算力业务"
   ],
-  "seen_at": "2026-12-11",
+  "seen_at": "2026-12-12",
   "found_via": "巨潮公告"
  },
  {
@@ -114,8 +132,25 @@
    "二、协议的主要内容1、合作双方甲方：互联网企业B乙方：川开电气有限公司2、合同金额合同总金额预估为5.5亿元~5.8亿元（含税），实际合同总价以实际生效订单为准",
    "其中，公司的SST借力于特来电HVDC的架构设计能力、成熟的数字化规模化制造能力、稳定的供应链能力，是在特来电12年电力电子充电模块研发制造基础上的升级应用；"
   ],
-  "seen_at": "2026-12-11",
+  "seen_at": "2026-12-12",
   "found_via": "巨潮公告"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/articles/nvidia-quietly-rewrites-china-warnings-025141219.html",
+  "title": "Nvidia quietly rewrites China warnings as chip smuggling draws scrutiny",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-10",
+  "scope": "context",
+  "snippets": [
+   "The 10-Q Nvidia filed Wednesday , under a five-day extension after it missed its",
+   "Near where the foreclosure paragraph stood, the filing now says flatly that Nvid",
+   "In August, Nvidia said its licensed H200 shipments made up less than 1 percent o",
+   "The new filing drops that figure and says revenue from the broader Hopper data c",
+   "A $400 million H200 charge for excess inventory and purchase commitments, first "
+  ],
+  "seen_at": "2026-12-12",
+  "found_via": "Bing 新闻"
  },
  {
   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-vows-tighter-control-ai-202807438.html",
@@ -625,40 +660,6 @@
    "快科技12月7日消息，据报道， 近日英伟达CEO黄仁勋出席 美国参议院银行、住房和城市事务委员会 听证会。"
   ],
   "seen_at": "2026-12-07",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://news.qq.com/rain/a/20261207A067T800",
-  "title": "这不是口号！任正非在《纽约时报》直言：中国芯片终将会超越美国",
-  "publisher": "腾讯新闻",
-  "source_type": "公众号",
-  "published_at": "2026-12-06",
-  "scope": "context",
-  "snippets": [
-   "英伟达 出货67.8万颗，占百分之三十四；",
-   "2023年8月，搭载麒麟芯片的Mate 60 Pro上市，成为观察国产供应链进展的标志。",
-   "Epoch AI 2026年9月 发布、同月更新的研究估算，华为昇腾950的单芯片性能大约是英伟达H100的一半；",
-   "12月2日 路透社报道腾讯、阿里巴巴、字节跳动正打算把原本用于英伟达芯片和海外算力服务的预算转移到国产供应商身上。"
-  ],
-  "seen_at": "2026-12-07",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/technology/ai/articles/gavin-baker-warns-huawei-may-165202005.html",
-  "title": "Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China S",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-06",
-  "scope": "context",
-  "snippets": [
-   "Huawei still needs far more power to match NVIDIA, and at 9.6x forward earnings,",
-   "5, Gavin Baker, managing partner and CIO of Atreides Management, posted on X : \"",
-   "Tencent may move up to half its Nvidia budget to Chinese chips , and Alibaba's T",
-   "Even so, analysts expect NVIDIA's revenue to more than triple in two years, from",
-   "TIKR tracks 63 analysts on Nvidia.",
-   "Chinese AI lab MiniMax says its 2.74-trillion-parameter M4 model, served on Huaw"
-  ],
-  "seen_at": "2026-12-08",
   "found_via": "Bing 新闻"
  }
 ]

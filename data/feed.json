@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T20:14:09+08:00",
+  "updated_at": "2026-12-12T00:23:17+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -756,10 +756,6 @@
   ],
   "mentions": [],
   "heat": {
-    "2026-11-11": {
-      "media": 4,
-      "wechat": 2
-    },
     "2026-11-12": {
       "media": 4,
       "wechat": 3
@@ -861,11 +857,11 @@
       "wechat": 1
     },
     "2026-12-09": {
-      "media": 8,
+      "media": 11,
       "wechat": 1
     },
     "2026-12-10": {
-      "media": 3,
+      "media": 4,
       "wechat": 0
     },
     "2026-12-11": {
@@ -878,7 +874,7 @@
     "text": "72小时内无新的5500价格或交付消息。FT称英伟达已告知中国客户5500不太可能发货，限制或在重新评估后解除；微盟约8.6万-8.65万元仍是唯一公开合同价。下个节点是12月17日卢特尼克作证。"
   },
   "sweep": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "candidates": 1,
     "read": 0,
     "added": [],
@@ -886,7 +882,6 @@
     "model": null,
     "notes": [
       "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
-      "快科技 RSS 失败：HTTPSConnectionPool(host='rss.mydrivers.com', port=443): Read timed out. (read timeout=28)",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }
