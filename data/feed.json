@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T07:03:56+08:00",
-  "agent": "cloud-routine",
+  "updated_at": "2026-12-12T00:23:17+08:00",
+  "agent": "actions-sweep+cloud-routine",
   "searched": [
     "RTX PRO 5500 China shipment",
     "RTX PRO 5500 英伟达 国内 发货 报价 到货",
@@ -497,14 +497,24 @@
       "seen_at": "2026-12-09"
     },
     {
-      "title": "Nvidia Unlikely to Ship RTX Pro 5500 Chips to China as Supply Constraints Intens",
-      "publisher": "Yahoo Finance",
+      "title": "SMM：华东64台5090整机三年长约月租16,500元/台",
+      "publisher": "SMM",
+      "source_type": "行业媒体",
+      "url": "https://news.metal.com/newscontent/104180215-smm-computing-power-news-east-china-64-units-of-5090-three-year-closed-end-monthly-rental-at-16500",
+      "published_at": "2026-12-09",
+      "found_via": "WebSearch",
+      "snippet": "较9月和10月的16000元上涨3.1%；同一检索另有报道称华南涡轮版5090含税报价环比下跌3.9%。",
+      "seen_at": "2026-12-11"
+    },
+    {
+      "title": "Nvidia unlikely to ship RTX Pro 5500 chips to China as supply constraints intens",
+      "publisher": "www.msn.com",
       "source_type": "其他",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ1M2dTJzZHh0Sml2QUVoYS1ZNktlNVFqWEstYVNwNVJGd2RBc3NGTWNvT3R1bV9LNk9EX082MHJqRm5SdGxLVXZ3S2lqNU56Tlo3cmpfN2k4SFVMSXNNRUEwcHJpWXgwUGJySkhRdDFqeU9YNkdsbVRuLUxoWjg2VTdsS1FUcXJWWkt6YmtLNmtoNm5tbUpF?oc=5",
+      "url": "https://www.msn.com/en-us/technology/hardware-and-devices/nvidia-unlikely-to-ship-rtx-pro-5500-chips-to-china-as-supply-constraints-intensify-financial-times-reports/ar-AA2j6CJU",
       "published_at": "2026-12-08",
-      "found_via": "Google 新闻",
-      "snippet": "",
-      "seen_at": "2026-12-10"
+      "found_via": "Bing 新闻",
+      "snippet": "Nvidia (NASDAQ:NVDA) has reportedly informed Chinese customers that shipments of its RTX Pro 5500 chips are unlikely to proceed, according to a Financial Times ",
+      "seen_at": "2026-12-11"
     },
     {
       "title": "Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe",
@@ -615,6 +625,16 @@
       "found_via": "WebSearch",
       "snippet": "12b-25文件提到重新评估部分台湾受控产品出货",
       "seen_at": "2026-12-08"
+    },
+    {
+      "title": "NVIDIA RTX Pro 5500 orders in China surpass 10 million units（TPP 4,752；256卡服务器项目被要求暂缓）",
+      "publisher": "TechNews",
+      "source_type": "行业媒体",
+      "url": "https://technews.tw/2026/12/04/nvidia-rtx-pro-5500-orders-in-china-surpass-10-million-units/",
+      "published_at": "2026-12-04",
+      "found_via": "WebSearch",
+      "snippet": "转述 The Information：TPP 为 4,752，略低于 4,800 门槛；英伟达已通知部分供应商暂缓搭载 256 张 5500 的服务器项目，等待美中政府进一步协商。",
+      "seen_at": "2026-12-11"
     },
     {
       "title": "中国企业订购逾千万块英伟达GPU 韩国半导体业有望受益",
@@ -749,10 +769,6 @@
   ],
   "mentions": [],
   "heat": {
-    "2026-11-11": {
-      "media": 4,
-      "wechat": 2
-    },
     "2026-11-12": {
       "media": 4,
       "wechat": 3
@@ -854,11 +870,15 @@
       "wechat": 1
     },
     "2026-12-09": {
-      "media": 8,
+      "media": 11,
       "wechat": 1
     },
     "2026-12-10": {
-      "media": 2,
+      "media": 4,
+      "wechat": 0
+    },
+    "2026-12-11": {
+      "media": 1,
       "wechat": 0
     }
   },
@@ -867,12 +887,15 @@
     "text": "72小时内无新的5500价格或交付消息。FT称英伟达已告知中国客户5500不太可能发货，限制或在重新评估后解除；微盟约8.6万-8.65万元仍是唯一公开合同价。下个节点是12月17日卢特尼克作证。"
   },
   "sweep": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "candidates": 1,
     "read": 0,
     "added": [],
     "corroborated": 0,
     "model": null,
-    "notes": []
+    "notes": [
+      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
+      "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
+    ]
   }
 }
