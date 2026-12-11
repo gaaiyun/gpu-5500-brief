@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T00:23:17+08:00",
-  "agent": "actions-sweep+cloud-routine",
+  "updated_at": "2026-12-12T07:20:00+08:00",
+  "agent": "cloud-routine",
   "searched": [
-    "RTX PRO 5500 China shipment",
-    "RTX PRO 5500 英伟达 国内 发货 报价 到货",
-    "Nvidia China export BIS license December 2026",
-    "昇腾950DT 寒武纪 供货 价格 12月",
-    "GDDR7 price supply December 2026",
-    "RTX PRO 6000 中国 价格 渠道",
-    "丽台 PNY RTX PRO 5500 订单",
-    "Lutnick testify December 17 Nvidia chips China",
-    "Nvidia 10-Q Taiwan export review",
-    "算力租赁 价格 RTX 5090 12月",
-    "浪潮 新华三 超聚变 RTX PRO 5500 服务器 交付",
-    "RTX Pro 5500 allocation China December 9",
-    "TSMC Rubin capacity 2027"
+    "RTX Pro 5500 China shipment Nvidia",
+    "RTX PRO 5500 交付 现货 报价 12月",
+    "Lutnick testimony December 17",
+    "RTX PRO 5500 浪潮 新华三 联想 超聚变",
+    "RTX PRO 5500 丽台 PNY 渠道",
+    "GDDR7 price supply shortage",
+    "RTX PRO 6000 RTX 5090 中国 价格",
+    "BIS export controls Nvidia China December 2026",
+    "輝達 RTX Pro 5500 256張 伺服器",
+    "昇腾 寒武纪 价格 算力租赁",
+    "Nvidia Rubin TSMC allocation RTX Pro 5500",
+    "天阳科技 RTX PRO 5500 采购",
+    "RTX Pro 5500 Reuters Bloomberg China"
   ],
   "items": [
     {
@@ -459,24 +459,6 @@
   ],
   "leads": [
     {
-      "title": "SMM：华东64台5090整机三年长约月租16,500元/台",
-      "publisher": "SMM",
-      "source_type": "行业媒体",
-      "url": "https://news.metal.com/newscontent/104180215-smm-computing-power-news-east-china-64-units-of-5090-three-year-closed-end-monthly-rental-at-16500",
-      "published_at": "2026-12-09",
-      "found_via": "WebSearch",
-      "snippet": "较9月和10月的16000元上涨3.1%；同一检索另有报道称华南涡轮版5090含税报价环比下跌3.9%。"
-    },
-    {
-      "title": "NVIDIA RTX Pro 5500 orders in China surpass 10 million units（TPP 4,752；256卡服务器项目被要求暂缓）",
-      "publisher": "TechNews",
-      "source_type": "行业媒体",
-      "url": "https://technews.tw/2026/12/04/nvidia-rtx-pro-5500-orders-in-china-surpass-10-million-units/",
-      "published_at": "2026-12-04",
-      "found_via": "WebSearch",
-      "snippet": "转述 The Information：TPP 为 4,752，略低于 4,800 门槛；英伟达已通知部分供应商暂缓搭载 256 张 5500 的服务器项目，等待美中政府进一步协商。"
-    },
-    {
       "title": "Citi: RTX PRO 5500 orders in China exceed 10 million units; graphic DRAM demand ",
       "publisher": "富途牛牛",
       "source_type": "其他",
@@ -883,8 +865,8 @@
     }
   },
   "take": {
-    "date": "2026-12-11",
-    "text": "72小时内无新的5500价格或交付消息。FT称英伟达已告知中国客户5500不太可能发货，限制或在重新评估后解除；微盟约8.6万-8.65万元仍是唯一公开合同价。下个节点是12月17日卢特尼克作证。"
+    "date": "2026-12-12",
+    "text": "72小时内没有新的5500价格或交付消息。FT称英伟达已告知中国客户5500不太可能发货，微盟约8.6万-8.65万元仍是唯一公开合同价。下个节点是12月17日卢特尼克作证，年底前首批数千颗能否到货也待确认。"
   },
   "sweep": {
     "date": "2026-12-12",
