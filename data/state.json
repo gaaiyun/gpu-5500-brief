@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T07:06:03+08:00",
+  "checked_at": "2026-12-11T16:11:48+08:00",
   "date": "2026-12-11",
   "checks": [
     {
       "source_id": "weimob",
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "url": "https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml",
       "published_at": "2026-11-26",
       "status": "ok",
@@ -14,12 +14,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml",
-      "last_success_at": "2026-12-11T07:06:03+08:00",
+      "last_success_at": "2026-12-11T16:11:48+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "nandu",
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "url": "https://news.10jqka.com.cn/20261110/c681643247.shtml",
       "published_at": "2026-11-10",
       "status": "ok",
@@ -28,12 +28,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://news.10jqka.com.cn/20261110/c681643247.shtml",
-      "last_success_at": "2026-12-11T07:06:03+08:00",
+      "last_success_at": "2026-12-11T16:11:48+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "bloomberg",
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "url": "https://money.udn.com/money/story/5603/9856924",
       "published_at": "2026-11-04",
       "status": "ok",
@@ -42,12 +42,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://money.udn.com/money/story/5603/9856924",
-      "last_success_at": "2026-12-11T07:06:03+08:00",
+      "last_success_at": "2026-12-11T16:11:48+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "leiphone",
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "url": "https://www.leiphone.com/category/chips/STx9ZzfDNh5W80Bm.html",
       "published_at": "2026-10-20",
       "status": "ok",
@@ -56,12 +56,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://www.leiphone.com/category/chips/STx9ZzfDNh5W80Bm.html",
-      "last_success_at": "2026-12-11T07:06:03+08:00",
+      "last_success_at": "2026-12-11T16:11:48+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "yicai",
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "url": "https://finance.sina.com.cn/tech/roll/2026-10-09/doc-iniurfei2972823.shtml",
       "published_at": "2026-10-09",
       "status": "ok",
@@ -70,12 +70,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://finance.sina.com.cn/tech/roll/2026-10-09/doc-iniurfei2972823.shtml",
-      "last_success_at": "2026-12-11T07:06:03+08:00",
+      "last_success_at": "2026-12-11T16:11:48+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "url": "https://www.nvidia.com/en-eu/products/workstations/professional-desktop-gpus/rtx-pro-5500/",
       "published_at": null,
       "status": "ok",
@@ -88,12 +88,12 @@
       },
       "sha256": "05da004aa211d27fc31945f4bf7833a26e36248bea5d323ff18c6c9688308e8d",
       "final_url": "https://www.nvidia.com/en-eu/products/workstations/professional-desktop-gpus/rtx-pro-5500/",
-      "last_success_at": "2026-12-11T07:06:03+08:00",
+      "last_success_at": "2026-12-11T16:11:48+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "smm",
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "url": "https://news.smm.cn/news/104154895",
       "published_at": "2026-10-13",
       "status": "ok",
@@ -103,12 +103,12 @@
       },
       "sha256": "6af43aafc054904aedfd5e0fb8f250a43b829180a0ab0d6516d794a6834a2427",
       "final_url": "https://news.smm.cn/news/104154895",
-      "last_success_at": "2026-12-11T07:06:03+08:00",
+      "last_success_at": "2026-12-11T16:11:48+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "cls",
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "url": "https://www.cls.cn/detail/2500747",
       "published_at": "2026-10-09",
       "status": "ok",
@@ -117,12 +117,12 @@
       },
       "sha256": "03412743bcdfaf091c4a274cd4a8be8f44db26128f5d61d14285f4f1429f35cb",
       "final_url": "https://www.cls.cn/detail/2500747",
-      "last_success_at": "2026-12-11T07:06:03+08:00",
+      "last_success_at": "2026-12-11T16:11:48+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/10/20/bytedance-alibaba-tencent-place-over-us35-billion-worth-of-nvidia-chip-orders-reuters-exclusive/",
       "published_at": "2026-10-20",
       "status": "ok",
@@ -131,12 +131,12 @@
       },
       "sha256": "03412743bcdfaf091c4a274cd4a8be8f44db26128f5d61d14285f4f1429f35cb",
       "final_url": "https://www.bnnbloomberg.ca/business/company-news/2026/10/20/bytedance-alibaba-tencent-place-over-us35-billion-worth-of-nvidia-chip-orders-reuters-exclusive/",
-      "last_success_at": "2026-12-11T07:06:03+08:00",
+      "last_success_at": "2026-12-11T16:11:48+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "trendforce",
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "url": "https://www.trendforce.com/news/2026/10/21/news-nvidia-rtx-pro-5500-reportedly-draws-35b-in-china-orders-with-supply-seen-at-just-5-10/",
       "published_at": "2026-10-21",
       "status": "ok",
@@ -145,12 +145,12 @@
       },
       "sha256": "03412743bcdfaf091c4a274cd4a8be8f44db26128f5d61d14285f4f1429f35cb",
       "final_url": "https://www.trendforce.com/news/2026/10/21/news-nvidia-rtx-pro-5500-reportedly-draws-35b-in-china-orders-with-supply-seen-at-just-5-10/",
-      "last_success_at": "2026-12-11T07:06:03+08:00",
+      "last_success_at": "2026-12-11T16:11:48+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "youzu",
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "url": "https://static.cninfo.com.cn/finalpage/2026-11-04/1225656231.PDF",
       "published_at": "2026-11-04",
       "status": "ok",
@@ -159,12 +159,12 @@
       },
       "sha256": "00d90998fd271a0c272cf7d90cf6c33cbe589b0deb6de648d0356a8290a613d4",
       "final_url": "https://static.cninfo.com.cn/finalpage/2026-11-04/1225656231.PDF",
-      "last_success_at": "2026-12-11T07:06:03+08:00",
+      "last_success_at": "2026-12-11T16:11:48+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "tansun",
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-10/2026-10-13/12638891.PDF",
       "published_at": "2026-10-13",
       "status": "ok",
@@ -173,12 +173,12 @@
       },
       "sha256": "122d27eb4b3682cd76c2c5b3743935f9cab91bed346e1d7c7b60d478a3ddd4e8",
       "final_url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-10/2026-10-13/12638891.PDF",
-      "last_success_at": "2026-12-11T07:06:03+08:00",
+      "last_success_at": "2026-12-11T16:11:48+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "qudao",
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "url": "https://qudao.co/api/trends?timeframe=daily",
       "published_at": null,
       "market": {
@@ -342,7 +342,7 @@
         },
         "source_url": "https://qudao.co/api/trends?timeframe=daily",
         "homepage": "https://qudao.co/",
-        "collected_at": "2026-12-11T07:06:03+08:00",
+        "collected_at": "2026-12-11T16:11:48+08:00",
         "age_days": 0,
         "verification": "platform_reference",
         "independent_market_samples": false,
@@ -354,28 +354,28 @@
             "unit": "片",
             "latest": {
               "date": "2026-12-11",
-              "mid": 71500,
-              "ask": 71500,
-              "bid": 75100,
-              "high": 75100,
-              "low": 71500,
+              "mid": 73000,
+              "ask": 73000,
+              "bid": 76650,
+              "high": 76650,
+              "low": 73000,
               "activity": 16
             },
             "stats": {
-              "spread": -3600,
-              "spread_pct": -4.911323328785812,
+              "spread": -3650,
+              "spread_pct": -4.878048780487805,
               "day_change": 0,
               "day_pct": 0.0,
-              "week_pct": 5.147058823529416,
-              "period_high": 75100,
+              "week_pct": 7.352941176470584,
+              "period_high": 76650,
               "period_low": 68000,
               "fixed_offset_points": 0,
               "point_count": 14,
               "activity_cycle": false,
-              "unrecorded_points": 9
+              "unrecorded_points": 8
             },
-            "quote_date": "2026-12-09",
-            "min_ask": 71500,
+            "quote_date": "2026-12-10",
+            "min_ask": 73000,
             "condition": "正常供应"
           },
           {
@@ -384,28 +384,28 @@
             "unit": "片",
             "latest": {
               "date": "2026-12-11",
-              "mid": 69500,
-              "ask": 69500,
-              "bid": 73000,
-              "high": 73000,
-              "low": 69500,
+              "mid": 71000,
+              "ask": 71000,
+              "bid": 74550,
+              "high": 74550,
+              "low": 71000,
               "activity": 16
             },
             "stats": {
-              "spread": -3500,
-              "spread_pct": -4.912280701754386,
+              "spread": -3550,
+              "spread_pct": -4.878048780487805,
               "day_change": 0,
               "day_pct": 0.0,
-              "week_pct": 3.731343283582089,
-              "period_high": 73000,
+              "week_pct": 5.970149253731338,
+              "period_high": 74550,
               "period_low": 66000,
               "fixed_offset_points": 0,
               "point_count": 14,
               "activity_cycle": false,
-              "unrecorded_points": 9
+              "unrecorded_points": 8
             },
-            "quote_date": "2026-12-09",
-            "min_ask": 69500,
+            "quote_date": "2026-12-10",
+            "min_ask": 71000,
             "condition": "现货特惠供应"
           },
           {
@@ -432,9 +432,9 @@
               "fixed_offset_points": 0,
               "point_count": 14,
               "activity_cycle": false,
-              "unrecorded_points": 9
+              "unrecorded_points": 8
             },
-            "quote_date": "2026-12-09",
+            "quote_date": "2026-12-10",
             "min_ask": 147000,
             "condition": "功耗600w"
           },
@@ -444,28 +444,28 @@
             "unit": "片",
             "latest": {
               "date": "2026-12-11",
-              "mid": 59500,
-              "ask": 59500,
-              "bid": 62500,
-              "high": 62500,
-              "low": 59500,
+              "mid": 59000,
+              "ask": 59000,
+              "bid": 62000,
+              "high": 62000,
+              "low": 59000,
               "activity": 20
             },
             "stats": {
               "spread": -3000,
-              "spread_pct": -4.918032786885246,
+              "spread_pct": -4.958677685950414,
               "day_change": 0,
               "day_pct": 0.0,
-              "week_pct": 5.3097345132743445,
-              "period_high": 62500,
+              "week_pct": 4.424778761061954,
+              "period_high": 62000,
               "period_low": 55500,
               "fixed_offset_points": 0,
               "point_count": 14,
               "activity_cycle": false,
-              "unrecorded_points": 9
+              "unrecorded_points": 8
             },
-            "quote_date": "2026-12-09",
-            "min_ask": 59500,
+            "quote_date": "2026-12-10",
+            "min_ask": 59000,
             "condition": "外部价格浮动大"
           },
           {
@@ -492,9 +492,9 @@
               "fixed_offset_points": 0,
               "point_count": 14,
               "activity_cycle": false,
-              "unrecorded_points": 9
+              "unrecorded_points": 8
             },
-            "quote_date": "2026-12-09",
+            "quote_date": "2026-12-10",
             "min_ask": 58000,
             "condition": "外部价格浮动大"
           }
@@ -538,7 +538,7 @@
       },
       "sha256": "73c7e995fd13ebf05deafc09d7eb50ee9fcf5691be178c9ba683b0445f207af1",
       "final_url": "https://qudao.co/api/trends?timeframe=daily",
-      "last_success_at": "2026-12-11T07:06:03+08:00",
+      "last_success_at": "2026-12-11T16:11:48+08:00",
       "changed_since_last": false
     }
   ],
@@ -546,35 +546,35 @@
     {
       "id": "cn",
       "status": "ok",
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "url": "https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20when%3A21d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-      "count": 6
+      "count": 7
     },
     {
       "id": "price",
       "status": "ok",
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "url": "https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20%28%E4%BB%B7%E6%A0%BC%20OR%20%E6%8A%A5%E4%BB%B7%20OR%20%E4%BA%A4%E4%BB%98%20OR%20price%20OR%20delivery%29%20when%3A21d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "count": 4
     },
     {
       "id": "global",
       "status": "ok",
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "url": "https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20%28Reuters%20OR%20NVIDIA%20OR%20supply%29%20when%3A21d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "count": 3
     },
     {
       "id": "major",
       "status": "ok",
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "url": "https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20%28site%3Areuters.com%20OR%20site%3Abloomberg.com%20OR%20site%3Acls.cn%20OR%20site%3Ayicai.com%20OR%20site%3Astcn.com%20OR%20site%3Ajiemian.com%20OR%20site%3A21jingji.com%20OR%20site%3Atrendforce.com%20OR%20site%3Adigitimes.com%29%20when%3A21d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "count": 0
     }
   ],
   "headlines": [],
   "headlines_carried_forward": false,
-  "headline_collection_at": "2026-12-11T07:06:03+08:00",
+  "headline_collection_at": "2026-12-11T16:11:48+08:00",
   "forecast_review": {
     "status": "review_required",
     "anchor_age_days": 15,
@@ -749,7 +749,7 @@
     },
     "source_url": "https://qudao.co/api/trends?timeframe=daily",
     "homepage": "https://qudao.co/",
-    "collected_at": "2026-12-11T07:06:03+08:00",
+    "collected_at": "2026-12-11T16:11:48+08:00",
     "age_days": 0,
     "verification": "platform_reference",
     "independent_market_samples": false,
@@ -761,28 +761,28 @@
         "unit": "片",
         "latest": {
           "date": "2026-12-11",
-          "mid": 71500,
-          "ask": 71500,
-          "bid": 75100,
-          "high": 75100,
-          "low": 71500,
+          "mid": 73000,
+          "ask": 73000,
+          "bid": 76650,
+          "high": 76650,
+          "low": 73000,
           "activity": 16
         },
         "stats": {
-          "spread": -3600,
-          "spread_pct": -4.911323328785812,
+          "spread": -3650,
+          "spread_pct": -4.878048780487805,
           "day_change": 0,
           "day_pct": 0.0,
-          "week_pct": 5.147058823529416,
-          "period_high": 75100,
+          "week_pct": 7.352941176470584,
+          "period_high": 76650,
           "period_low": 68000,
           "fixed_offset_points": 0,
           "point_count": 14,
           "activity_cycle": false,
-          "unrecorded_points": 9
+          "unrecorded_points": 8
         },
-        "quote_date": "2026-12-09",
-        "min_ask": 71500,
+        "quote_date": "2026-12-10",
+        "min_ask": 73000,
         "condition": "正常供应"
       },
       {
@@ -791,28 +791,28 @@
         "unit": "片",
         "latest": {
           "date": "2026-12-11",
-          "mid": 69500,
-          "ask": 69500,
-          "bid": 73000,
-          "high": 73000,
-          "low": 69500,
+          "mid": 71000,
+          "ask": 71000,
+          "bid": 74550,
+          "high": 74550,
+          "low": 71000,
           "activity": 16
         },
         "stats": {
-          "spread": -3500,
-          "spread_pct": -4.912280701754386,
+          "spread": -3550,
+          "spread_pct": -4.878048780487805,
           "day_change": 0,
           "day_pct": 0.0,
-          "week_pct": 3.731343283582089,
-          "period_high": 73000,
+          "week_pct": 5.970149253731338,
+          "period_high": 74550,
           "period_low": 66000,
           "fixed_offset_points": 0,
           "point_count": 14,
           "activity_cycle": false,
-          "unrecorded_points": 9
+          "unrecorded_points": 8
         },
-        "quote_date": "2026-12-09",
-        "min_ask": 69500,
+        "quote_date": "2026-12-10",
+        "min_ask": 71000,
         "condition": "现货特惠供应"
       },
       {
@@ -839,9 +839,9 @@
           "fixed_offset_points": 0,
           "point_count": 14,
           "activity_cycle": false,
-          "unrecorded_points": 9
+          "unrecorded_points": 8
         },
-        "quote_date": "2026-12-09",
+        "quote_date": "2026-12-10",
         "min_ask": 147000,
         "condition": "功耗600w"
       },
@@ -851,28 +851,28 @@
         "unit": "片",
         "latest": {
           "date": "2026-12-11",
-          "mid": 59500,
-          "ask": 59500,
-          "bid": 62500,
-          "high": 62500,
-          "low": 59500,
+          "mid": 59000,
+          "ask": 59000,
+          "bid": 62000,
+          "high": 62000,
+          "low": 59000,
           "activity": 20
         },
         "stats": {
           "spread": -3000,
-          "spread_pct": -4.918032786885246,
+          "spread_pct": -4.958677685950414,
           "day_change": 0,
           "day_pct": 0.0,
-          "week_pct": 5.3097345132743445,
-          "period_high": 62500,
+          "week_pct": 4.424778761061954,
+          "period_high": 62000,
           "period_low": 55500,
           "fixed_offset_points": 0,
           "point_count": 14,
           "activity_cycle": false,
-          "unrecorded_points": 9
+          "unrecorded_points": 8
         },
-        "quote_date": "2026-12-09",
-        "min_ask": 59500,
+        "quote_date": "2026-12-10",
+        "min_ask": 59000,
         "condition": "外部价格浮动大"
       },
       {
@@ -899,9 +899,9 @@
           "fixed_offset_points": 0,
           "point_count": 14,
           "activity_cycle": false,
-          "unrecorded_points": 9
+          "unrecorded_points": 8
         },
-        "quote_date": "2026-12-09",
+        "quote_date": "2026-12-10",
         "min_ask": 58000,
         "condition": "外部价格浮动大"
       }
@@ -941,13 +941,13 @@
     "provider": "chinamoney",
     "label": "人民币汇率中间价",
     "url": "https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/fx/ccpr.json",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "rates": {
-      "USD": 6.7053,
-      "EUR": 7.2817,
-      "GBP": 8.7249
+      "USD": 6.7088,
+      "EUR": 7.2164,
+      "GBP": 8.6547
     },
-    "checked_at": "2026-12-11T07:06:03+08:00",
+    "checked_at": "2026-12-11T16:11:48+08:00",
     "error": ""
   },
   "fx_history": {
@@ -1170,6 +1170,11 @@
       "USD": 6.7053,
       "EUR": 7.2817,
       "GBP": 8.7249
+    },
+    "2026-12-11": {
+      "USD": 6.7088,
+      "EUR": 7.2164,
+      "GBP": 8.6547
     }
   },
   "listings": [
@@ -1177,8 +1182,8 @@
       "id": "fr_pny_pb",
       "status": "ok",
       "price": 16469.95,
-      "checked_at": "2026-12-11T07:06:03+08:00",
-      "last_success_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
+      "last_success_at": "2026-12-11T16:11:48+08:00",
       "price_since": "2026-09-30",
       "stock": "In stock in over 15 days",
       "stock_since": "2026-11-04"
@@ -1187,7 +1192,7 @@
       "id": "uk_gbics_sb",
       "status": "failed",
       "price": 12810.0,
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "last_success_at": "2026-12-10T14:24:14+08:00",
       "price_since": "2026-10-29",
       "stock": "Pre order now for stock allocation",
@@ -1198,8 +1203,8 @@
       "id": "fr_ldlc_oem",
       "status": "ok",
       "price": 18259.95,
-      "checked_at": "2026-12-11T07:06:03+08:00",
-      "last_success_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
+      "last_success_at": "2026-12-11T16:11:48+08:00",
       "price_since": "2026-11-26",
       "previous_price": 18260.0,
       "stock": "In stock in over 15 days",
@@ -1209,8 +1214,8 @@
       "id": "de_lieske_sb",
       "status": "ok",
       "price": 13963.75,
-      "checked_at": "2026-12-11T07:06:03+08:00",
-      "last_success_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
+      "last_success_at": "2026-12-11T16:11:48+08:00",
       "price_since": "2026-12-05",
       "previous_price": 13940.36,
       "stock": "ready for dispatch within 20 working days",
@@ -1372,12 +1377,12 @@
         "age_days": 52,
         "since": "2026-10-20",
         "native": "$11,400",
-        "low": 86378,
-        "high": 86378,
-        "cny": 76440,
-        "cny_vat": 86378,
+        "low": 86423,
+        "high": 86423,
+        "cny": 76480,
+        "cny_vat": 86423,
         "converted": true,
-        "text": "≈¥86,378 含税",
+        "text": "≈¥86,423 含税",
         "note": "匿名信源；按当日汇率折算，不是新报价，未含关税",
         "quote_key": "reuters_usd:11400"
       },
@@ -1390,12 +1395,12 @@
         "age_days": 37,
         "since": "2026-11-04",
         "native": "超过 $11,000",
-        "low": 83347,
-        "high": 83347,
-        "cny": 73758,
-        "cny_vat": 83347,
+        "low": 83390,
+        "high": 83390,
+        "cny": 73797,
+        "cny_vat": 83390,
         "converted": true,
-        "text": "≈¥83,347 含税",
+        "text": "≈¥83,390 含税",
         "note": "匿名信源；每颗超过 1.1 万美元，是下限；按当日汇率折算，不是新报价，未含关税",
         "quote_key": "bloomberg_usd:11000"
       },
@@ -1408,12 +1413,12 @@
         "age_days": 72,
         "since": "2026-09-30",
         "native": "€16,469.95（含当地增值税 20%）",
-        "low": 112933,
-        "high": 112933,
-        "cny": 99941,
-        "cny_vat": 112933,
+        "low": 111921,
+        "high": 111921,
+        "cny": 99045,
+        "cny_vat": 111921,
         "converted": true,
-        "text": "≈¥112,933 含税",
+        "text": "≈¥111,921 含税",
         "note": "页面写“In stock in over 15 days”；LDLC 零售价（盒装版；9 月 30 日起 Materiel.net 同价），去掉法国 20% 增值税后折算，未含关税运费",
         "quote_key": "16469.95EUR",
         "checked": "2026-12-11",
@@ -1431,12 +1436,12 @@
         "age_days": 43,
         "since": "2026-10-29",
         "native": "£12,810.00（含当地增值税 20%）",
-        "low": 105246,
-        "high": 105246,
-        "cny": 93138,
-        "cny_vat": 105246,
+        "low": 104399,
+        "high": 104399,
+        "cny": 92389,
+        "cny_vat": 104399,
         "converted": true,
-        "text": "≈¥105,246 含税",
+        "text": "≈¥104,399 含税",
         "note": "页面写“Pre order now for stock allocation”；页面描述写 78GB 与 84GB 不符；去掉英国 20% 增值税后折算",
         "quote_key": "12810.0GBP",
         "checked": "2026-12-10",
@@ -1454,12 +1459,12 @@
         "age_days": 15,
         "since": "2026-11-26",
         "native": "€18,259.95（含当地增值税 20%）",
-        "low": 125207,
-        "high": 125207,
-        "cny": 110803,
-        "cny_vat": 125207,
+        "low": 124084,
+        "high": 124084,
+        "cny": 109809,
+        "cny_vat": 124084,
         "converted": true,
-        "text": "≈¥125,207 含税",
+        "text": "≈¥124,084 含税",
         "note": "页面写“In stock in over 15 days”；LDLC 零售价（OEM 版），去掉法国 20% 增值税后折算，未含关税运费",
         "quote_key": "18259.95EUR",
         "checked": "2026-12-11",
@@ -1477,12 +1482,12 @@
         "age_days": 6,
         "since": "2026-12-05",
         "native": "€13,963.75（不含增值税）",
-        "low": 114898,
-        "high": 114898,
-        "cny": 101680,
-        "cny_vat": 114898,
+        "low": 113868,
+        "high": 113868,
+        "cny": 100768,
+        "cny_vat": 113868,
         "converted": true,
-        "text": "≈¥114,898 含税",
+        "text": "≈¥113,868 含税",
         "note": "页面写“ready for dispatch within 20 working days”；企业采购网店，页面写缺货、已向上游订货；按净价折算，未含关税运费",
         "quote_key": "13963.75EUR",
         "checked": "2026-12-11",
@@ -1497,13 +1502,13 @@
       "provider": "chinamoney",
       "label": "人民币汇率中间价",
       "url": "https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/fx/ccpr.json",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "rates": {
-        "USD": 6.7053,
-        "EUR": 7.2817,
-        "GBP": 8.7249
+        "USD": 6.7088,
+        "EUR": 7.2164,
+        "GBP": 8.6547
       },
-      "checked_at": "2026-12-11T07:06:03+08:00",
+      "checked_at": "2026-12-11T16:11:48+08:00",
       "error": ""
     },
     "domestic": {
@@ -1518,46 +1523,46 @@
         "id": "reuters_usd",
         "label": "路透订单价",
         "kind": "汇率",
-        "delta": -36,
-        "text": "路透订单价 -36 元"
+        "delta": 9,
+        "text": "路透订单价 +9 元"
       },
       {
         "id": "bloomberg_usd",
         "label": "彭博单价下限",
         "kind": "汇率",
-        "delta": -35,
-        "text": "彭博单价下限 -35 元"
+        "delta": 8,
+        "text": "彭博单价下限 +8 元"
       },
       {
         "id": "fr_pny_pb",
         "label": "法国零售 PNY 盒装版",
         "kind": "汇率",
-        "delta": 251,
-        "text": "法国零售 PNY 盒装版 +251 元"
+        "delta": -761,
+        "text": "法国零售 PNY 盒装版 -761 元"
       },
       {
         "id": "uk_gbics_sb",
         "label": "英国零售 OEM 版",
         "kind": "汇率",
-        "delta": 235,
-        "text": "英国零售 OEM 版 +235 元"
+        "delta": -612,
+        "text": "英国零售 OEM 版 -612 元"
       },
       {
         "id": "fr_ldlc_oem",
         "label": "法国零售 PNY OEM 版",
         "kind": "汇率",
-        "delta": 278,
-        "text": "法国零售 PNY OEM 版 +278 元"
+        "delta": -845,
+        "text": "法国零售 PNY OEM 版 -845 元"
       },
       {
         "id": "de_lieske_sb",
         "label": "德国 B2B OEM 版",
         "kind": "汇率",
-        "delta": 255,
-        "text": "德国 B2B OEM 版 +255 元"
+        "delta": -775,
+        "text": "德国 B2B OEM 版 -775 元"
       }
     ],
-    "summary": "今日无新报价；最近一次报价更新是 德国 B2B OEM 版（2026-12-05）。汇率折算（含税）变动：路透订单价 -36 元，彭博单价下限 -35 元，法国零售 PNY 盒装版 +251 元，英国零售 OEM 版 +235 元，法国零售 PNY OEM 版 +278 元，德国 B2B OEM 版 +255 元（人民币汇率中间价 2026-12-10）。"
+    "summary": "今日无新报价；最近一次报价更新是 德国 B2B OEM 版（2026-12-05）。汇率折算（含税）变动：路透订单价 +9 元，彭博单价下限 +8 元，法国零售 PNY 盒装版 -761 元，英国零售 OEM 版 -612 元，法国零售 PNY OEM 版 -845 元，德国 B2B OEM 版 -775 元（人民币汇率中间价 2026-12-11）。"
   },
   "quotes_rejected": [],
   "price_series": [
@@ -1830,7 +1835,7 @@
       "low": 85000,
       "high": 95000,
       "channel": 86000,
-      "usd_vat": 86378,
+      "usd_vat": 86423,
       "events": [],
       "team": []
     }
@@ -1855,7 +1860,7 @@
       },
       {
         "title": "讨论热度",
-        "text": "昨日检索到 2 篇新文章（媒体 2、公众号 0），此前 7 日日均 9.9 篇。搜索结果有上限，只看相对变化。"
+        "text": "昨日检索到 3 篇新文章（媒体 3、公众号 0），此前 7 日日均 9.9 篇。搜索结果有上限，只看相对变化。"
       },
       {
         "title": "当前预测",
@@ -1863,11 +1868,11 @@
       },
       {
         "title": "折算对照",
-        "text": "路透所述订单价 $11,400，按人民币汇率中间价 6.7053（2026-12-10）折合 76,440 元，加 13% 增值税约 86,378 元。彭博所述单价超过 $11,000，同样折算约 83,347 元起。汇率变了这些数才变，不是新报价。"
+        "text": "路透所述订单价 $11,400，按人民币汇率中间价 6.7088（2026-12-11）折合 76,480 元，加 13% 增值税约 86,423 元。彭博所述单价超过 $11,000，同样折算约 83,390 元起。汇率变了这些数才变，不是新报价。"
       },
       {
         "title": "今日变化",
-        "text": "今日无新报价；最近一次报价更新是 德国 B2B OEM 版（2026-12-05）。汇率折算（含税）变动：路透订单价 -36 元，彭博单价下限 -35 元，法国零售 PNY 盒装版 +251 元，英国零售 OEM 版 +235 元，法国零售 PNY OEM 版 +278 元，德国 B2B OEM 版 +255 元（人民币汇率中间价 2026-12-10）。"
+        "text": "今日无新报价；最近一次报价更新是 德国 B2B OEM 版（2026-12-05）。汇率折算（含税）变动：路透订单价 +9 元，彭博单价下限 +8 元，法国零售 PNY 盒装版 -761 元，英国零售 OEM 版 -612 元，法国零售 PNY OEM 版 -845 元，德国 B2B OEM 版 -775 元（人民币汇率中间价 2026-12-11）。"
       },
       {
         "title": "渠道挂价",
@@ -2008,7 +2013,7 @@
       }
     ],
     "model": null,
-    "generated_at": "2026-12-11T07:06:03+08:00",
+    "generated_at": "2026-12-11T16:11:48+08:00",
     "error": "400 Client Error: Bad Request for url: https://gpu-5500-intelligence.gaaiyun-risk-selfcheck.workers.dev/summarize"
   },
   "feed": {
@@ -2709,7 +2714,7 @@
       }
     ],
     "rejected": [],
-    "updated_at": "2026-12-11T07:06:03+08:00",
+    "updated_at": "2026-12-11T16:11:48+08:00",
     "agent": "actions-sweep+cloud-routine",
     "sweep": {
       "date": "2026-12-11",
@@ -2835,7 +2840,7 @@
         "wechat": 1
       },
       "2026-12-10": {
-        "media": 2,
+        "media": 3,
         "wechat": 0
       }
     },
