@@ -18,6 +18,38 @@
   "found_via": "巨潮公告"
  },
  {
+  "url": "https://news.qq.com/rain/a/20261212A0EP3O00",
+  "title": "黄仁勋无解！华为芯片赢下英伟达",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-12",
+  "scope": "context",
+  "snippets": [
+   "用 英伟达GB200 NVL72 ，毛利率72%，回本要18.1个月。",
+   "实测闲时定价，昇腾950DT 128卡超节点集群 每卡每小时收入117.9元，约合17.6美元，相当于英伟达 SM100 平台（GB200）每卡318.1元的3",
+   "但 伯恩斯坦 指出，这个对比没算中国市场的高溢价：中国最新代 HBM 价格较 全球合约价 有5倍溢价，GB200 机柜 溢价达3倍，一台涨到约1200万美元。"
+  ],
+  "seen_at": "2026-12-12",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcvtyt4518063.shtml",
+  "title": "华为最新发文：昇腾发货量突破百万，未来五年有望十倍增长",
+  "publisher": "新浪财经",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-12",
+  "scope": "context",
+  "snippets": [
+   "在华为2026全球核心供应伙伴大会上，华为轮值董事长徐直军在题为“同心聚力，智创未来”的致辞中透露，华为今年经营规模有望突破历史最高值，超过万亿元人民币，整体好",
+   "此次徐直军首次在供应伙伴大会上披露昇腾2026年发货量突破百万，并给出了未来五年增长10倍的预期。",
+   "他透露，鸿蒙终端已经突破1亿台，但受到存储价格大幅上涨及全球消费低迷影响，华为预计明后年终端业务可能面临暂时困难。",
+   "未来五年能否实现10倍增长，除了芯片性能持续提升，还取决于先进制造、关键物料和整个供应链体系能否跟上需求。",
+   "10 / 英伟达宣布：黄仁勋基本年薪降至1美元，丧失价值上亿美元期权"
+  ],
+  "seen_at": "2026-12-12",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1113498380_122656896",
   "title": "碾压英伟达！华为芯片再开源，欧美集体变脸，中国算力机会来了",
   "publisher": "搜狐号",
@@ -107,17 +139,15 @@
   "found_via": "Bing 新闻"
  },
  {
-  "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcvtyt4518063.shtml",
-  "title": "华为最新发文：昇腾发货量突破百万，未来五年有望十倍增长",
+  "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvyhi2914145.shtml",
+  "title": "今年经营规模万亿元在望！华为昇腾卖爆了：发货量已突破百万 ...",
   "publisher": "新浪财经",
   "source_type": "行业媒体",
   "published_at": "2026-12-11",
   "scope": "context",
   "snippets": [
-   "在华为2026全球核心供应伙伴大会上，华为轮值董事长徐直军在题为“同心聚力，智创未来”的致辞中透露，华为今年经营规模有望突破历史最高值，超过万亿元人民币，整体好",
-   "此次徐直军首次在供应伙伴大会上披露昇腾2026年发货量突破百万，并给出了未来五年增长10倍的预期。",
-   "他透露，鸿蒙终端已经突破1亿台，但受到存储价格大幅上涨及全球消费低迷影响，华为预计明后年终端业务可能面临暂时困难。",
-   "未来五年能否实现10倍增长，除了芯片性能持续提升，还取决于先进制造、关键物料和整个供应链体系能否跟上需求。",
+   "12月12日，《每日经济新闻》记者获悉，华为总裁办电子邮件近日发布了华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。",
+   "华为将整合数据中心产品化设计、交付和运维经验，以及数字能源在供配电、液冷等方面的研发，打造AIDC（人工智能数据中心）整体解决方案，并推进800V直流供电解决方",
    "10 / 英伟达宣布：黄仁勋基本年薪降至1美元，丧失价值上亿美元期权"
   ],
   "seen_at": "2026-12-12",
@@ -638,37 +668,5 @@
   ],
   "seen_at": "2026-12-09",
   "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
-  "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
-  "publisher": "CNBC",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-07",
-  "scope": "context",
-  "snippets": [
-   "Chip analyst Patrick Moorhead, who worked at AMD from 2000-2011, told CNBC, \"Unl",
-   "1 closed-door hearing, House leaders questioned Huang about his affair with Alic",
-   "2 interview that Teter couldn't give clear answers about Nvidia's export control",
-   "Nvidia holds more than 95% of the data center GPU market, while AMD has about 4."
-  ],
-  "seen_at": "2026-12-08",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF",
-  "title": "摩尔线程：摩尔线程关于面向大模型训练的20,000卡全功能GPU产品交付及智算集群点亮进展的自愿性披露公告",
-  "publisher": "巨潮资讯",
-  "source_type": "公告",
-  "published_at": "2026-12-07",
-  "scope": "context",
-  "snippets": [
-   "证券代码：688795证券简称：摩尔线程公告编号：2026-047摩尔线程智能科技（北京）股份有限公司关于面向大模型训练的20,000卡全功能GPU产品交付及智",
-   "摩尔线程智能科技（北京）股份有限公司（以下简称“公司”）全功能GPU产品MTTS5000首次在单体智算集群层面实现20,000卡交付。",
-   "终端客户通过OEM及经销渠道向公司下达订单，公司主要提供基于MTTS5000的全功能GPU产品。",
-   "根据公司经营情况统计，公司就该项目累计订单对应的GPU产品数量已达20,000卡，相关订单涉及产品已全部完成交付。"
-  ],
-  "seen_at": "2026-12-11",
-  "found_via": "巨潮公告"
  }
 ]
