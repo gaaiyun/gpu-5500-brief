@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T14:36:16+08:00",
+  "updated_at": "2026-12-13T18:11:00+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -867,6 +867,10 @@
     "2026-12-12": {
       "media": 4,
       "wechat": 0
+    },
+    "2026-12-13": {
+      "media": 1,
+      "wechat": 0
     }
   },
   "take": {
@@ -881,6 +885,7 @@
     "corroborated": 0,
     "model": null,
     "notes": [
+      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }
