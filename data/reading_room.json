@@ -1,5 +1,32 @@
 [
  {
+  "url": "https://www.sohu.com/a/1114157523_114986",
+  "title": "七家国产大模型加速“跑通”昇腾，真实流量部署仍是下一关",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-13",
+  "scope": "context",
+  "snippets": [
+   "按闲时价格折算，每卡每小时收入约118元。",
+   "12月12日，徐直军在华为全球核心供应伙伴大会上进一步披露，2026年昇腾发货量突破百万，未来5年昇腾有望实现10倍增长，芯片算力将以几乎一年一代翻倍的速度持续"
+  ],
+  "seen_at": "2026-12-13",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1114107526_222256",
+  "title": "不止DeepSeek，Kimi、Minimax等多家大模型厂商和昇腾合作",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-13",
+  "scope": "context",
+  "snippets": [
+   "根据其披露的实际线上运行数据，在平均输入长度约为9.8万Tokens（词元）的情况下，搭载昇腾950DT的算力平台首字时延中位数为277毫秒，单流输出速度达到每"
+  ],
+  "seen_at": "2026-12-13",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://news.qq.com/rain/a/20261213A0ALL300",
   "title": "华为昇腾年出货超100万卡，其他国产芯片产能也在提升",
   "publisher": "腾讯新闻",
@@ -13,6 +40,21 @@
    "昇腾960系列2026年发布，2027年分季度交付。",
    "华为昇腾950DT单芯片显存144GB，带宽4TB/s，都只有英伟达 B300 （GB300机柜中的单颗 GPU ）的一半。",
    "《财经》从部分算力厂商了解到，在实际使用中，昇腾950DT的推理单卡性能已超过英伟达 H200系列 ，但仍落后于B200、B300系列。"
+  ],
+  "seen_at": "2026-12-13",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://news.qq.com/rain/a/20261213A0ABGT00",
+  "title": "华为营收有望首次突破万亿元，银发经济未来市场规模或突破80万亿 ...",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-13",
+  "scope": "context",
+  "snippets": [
+   "在艾森科特就任以色列新一任总理的消息影响下，周五，市场押注中东局势降温，国际原油期货价格大跌，美股纳指上涨1.09%。",
+   "大赛为模拟炒股，模拟资金50万元。",
+   "12月12日，据华为官方“心声社区”发布的华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞，华为年度营收将首次跨越万亿元门槛，打破2020年创下的"
   ],
   "seen_at": "2026-12-13",
   "found_via": "Bing 新闻"
@@ -43,33 +85,6 @@
    "Nvidia's H100, H200 and Blackwell-class products fall within the broader categor",
    "Nvidia shares rose nearly 2% in Friday's regular session, while AMD shares close",
    "Also See: AstraZeneca Reportedly Nears $10B Deal For Biotech With Potential $4.3"
-  ],
-  "seen_at": "2026-12-13",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1114157523_114986",
-  "title": "七家国产大模型加速“跑通”昇腾，真实流量部署仍是下一关",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-12",
-  "scope": "context",
-  "snippets": [
-   "按闲时价格折算，每卡每小时收入约118元。",
-   "12月12日，徐直军在华为全球核心供应伙伴大会上进一步披露，2026年昇腾发货量突破百万，未来5年昇腾有望实现10倍增长，芯片算力将以几乎一年一代翻倍的速度持续"
-  ],
-  "seen_at": "2026-12-13",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1114107526_222256",
-  "title": "不止DeepSeek，Kimi、Minimax等多家大模型厂商和昇腾合作",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-12",
-  "scope": "context",
-  "snippets": [
-   "根据其披露的实际线上运行数据，在平均输入长度约为9.8万Tokens（词元）的情况下，搭载昇腾950DT的算力平台首字时延中位数为277毫秒，单流输出速度达到每"
   ],
   "seen_at": "2026-12-13",
   "found_via": "Bing 新闻"
@@ -644,23 +659,5 @@
   ],
   "seen_at": "2026-12-09",
   "found_via": "快科技"
- },
- {
-  "url": "https://finance.yahoo.com/technology/articles/warning-nvidia-most-people-missed-203535621.html",
-  "title": "Warning for Nvidia: “Most People Missed” the New Chip Rule. Chinese Firms Use an Estimated 60% of So",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-08",
-  "scope": "context",
-  "snippets": [
-   "19 export rule gives data centers outside the US 90 days to get a license or mov",
-   "Chinese companies use an estimated 60% of Southeast Asia's computing power, so t",
-   "At 9.0x forward earnings, Nvidia already prices in more than losing those renter",
-   "19 got buried under a month of headlines about Nvidia ( NVDA:NASDAQ ) CEO Jensen",
-   "The threshold is low: SemiAnalysis puts it at about 200 GB300s, under three of N",
-   "TIKR tracks 64 analysts on Nvidia."
-  ],
-  "seen_at": "2026-12-11",
-  "found_via": "Bing 新闻"
  }
 ]
