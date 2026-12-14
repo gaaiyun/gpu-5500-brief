@@ -18,6 +18,24 @@
   "found_via": "Bing 新闻"
  },
  {
+  "url": "https://wccftech.com/nvidia-china-exodus-huawei-ascend-950-45-billion-profits-2027/",
+  "title": "NVIDIA’s China Exodus And U.S. Export Controls Extensively Reward Huawei, As Its Ascend 950 Is Proje",
+  "publisher": "Wccftech",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-14",
+  "scope": "context",
+  "snippets": [
+   "With three million Ascend 950 shipments estimated for 2027, Huawei is seemingly ",
+   "With the RAM shortage putting a severe dent in the Chinese firm’s smartphone bus",
+   "Unlike standalone server blades, the Ascend 950 supernode is engineered as a mas",
+   "Depending on customer configurations involving sixteen computing cabinets, four ",
+   "What it lacks in compute compared to NVIDIA’s B200, the AI accelerator is expect",
+   "Modder Combines NVIDIA Reflex 2 Frame Warp With 6X Frame Generation In Cyberpunk"
+  ],
+  "seen_at": "2026-12-14",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1114236460_115571",
   "title": "华为昇腾年出货超100万卡，其他国产芯片产能也在提升",
   "publisher": "搜狐号",
@@ -160,6 +178,17 @@
   "found_via": "Bing 新闻"
  },
  {
+  "url": "https://www.sohu.com/a/1113911342_122745238",
+  "title": "美国死盯着英伟达，却没有发现，中国已经卡住了AI一半供应链！",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-12",
+  "scope": "context",
+  "snippets": [],
+  "seen_at": "2026-12-14",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722734.PDF",
   "title": "迈信林：江苏迈信林航空科技股份有限公司关于采购合同的进展暨签署和解协议的公告",
   "publisher": "巨潮资讯",
@@ -295,7 +324,7 @@
    "It came the same day Nvidia filed its delayed 10-Q , which warns of possible fin",
    "TIKR tracks 65 analysts on Nvidia."
   ],
-  "seen_at": "2026-12-13",
+  "seen_at": "2026-12-14",
   "found_via": "Bing 新闻"
  },
  {
@@ -626,41 +655,6 @@
    "大厂疯狂扫货，直接改写了市场版图：IDC数据显示，2026上半年中国AI加速器总出货200.8万颗，英伟达占34%，昇腾出货57.2万颗占28%，同比近乎翻倍。",
    "短短一年，英伟达对昇腾的份额领先优势从31个百分点急剧缩小到6个百分点，而国内非GPU加速器出货量更是历史上首次反超了传统GPU。",
    "第三方机构Epoch AI测算，单颗昇腾950的峰值算力，大约相当于英伟达H100的一半；"
-  ],
-  "seen_at": "2026-12-09",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1112091916_122576076",
-  "title": "张召忠预测成真？如果美国芯片制裁三年，以后就不用再出口中国了",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-08",
-  "scope": "context",
-  "snippets": [
-   "近一年多围绕英伟达H200发生的一连串变化，就是这句老话的现实注脚。",
-   "他表示，北京正在拒绝包括英伟达H200在内的美国制造AI芯片，转而加大对本土半导体的投入。",
-   "这件事之所以重要，是因为在此几天前，也就是2025年12月8日，美国总统唐纳德·特朗普宣布，美国将允许英伟达恢复向中国出口H200芯片。",
-   "H200并不是英伟达最好的芯片。",
-   "它属于Hopper架构这一代，2023年推出，明显落后于英伟达最新的Blackwell系列和即将推出的Rubin系列。",
-   "有报道称，中国正在考虑一项规模最高可达700亿美元的激励计划，以加快本土芯片产业的发展。"
-  ],
-  "seen_at": "2026-12-09",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1111892528_123405",
-  "title": "英伟达的缺口，正在被昇腾、平头哥、摩尔线程等国产芯片填补",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-08",
-  "scope": "context",
-  "snippets": [
-   "路透社引了四个知情人士的话，腾讯、阿里等正在改2027年的算力预算，原本买英伟达芯片和租算力的钱，有一部分转给国内厂商。",
-   "腾讯原计划2027年在英伟达芯片上至少花300亿元，现在考虑把买卡和租算力的预算最多一半转给国内供应商。",
-   "阿里更直接，吴泳铭说2027年以后，绝大部分新增AI芯片供应来自平头哥。",
-   "英伟达34%，出货降44%，华为28%，平头哥7%，昆仑芯4%，寒武纪5%。",
-   "到今年2月累计交付47万片，按IDC的口径，一季度在国内AI芯片厂商里排到第二。"
   ],
   "seen_at": "2026-12-09",
   "found_via": "Bing 新闻"
