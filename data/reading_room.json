@@ -36,6 +36,35 @@
   "found_via": "Bing 新闻"
  },
  {
+  "url": "https://news.mydrivers.com/1/1173/1173062.htm",
+  "title": "华为：2027年中国大模型冲击10万亿参数！国产昇腾芯片摆脱英伟达GPU ...",
+  "publisher": "快科技",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-14",
+  "scope": "context",
+  "snippets": [],
+  "seen_at": "2026-12-14",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/why-sell-nvidia-chips-highly-011035249.html",
+  "title": "Why Sell Nvidia Chips to “Highly Questionable Kazakh” Banks if Demand Is Insatiable? Jim Chanos Asks",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-14",
+  "scope": "context",
+  "snippets": [
+   "Freedom Holding ordered more than $400 million of Nvidia chips for an AI hub in ",
+   "At 8.8x forward earnings, Nvidia's price already reflects serious doubts about w",
+   "8 that it had placed its first order with Nvidia ( NVDA:NASDAQ ): more than $400",
+   "Analysts expect revenue to rise from $216 billion in the year ended January 2026",
+   "That $727 billion is about 72% above this year's expected $423 billion, slightly",
+   "TIKR Tracks 65 Analysts on Nvidia."
+  ],
+  "seen_at": "2026-12-14",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1114236460_115571",
   "title": "华为昇腾年出货超100万卡，其他国产芯片产能也在提升",
   "publisher": "搜狐号",
@@ -77,7 +106,7 @@
   "snippets": [
    "根据其披露的实际线上运行数据，在平均输入长度约为9.8万Tokens（词元）的情况下，搭载昇腾950DT的算力平台首字时延中位数为277毫秒，单流输出速度达到每"
   ],
-  "seen_at": "2026-12-13",
+  "seen_at": "2026-12-14",
   "found_via": "Bing 新闻"
  },
  {
@@ -175,6 +204,20 @@
    "Also See: AstraZeneca Reportedly Nears $10B Deal For Biotech With Potential $4.3"
   ],
   "seen_at": "2026-12-13",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-13/doc-inkcyuci3553572.shtml",
+  "title": "五年十倍增长预期！华为昇腾卖爆了，这些产业链个股有望受益 ...",
+  "publisher": "新浪财经",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-13",
+  "scope": "context",
+  "snippets": [
+   "据21财经雷达，12月12日，华为官方“心声社区”刊登轮值董事长徐直军在“2026全球核心供应伙伴大会”上题为《同心聚力，智创未来》的致辞。",
+   "招商证券 指出，腾讯、阿里巴巴和字节跳动正将2027年部分英伟达芯片及算力服务预算转向国产方案，为国内供应商的订单预期提供支撑。"
+  ],
+  "seen_at": "2026-12-14",
   "found_via": "Bing 新闻"
  },
  {
@@ -607,56 +650,5 @@
   ],
   "seen_at": "2026-12-11",
   "found_via": "巨潮公告"
- },
- {
-  "url": "https://news.qq.com/rain/a/20261209A0DT9T00",
-  "title": "单卡涨价、大厂排队，昇腾靠集群方案追赶海外算力巨头",
-  "publisher": "腾讯新闻",
-  "source_type": "公众号",
-  "published_at": "2026-12-09",
-  "scope": "context",
-  "snippets": [
-   "这个估算来自路透社相关消息：新一代 昇腾 950DT 加速卡 报价已经突破 25 万元一张，对比两个月之前，涨幅区间达到 20% 至 50%；",
-   "行业出货预测保守口径 240 万片，乐观预估可达 400 万片，按 300 万片、单价 25 万元测算，营收规模刚好对应 7500 亿元。",
-   "当然这个数字本身存在水分，出货里包含大量价格更低的 推理卡 ，综合均价低于 25 万，还有一部分供给 华为 云自用，即便如此，数千亿级的体量，依然足以改写国内科",
-   "昇腾 950 系列却走出相反走势，除高端训练卡 950DT 涨价，定位推理场景的 950PR 售价也突破 8 万元，老款 910C 同样从 9 万元上涨至 11",
-   "华为 轮值董事长徐直军也曾提及，现阶段昇腾最大约束就是供货能力，订单已经排到 2027 年。",
-   "单卡 25 万元，接近一台高配新能源汽车的价格，但算力卡可以持续产生收益。"
-  ],
-  "seen_at": "2026-12-09",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-thought-could-dodge-160006121.html",
-  "title": "Jensen Huang Thought He Could Dodge Tough Questions on Nvidia’s China Chip Exports? Elizabeth Warren",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-09",
-  "scope": "context",
-  "snippets": [
-   "Nvidia shares fell 5.72% Monday.",
-   "He resigned last month before returning 11 days later, after Nvidia's board said",
-   "A $2,400 Social Security Boost?"
-  ],
-  "seen_at": "2026-12-10",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1112338354_122574973",
-  "title": "华为杀疯了：2027 卖 AI 芯片有望营收 7500 亿, 相当于再造了一个华为!",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-08",
-  "scope": "context",
-  "snippets": [
-   "这个天文数字不是野生网友算的，而是源于路透社的爆料：华为新一代主力加速卡昇腾950DT，报价已突破25万元一张，比两个月前猛涨了20%到50%。",
-   "华为轮值董事长徐直军早就挑明，目前昇腾最大的限制是供货能力，订单已经一路排到了2027年。",
-   "12月初行业披露的昇腾Top10采购榜上，中国移动一家就砸了约470亿元居首，字节跳动、中国电信、DeepSeek、阿里紧随其后，前三家合计突破1128亿元。",
-   "大厂疯狂扫货，直接改写了市场版图：IDC数据显示，2026上半年中国AI加速器总出货200.8万颗，英伟达占34%，昇腾出货57.2万颗占28%，同比近乎翻倍。",
-   "短短一年，英伟达对昇腾的份额领先优势从31个百分点急剧缩小到6个百分点，而国内非GPU加速器出货量更是历史上首次反超了传统GPU。",
-   "第三方机构Epoch AI测算，单颗昇腾950的峰值算力，大约相当于英伟达H100的一半；"
-  ],
-  "seen_at": "2026-12-09",
-  "found_via": "Bing 新闻"
  }
 ]
