@@ -1,5 +1,23 @@
 [
  {
+  "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225727788.PDF",
+  "title": "神州数码：关于子公司签署日常经营合同的自愿性公告",
+  "publisher": "巨潮资讯",
+  "source_type": "公告",
+  "published_at": "2026-12-16",
+  "scope": "context",
+  "snippets": [
+   "一、合同签署概况近日，神州数码集团股份有限公司（以下简称“公司”）下属控股子公司北京神州鲲泰信息技术有限公司与北京天翼星联科技有限公司签订了《销售合同》，就银保",
+   "成立日期：2012年2月29日注册资本：3500万元人民币经营范围：技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广；",
+   "2023-2025年三个会计年度，公司及子公司向其销售业务含税金额为人民币75.50万元，自2026年1月1日至今不存在类似销售业务。",
+   "三、合同的主要内容卖方：北京神州鲲泰信息技术有限公司买方：北京天翼星联科技有限公司1、合同金额：87,055,151.12元（含税），数量388台2、合同交易内",
+   "3、付款条款：买方以银行转帐方式支付货款，卖方收到货款后向买方交付等值合法的发票。",
+   "逾期30天仍未付清货款的，卖方可停止发货、要求买方返还已交付货物，同时买方须向卖方支付合同总价款30%的违约金。"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "巨潮公告"
+ },
+ {
   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
   "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro",
   "publisher": "Tom's Hardware",
@@ -147,7 +165,7 @@
    "Revenue from customers headquartered in China and Hong Kong rose to $11.05 billi",
    "The scandal led ​to Jensen Huang's resignation last month before Nvidia's board "
   ],
-  "seen_at": "2026-12-15",
+  "seen_at": "2026-12-16",
   "found_via": "Bing 新闻"
  },
  {
@@ -165,7 +183,7 @@
    "5、违约责任合同对乙方的产品交付延期违约，以及对甲方的服务费支付延期违约，均订立了相应的违约责任处罚条款；",
    "证券代码：300688证券简称：创业黑马公告编号：2026-069如服务性能、部署质量、运行稳定性等指标未达约定标准且经整改仍无法满足要求，客户有权依约解除相应"
   ],
-  "seen_at": "2026-12-15",
+  "seen_at": "2026-12-16",
   "found_via": "巨潮公告"
  },
  {
@@ -180,7 +198,7 @@
    "大连智云自动化装备股份有限公司-4-四、合同对公司的影响本次合同的签署是公司在触控显示模组自动化设备主业基础上，依托自身在原有领域积累的工程、供应链及智能化技术",
    "3、算力业务系公司拓展的业务板块，目前尚处于起步建设阶段，相关运营管理体系、专业团队及供应链配套仍在持续完善中。"
   ],
-  "seen_at": "2026-12-15",
+  "seen_at": "2026-12-16",
   "found_via": "巨潮公告"
  },
  {
@@ -235,6 +253,56 @@
   ],
   "seen_at": "2026-12-15",
   "found_via": "快科技"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/trump-makes-case-selling-ai-161201884.html",
+  "title": "Trump Makes His Case for Selling AI Chips to China",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-15",
+  "scope": "context",
+  "snippets": [
+   "Nvidia's $130 billion fourth-quarter outlook already assumes zero China data cen",
+   "AMD fell 3% to $409 the same day, and it faces the same export-rule policy risk ",
+   "NVIDIA ( NASDAQ:NVDA ) closed at $123.62, down 3.07%.",
+   "That was its lowest close since May 12, 2025, and it left the company with a $2.",
+   "25, Nvidia sold more than $11 billion worth of products to China, including Hong",
+   "Since then, Nvidia has stopped H200 shipments to China and isn't seeking license"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-ai-115526807.html",
+  "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-15",
+  "scope": "5500",
+  "snippets": [
+   "According to Reuters , Nvidia has stopped shipments of the L20, RTX Pro 5000, an",
+   "Meanwhile, shipments of RTX Pro 5500 servers, equipped with 256 GPUs, were repor",
+   "Reuters reports that the company's revenue from its customers whose headquarters",
+   "Although it is unclear if the cancelation only affects the rack-mounted RTX Pro ",
+   "But despite the bans being in place for over four years, there are still reports"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-pullback-reaches-chips-154600508.html",
+  "title": "Nvidia’s China pullback reaches chips used to train smaller AI models",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-15",
+  "scope": "context",
+  "snippets": [
+   "The two sources said the chipmaker also told customers it had canceled small-sca",
+   "Nvidia had expected commercial deliveries of the chip to begin in the first quar",
+   "One source said customers were told the chipmaker had canceled plans to sell rac"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "Bing 新闻"
  },
  {
   "url": "https://www.huxiu.com/article/4913211.html",
@@ -588,72 +656,5 @@
   ],
   "seen_at": "2026-12-14",
   "found_via": "巨潮公告"
- },
- {
-  "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225720082.PDF",
-  "title": "金刚光伏：关于签署日常经营重大合同的公告",
-  "publisher": "巨潮资讯",
-  "source_type": "公告",
-  "published_at": "2026-12-11",
-  "scope": "context",
-  "snippets": [
-   "特别提示：1、采购与交付风险：本次合同所涉及的服务器产品核心部件及配套需向外部供应商采购，采购环节存在受供应商产能紧张、交付周期延长、价格波动等多重因素制约，导",
-   "一、合同签署情况甘肃金刚光伏股份有限公司（以下简称“公司”）全资孙公司北京金刚数海智算科技有限公司（以下简称“北京金刚”）向算力客户C分批次交付高性能服务器并签",
-   "2、付款方式：本合同含税总金额15,912.96万元，合同签订后2个工作日内，甲方向乙方支付预付款，该预付款分两笔等额抵扣，分别在对应批次应付货款中抵扣，甲方于",
-   "3、货物交付：乙方根据合同约定分批次交付全部产品。",
-   "5、违约责任：（1）乙方逾期发货，按未交付产品总价日万分之二支付违约金；",
-   "同时，公司可围绕客户4差异化算力部署需求，提供从方案设计、整机集成、交付实施到运维保障的全流程服务，有助于深化与客户的业务合作、巩固优质客户资源，为后续算力业务"
-  ],
-  "seen_at": "2026-12-14",
-  "found_via": "巨潮公告"
- },
- {
-  "url": "https://finance.yahoo.com/technology/articles/nvidia-made-chips-available-carve-174217074.html",
-  "title": "Nvidia Made Chips Available to “a Carve Out That Was Selling to China,” Says Mike Pence. It Warns of",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-11",
-  "scope": "context",
-  "snippets": [
-   "8 alleges that a Chinese executive worked with Super Micro's co-founder to send ",
-   "Former Vice President Mike Pence said the next day that it's growing \"more and m",
-   "Nvidia earned $65.3 billion of GAAP net income in its October quarter, so it can",
-   "What to watch: the defense bill's final export language and Nvidia's late-Februa",
-   "It came the same day Nvidia filed its delayed 10-Q , which warns of possible fin",
-   "TIKR tracks 65 analysts on Nvidia."
-  ],
-  "seen_at": "2026-12-14",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvyhi2914145.shtml",
-  "title": "今年经营规模万亿元在望！华为昇腾卖爆了：发货量已突破百万 ...",
-  "publisher": "新浪财经",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-11",
-  "scope": "context",
-  "snippets": [
-   "12月12日，《每日经济新闻》记者获悉，华为总裁办电子邮件近日发布了华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。",
-   "华为将整合数据中心产品化设计、交付和运维经验，以及数字能源在供配电、液冷等方面的研发，打造AIDC（人工智能数据中心）整体解决方案，并推进800V直流供电解决方",
-   "10 / 英伟达宣布：黄仁勋基本年薪降至1美元，丧失价值上亿美元期权"
-  ],
-  "seen_at": "2026-12-12",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvtyq5506798.shtml",
-  "title": "华为徐直军：今年营收有望超过万亿元，昇腾发货量突破百万",
-  "publisher": "新浪财经",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-11",
-  "scope": "context",
-  "snippets": [
-   "12月12日，华为“心声社区”公布了华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞，徐直军表示，华为经受住了最严峻的考验，今年公司经营稳健，规模",
-   "——徐直军在“2026全球核心供应伙伴大会”上的致辞",
-   "5、 坚持诚信廉洁，夯实阳光采购根基。",
-   "10 / 英伟达宣布：黄仁勋基本年薪降至1美元，丧失价值上亿美元期权"
-  ],
-  "seen_at": "2026-12-12",
-  "found_via": "Bing 新闻"
  }
 ]
