@@ -11,6 +11,18 @@
         "dingtalk",
         "pushplus"
       ]
+    },
+    {
+      "at": "2026-12-15T21:00+08:00",
+      "keys": [
+        "feed|scmp-20261215-386723",
+        "feed|news-20261215-6e9276",
+        "feed|tomshardware-20261215-651d58"
+      ],
+      "channels": [
+        "dingtalk",
+        "pushplus"
+      ]
     }
   ]
 }
