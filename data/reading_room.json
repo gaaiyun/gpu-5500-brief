@@ -1,5 +1,237 @@
 [
  {
+  "url": "https://www.huxiu.com/article/4913211.html",
+  "title": "英伟达的中国生意，谁能接住？",
+  "publisher": "虎嗅",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-14",
+  "scope": "context",
+  "snippets": [
+   "12月2日，有外媒援引知情人士消息称，受美国进一步收紧先进算力出口限制影响，腾讯、阿里巴巴和字节跳动正在调整2027年的算力采购预算，计划将原本用于英伟达芯片及",
+   "其中，腾讯原计划明年在英伟达芯片上支出至少300亿元，目前正考虑将购买、租赁英伟达芯片及相关硬件的预算最多一半转向国内供应商。",
+   "根据IDC的数据，2026年上半年，英伟达在中国数据中心AI芯片市场的份额降至34%，华为昇腾则升至28%，两者的差距进一步缩小。",
+   "今年9月，IDC与浪潮信息联合发布的《2026年中国人工智能计算力发展评估报告》显示，2026年，中国人工智能算力市场规模预计达到515亿美元，同比增长37%，",
+   "02.三家大厂，三种采购逻辑",
+   "IDC数据显示，2026年上半年，英伟达在中国数据中心AI芯片市场的出货量为67.8万颗，同比下降44%，市场份额降至34%。"
+  ],
+  "seen_at": "2026-12-14",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://wccftech.com/nvidia-china-exodus-huawei-ascend-950-45-billion-profits-2027/",
+  "title": "NVIDIA’s China Exodus And U.S. Export Controls Extensively Reward Huawei, As Its Ascend 950 Is Proje",
+  "publisher": "Wccftech",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-14",
+  "scope": "context",
+  "snippets": [
+   "With three million Ascend 950 shipments estimated for 2027, Huawei is seemingly ",
+   "With the RAM shortage putting a severe dent in the Chinese firm’s smartphone bus",
+   "Unlike standalone server blades, the Ascend 950 supernode is engineered as a mas",
+   "Depending on customer configurations involving sixteen computing cabinets, four ",
+   "What it lacks in compute compared to NVIDIA’s B200, the AI accelerator is expect",
+   "Modder Combines NVIDIA Reflex 2 Frame Warp With 6X Frame Generation In Cyberpunk"
+  ],
+  "seen_at": "2026-12-14",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://news.mydrivers.com/1/1173/1173062.htm",
+  "title": "华为：2027年中国大模型冲击10万亿参数！国产昇腾芯片摆脱英伟达GPU ...",
+  "publisher": "快科技",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-14",
+  "scope": "context",
+  "snippets": [],
+  "seen_at": "2026-12-14",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/why-sell-nvidia-chips-highly-011035249.html",
+  "title": "Why Sell Nvidia Chips to “Highly Questionable Kazakh” Banks if Demand Is Insatiable? Jim Chanos Asks",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-14",
+  "scope": "context",
+  "snippets": [
+   "Freedom Holding ordered more than $400 million of Nvidia chips for an AI hub in ",
+   "At 8.8x forward earnings, Nvidia's price already reflects serious doubts about w",
+   "8 that it had placed its first order with Nvidia ( NVDA:NASDAQ ): more than $400",
+   "Analysts expect revenue to rise from $216 billion in the year ended January 2026",
+   "That $727 billion is about 72% above this year's expected $423 billion, slightly",
+   "TIKR Tracks 65 Analysts on Nvidia."
+  ],
+  "seen_at": "2026-12-14",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1114236460_115571",
+  "title": "华为昇腾年出货超100万卡，其他国产芯片产能也在提升",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-13",
+  "scope": "context",
+  "snippets": [
+   "12月11日，华为内网“心声社区”刊发了华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的演讲。",
+   "英伟达仍居首位，但出货量同比下降44%，降至67.8万颗，市场份额降至33.8%。",
+   "华为今年9月披露的路线图显示，昇腾950系列2026年规模供应，其中950DT主要用于推理，950PR主要用于训练。",
+   "昇腾960系列2026年发布，2027年分季度交付。",
+   "华为昇腾950DT单芯片显存144GB，带宽4TB/s，都只有英伟达B300（GB300机柜中的单颗GPU）的一半。",
+   "《财经》从部分算力厂商了解到，在实际使用中，昇腾950DT的推理单卡性能已超过英伟达H200系列，但仍落后于B200、B300系列。"
+  ],
+  "seen_at": "2026-12-14",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1114157523_114986",
+  "title": "七家国产大模型加速“跑通”昇腾，真实流量部署仍是下一关",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-13",
+  "scope": "context",
+  "snippets": [
+   "按闲时价格折算，每卡每小时收入约118元。",
+   "12月12日，徐直军在华为全球核心供应伙伴大会上进一步披露，2026年昇腾发货量突破百万，未来5年昇腾有望实现10倍增长，芯片算力将以几乎一年一代翻倍的速度持续"
+  ],
+  "seen_at": "2026-12-13",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1114107526_222256",
+  "title": "不止DeepSeek，Kimi、Minimax等多家大模型厂商和昇腾合作",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-13",
+  "scope": "context",
+  "snippets": [
+   "根据其披露的实际线上运行数据，在平均输入长度约为9.8万Tokens（词元）的情况下，搭载昇腾950DT的算力平台首字时延中位数为277毫秒，单流输出速度达到每"
+  ],
+  "seen_at": "2026-12-14",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://news.qq.com/rain/a/20261214A04TCX00",
+  "title": "冯骥评GPT-6.3：惨绝人寰/华为昇腾发货量超百万/仅3C认证的充电宝或 ...",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-13",
+  "scope": "context",
+  "snippets": [
+   "💻 美国电脑价格同比上涨 10.5%，涨幅超过整体通胀率的两倍",
+   "🎬 环球影业成为今年首家北美票房突破 20 亿美元的片厂",
+   "美国电脑价格同比上涨 10.5%，涨幅超过整体通胀率的两倍",
+   "环球影业成为今年首家北美票房突破 20 亿美元的片厂"
+  ],
+  "seen_at": "2026-12-14",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://news.qq.com/rain/a/20261214A04QGZ00",
+  "title": "A股头条：周末华为炸场，未来5年昇腾出货量有望大增10倍；OpenAI发新 ...",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-13",
+  "scope": "context",
+  "snippets": [
+   "5、日前，华为官方“心声社区”发布了华为轮值董事长徐直军在“2026 全球核心供应伙伴大会”上的致辞。",
+   "布伦特原油、WTI原油双双大跌超6%，布油跌至84美元，距离美伊战争爆发前的75美元仅剩一步之遥。",
+   "华为“心声社区”日前发布华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。",
+   "多家PCB设备行业公司称下半年订单量普遍好于上半年 部分订单已排产至2027年底",
+   "普通PCB设备从接单到交付一般需要3至6个月，不少公司近期集中交付上半年签订的订单。",
+   "部分PCB设备的订单已经排产至2027年年底。"
+  ],
+  "seen_at": "2026-12-14",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://news.qq.com/rain/a/20261213A0ALL300",
+  "title": "华为昇腾年出货超100万卡，其他国产芯片产能也在提升",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-13",
+  "scope": "context",
+  "snippets": [
+   "12月11日，华为内网“ 心声社区 ”刊发了华为 轮值董事长 徐直军 在“2026全球核心供应伙伴大会”上的演讲。",
+   "英伟达仍居首位，但出货量同比下降44%，降至67.8万颗，市场份额降至33.8%。",
+   "华为今年9月披露的路线图显示，昇腾950系列2026年规模供应，其中950DT主要用于推理，950PR主要用于训练。",
+   "昇腾960系列2026年发布，2027年分季度交付。",
+   "华为昇腾950DT单芯片显存144GB，带宽4TB/s，都只有英伟达 B300 （GB300机柜中的单颗 GPU ）的一半。",
+   "《财经》从部分算力厂商了解到，在实际使用中，昇腾950DT的推理单卡性能已超过英伟达 H200系列 ，但仍落后于B200、B300系列。"
+  ],
+  "seen_at": "2026-12-13",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://news.qq.com/rain/a/20261213A0ABGT00",
+  "title": "华为营收有望首次突破万亿元，银发经济未来市场规模或突破80万亿 ...",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-13",
+  "scope": "context",
+  "snippets": [
+   "在艾森科特就任以色列新一任总理的消息影响下，周五，市场押注中东局势降温，国际原油期货价格大跌，美股纳指上涨1.09%。",
+   "大赛为模拟炒股，模拟资金50万元。",
+   "12月12日，据华为官方“心声社区”发布的华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞，华为年度营收将首次跨越万亿元门槛，打破2020年创下的"
+  ],
+  "seen_at": "2026-12-13",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://news.ifeng.com/c/8ypAeTebCvK",
+  "title": "华为营收有望首次突破万亿元，银发经济未来市场规模或突破80万亿 ...",
+  "publisher": "凤凰网",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-13",
+  "scope": "context",
+  "snippets": [
+   "在艾森科特就任以色列新一任总理的消息影响下，周五，市场押注中东局势降温，国际原油期货价格大跌，美股纳指上涨1.09%。",
+   "大赛为模拟炒股，模拟资金50万元。",
+   "12月12日，据华为官方“心声社区”发布的华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞，华为年度营收将首次跨越万亿元门槛，打破2020年创下的"
+  ],
+  "seen_at": "2026-12-13",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/nvda-amd-avgo-stocks-focus-083050434.html",
+  "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-13",
+  "scope": "context",
+  "snippets": [
+   "Nvidia's H100, H200 and Blackwell-class products fall within the broader categor",
+   "Nvidia shares rose nearly 2% in Friday's regular session, while AMD shares close",
+   "Also See: AstraZeneca Reportedly Nears $10B Deal For Biotech With Potential $4.3"
+  ],
+  "seen_at": "2026-12-13",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-13/doc-inkcyuci3553572.shtml",
+  "title": "五年十倍增长预期！华为昇腾卖爆了，这些产业链个股有望受益 ...",
+  "publisher": "新浪财经",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-13",
+  "scope": "context",
+  "snippets": [
+   "据21财经雷达，12月12日，华为官方“心声社区”刊登轮值董事长徐直军在“2026全球核心供应伙伴大会”上题为《同心聚力，智创未来》的致辞。",
+   "招商证券 指出，腾讯、阿里巴巴和字节跳动正将2027年部分英伟达芯片及算力服务预算转向国产方案，为国内供应商的订单预期提供支撑。"
+  ],
+  "seen_at": "2026-12-14",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1113911342_122745238",
+  "title": "美国死盯着英伟达，却没有发现，中国已经卡住了AI一半供应链！",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-12",
+  "scope": "context",
+  "snippets": [],
+  "seen_at": "2026-12-14",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722734.PDF",
   "title": "迈信林：江苏迈信林航空科技股份有限公司关于采购合同的进展暨签署和解协议的公告",
   "publisher": "巨潮资讯",
@@ -14,8 +246,40 @@
    "《和解协议》主要内容如下：（一）合同解除的确认双方一致确认《采购合同》及《补充协议》（以下合称“原协议”）于2026年12月1日解除。",
    "（二）付款安排行云科技按以下金额及时间节点向公司退还订金合计人民币贰亿陆仟陆佰捌拾捌万元整（¥266,880,000.00元）、支付补偿款人民币伍仟零贰拾万元整"
   ],
-  "seen_at": "2026-12-12",
+  "seen_at": "2026-12-14",
   "found_via": "巨潮公告"
+ },
+ {
+  "url": "https://news.qq.com/rain/a/20261212A0EP3O00",
+  "title": "黄仁勋无解！华为芯片赢下英伟达",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-12",
+  "scope": "context",
+  "snippets": [
+   "用 英伟达GB200 NVL72 ，毛利率72%，回本要18.1个月。",
+   "实测闲时定价，昇腾950DT 128卡超节点集群 每卡每小时收入117.9元，约合17.6美元，相当于英伟达 SM100 平台（GB200）每卡318.1元的3",
+   "但 伯恩斯坦 指出，这个对比没算中国市场的高溢价：中国最新代 HBM 价格较 全球合约价 有5倍溢价，GB200 机柜 溢价达3倍，一台涨到约1200万美元。"
+  ],
+  "seen_at": "2026-12-12",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcvtyt4518063.shtml",
+  "title": "华为最新发文：昇腾发货量突破百万，未来五年有望十倍增长",
+  "publisher": "新浪财经",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-12",
+  "scope": "context",
+  "snippets": [
+   "在华为2026全球核心供应伙伴大会上，华为轮值董事长徐直军在题为“同心聚力，智创未来”的致辞中透露，华为今年经营规模有望突破历史最高值，超过万亿元人民币，整体好",
+   "此次徐直军首次在供应伙伴大会上披露昇腾2026年发货量突破百万，并给出了未来五年增长10倍的预期。",
+   "他透露，鸿蒙终端已经突破1亿台，但受到存储价格大幅上涨及全球消费低迷影响，华为预计明后年终端业务可能面临暂时困难。",
+   "未来五年能否实现10倍增长，除了芯片性能持续提升，还取决于先进制造、关键物料和整个供应链体系能否跟上需求。",
+   "10 / 英伟达宣布：黄仁勋基本年薪降至1美元，丧失价值上亿美元期权"
+  ],
+  "seen_at": "2026-12-14",
+  "found_via": "Bing 新闻"
  },
  {
   "url": "https://www.sohu.com/a/1113498380_122656896",
@@ -67,7 +331,7 @@
    "3.违约责任：甲方未按约交付质押财产、擅自处分质押财产或者作出虚假陈述保证的，乙方有权要求甲方限期改正、补充担保，或者直接行使本合同约定的质权，甲方并应赔偿乙方",
    "四、公司于2026年12月11日与迈信林《和解协议》的主要内容甲方：江苏迈信林航空科技股份有限公司乙方：行云科技股份有限公司1.合同解除确认：双方一致确认《采购"
   ],
-  "seen_at": "2026-12-12",
+  "seen_at": "2026-12-14",
   "found_via": "巨潮公告"
  },
  {
@@ -85,8 +349,57 @@
    "5、违约责任：（1）乙方逾期发货，按未交付产品总价日万分之二支付违约金；",
    "同时，公司可围绕客户4差异化算力部署需求，提供从方案设计、整机集成、交付实施到运维保障的全流程服务，有助于深化与客户的业务合作、巩固优质客户资源，为后续算力业务"
   ],
-  "seen_at": "2026-12-12",
+  "seen_at": "2026-12-14",
   "found_via": "巨潮公告"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/articles/nvidia-made-chips-available-carve-174217074.html",
+  "title": "Nvidia Made Chips Available to “a Carve Out That Was Selling to China,” Says Mike Pence. It Warns of",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-11",
+  "scope": "context",
+  "snippets": [
+   "8 alleges that a Chinese executive worked with Super Micro's co-founder to send ",
+   "Former Vice President Mike Pence said the next day that it's growing \"more and m",
+   "Nvidia earned $65.3 billion of GAAP net income in its October quarter, so it can",
+   "What to watch: the defense bill's final export language and Nvidia's late-Februa",
+   "It came the same day Nvidia filed its delayed 10-Q , which warns of possible fin",
+   "TIKR tracks 65 analysts on Nvidia."
+  ],
+  "seen_at": "2026-12-14",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvyhi2914145.shtml",
+  "title": "今年经营规模万亿元在望！华为昇腾卖爆了：发货量已突破百万 ...",
+  "publisher": "新浪财经",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-11",
+  "scope": "context",
+  "snippets": [
+   "12月12日，《每日经济新闻》记者获悉，华为总裁办电子邮件近日发布了华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。",
+   "华为将整合数据中心产品化设计、交付和运维经验，以及数字能源在供配电、液冷等方面的研发，打造AIDC（人工智能数据中心）整体解决方案，并推进800V直流供电解决方",
+   "10 / 英伟达宣布：黄仁勋基本年薪降至1美元，丧失价值上亿美元期权"
+  ],
+  "seen_at": "2026-12-12",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvtyq5506798.shtml",
+  "title": "华为徐直军：今年营收有望超过万亿元，昇腾发货量突破百万",
+  "publisher": "新浪财经",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-11",
+  "scope": "context",
+  "snippets": [
+   "12月12日，华为“心声社区”公布了华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞，徐直军表示，华为经受住了最严峻的考验，今年公司经营稳健，规模",
+   "——徐直军在“2026全球核心供应伙伴大会”上的致辞",
+   "5、 坚持诚信廉洁，夯实阳光采购根基。",
+   "10 / 英伟达宣布：黄仁勋基本年薪降至1美元，丧失价值上亿美元期权"
+  ],
+  "seen_at": "2026-12-12",
+  "found_via": "Bing 新闻"
  },
  {
   "url": "https://www.sohu.com/a/1113355066_122481562",
@@ -132,7 +445,7 @@
    "二、协议的主要内容1、合作双方甲方：互联网企业B乙方：川开电气有限公司2、合同金额合同总金额预估为5.5亿元~5.8亿元（含税），实际合同总价以实际生效订单为准",
    "其中，公司的SST借力于特来电HVDC的架构设计能力、成熟的数字化规模化制造能力、稳定的供应链能力，是在特来电12年电力电子充电模块研发制造基础上的升级应用；"
   ],
-  "seen_at": "2026-12-12",
+  "seen_at": "2026-12-14",
   "found_via": "巨潮公告"
  },
  {
@@ -337,329 +650,5 @@
   ],
   "seen_at": "2026-12-11",
   "found_via": "巨潮公告"
- },
- {
-  "url": "https://news.qq.com/rain/a/20261209A0DT9T00",
-  "title": "单卡涨价、大厂排队，昇腾靠集群方案追赶海外算力巨头",
-  "publisher": "腾讯新闻",
-  "source_type": "公众号",
-  "published_at": "2026-12-09",
-  "scope": "context",
-  "snippets": [
-   "这个估算来自路透社相关消息：新一代 昇腾 950DT 加速卡 报价已经突破 25 万元一张，对比两个月之前，涨幅区间达到 20% 至 50%；",
-   "行业出货预测保守口径 240 万片，乐观预估可达 400 万片，按 300 万片、单价 25 万元测算，营收规模刚好对应 7500 亿元。",
-   "当然这个数字本身存在水分，出货里包含大量价格更低的 推理卡 ，综合均价低于 25 万，还有一部分供给 华为 云自用，即便如此，数千亿级的体量，依然足以改写国内科",
-   "昇腾 950 系列却走出相反走势，除高端训练卡 950DT 涨价，定位推理场景的 950PR 售价也突破 8 万元，老款 910C 同样从 9 万元上涨至 11",
-   "华为 轮值董事长徐直军也曾提及，现阶段昇腾最大约束就是供货能力，订单已经排到 2027 年。",
-   "单卡 25 万元，接近一台高配新能源汽车的价格，但算力卡可以持续产生收益。"
-  ],
-  "seen_at": "2026-12-09",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-thought-could-dodge-160006121.html",
-  "title": "Jensen Huang Thought He Could Dodge Tough Questions on Nvidia’s China Chip Exports? Elizabeth Warren",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-09",
-  "scope": "context",
-  "snippets": [
-   "Nvidia shares fell 5.72% Monday.",
-   "He resigned last month before returning 11 days later, after Nvidia's board said",
-   "A $2,400 Social Security Boost?"
-  ],
-  "seen_at": "2026-12-10",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1112338354_122574973",
-  "title": "华为杀疯了：2027 卖 AI 芯片有望营收 7500 亿, 相当于再造了一个华为!",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-08",
-  "scope": "context",
-  "snippets": [
-   "这个天文数字不是野生网友算的，而是源于路透社的爆料：华为新一代主力加速卡昇腾950DT，报价已突破25万元一张，比两个月前猛涨了20%到50%。",
-   "华为轮值董事长徐直军早就挑明，目前昇腾最大的限制是供货能力，订单已经一路排到了2027年。",
-   "12月初行业披露的昇腾Top10采购榜上，中国移动一家就砸了约470亿元居首，字节跳动、中国电信、DeepSeek、阿里紧随其后，前三家合计突破1128亿元。",
-   "大厂疯狂扫货，直接改写了市场版图：IDC数据显示，2026上半年中国AI加速器总出货200.8万颗，英伟达占34%，昇腾出货57.2万颗占28%，同比近乎翻倍。",
-   "短短一年，英伟达对昇腾的份额领先优势从31个百分点急剧缩小到6个百分点，而国内非GPU加速器出货量更是历史上首次反超了传统GPU。",
-   "第三方机构Epoch AI测算，单颗昇腾950的峰值算力，大约相当于英伟达H100的一半；"
-  ],
-  "seen_at": "2026-12-09",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1112091916_122576076",
-  "title": "张召忠预测成真？如果美国芯片制裁三年，以后就不用再出口中国了",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-08",
-  "scope": "context",
-  "snippets": [
-   "近一年多围绕英伟达H200发生的一连串变化，就是这句老话的现实注脚。",
-   "他表示，北京正在拒绝包括英伟达H200在内的美国制造AI芯片，转而加大对本土半导体的投入。",
-   "这件事之所以重要，是因为在此几天前，也就是2025年12月8日，美国总统唐纳德·特朗普宣布，美国将允许英伟达恢复向中国出口H200芯片。",
-   "H200并不是英伟达最好的芯片。",
-   "它属于Hopper架构这一代，2023年推出，明显落后于英伟达最新的Blackwell系列和即将推出的Rubin系列。",
-   "有报道称，中国正在考虑一项规模最高可达700亿美元的激励计划，以加快本土芯片产业的发展。"
-  ],
-  "seen_at": "2026-12-09",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1112011918_122541921",
-  "title": "黄仁勋遭两党轮番追问，英伟达想赚钱，美国却怕中国追上",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-08",
-  "scope": "context",
-  "snippets": [
-   "12 月 3 日，英伟达老板黄仁勋坐在美国参议院银行委员会的听证席上，两党议员轮流提问。",
-   "美国国会研究处 12 月 2 日发布的半导体出口管制报告，也梳理了英伟达对华政策变化、芯片经东南亚转运如何监管等问题。",
-   "英伟达在财务文件里说，有些 H200 虽然获准卖给指定的中国客户，但受国内采购限制，货还是卖不完。"
-  ],
-  "seen_at": "2026-12-08",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1112000621_122504552",
-  "title": "RTX PRO 5500，英伟达或暂停对国内发货",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-08",
-  "scope": "5500",
-  "snippets": [
-   "RTX PRO 5500，即使合规，英伟达可能也不向国内发货了。",
-   "12 月 8 日，《金融时报》援引一名数据中心高管的话：英伟达已告知国内客户，RTX PRO 5500 不太可能发货。",
-   "RTX PRO 5500 是英伟达 9 月推出的工作站级专业卡，基于 Blackwell 架构，配 84GB GDDR7 显存，定位是桌面工作站，不是数据中心卡",
-   "按同一评分换算，一张 H100 约等于 3.3 张 RTX PRO 5500，一张 B200 约等于 7.6 张。",
-   "业内估计英伟达 2027 年全球产能不超过 300 万张，规划未来一到两年生产约 600 万张。",
-   "按每张约 1.1 万美元算，千万张订单对应约 1100 亿美元——但这是意向订单，不是已经落袋的收入，真正到手的可能只有零头。"
-  ],
-  "seen_at": "2026-12-08",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1111892528_123405",
-  "title": "英伟达的缺口，正在被昇腾、平头哥、摩尔线程等国产芯片填补",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-08",
-  "scope": "context",
-  "snippets": [
-   "路透社引了四个知情人士的话，腾讯、阿里等正在改2027年的算力预算，原本买英伟达芯片和租算力的钱，有一部分转给国内厂商。",
-   "腾讯原计划2027年在英伟达芯片上至少花300亿元，现在考虑把买卡和租算力的预算最多一半转给国内供应商。",
-   "阿里更直接，吴泳铭说2027年以后，绝大部分新增AI芯片供应来自平头哥。",
-   "英伟达34%，出货降44%，华为28%，平头哥7%，昆仑芯4%，寒武纪5%。",
-   "到今年2月累计交付47万片，按IDC的口径，一季度在国内AI芯片厂商里排到第二。"
-  ],
-  "seen_at": "2026-12-09",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
-  "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
-  "publisher": "CNBC",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-08",
-  "scope": "context",
-  "snippets": [
-   "That includes two server deals worth about $150 million combined, according to a",
-   "One said manufacturers \"insisted\" two orders of Nvidia's B300 servers, worth aro",
-   "19, compliance procedures can be more stringent for Nvidia chip shipments outsid",
-   "Nvidia's website lists around 1,000 companies in its partner network, highlighti"
-  ],
-  "seen_at": "2026-12-09",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://news.mydrivers.com/1/1171/1171770.htm",
-  "title": "英伟达GPU越炒越贵！RTX 5090价格飙至5万元：涨幅超150%",
-  "publisher": "快科技",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-08",
-  "scope": "5500",
-  "snippets": [
-   "快科技12月8日消息，据报道， 随着美国加强打击通过东南亚向第三国转运受限制英伟达AI芯片的行为，第三方芯片采购商正在将目光转向欧洲，英国、法国、德国和丹麦等国",
-   "销售商透露， 英伟达RTX 5090显卡过去5个月的非官方渠道的价格从2万元上涨至5万元，涨幅达到150%。",
-   "此前获得美国出口许可的英伟达H200，以及面向专业计算市场的RTX Pro 5500，实际交付仍存在不确定性。",
-   "据国内某大型科技企业称，合计订购约200万颗RTX Pro 5500，但目前仍难以确认具体交付时间。"
-  ],
-  "seen_at": "2026-12-09",
-  "found_via": "快科技"
- },
- {
-  "url": "https://finance.yahoo.com/technology/articles/warning-nvidia-most-people-missed-203535621.html",
-  "title": "Warning for Nvidia: “Most People Missed” the New Chip Rule. Chinese Firms Use an Estimated 60% of So",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-08",
-  "scope": "context",
-  "snippets": [
-   "19 export rule gives data centers outside the US 90 days to get a license or mov",
-   "Chinese companies use an estimated 60% of Southeast Asia's computing power, so t",
-   "At 9.0x forward earnings, Nvidia already prices in more than losing those renter",
-   "19 got buried under a month of headlines about Nvidia ( NVDA:NASDAQ ) CEO Jensen",
-   "The threshold is low: SemiAnalysis puts it at about 200 GB300s, under three of N",
-   "TIKR tracks 64 analysts on Nvidia."
-  ],
-  "seen_at": "2026-12-11",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stock-facing-china-problem-050400104.html",
-  "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-08",
-  "scope": "context",
-  "snippets": [
-   "Futurum Group puts Nvidia's share of data center GPUs above 95%, against about 4",
-   "Licensing rules on its MI308 chip led to about $440 million in net inventory and",
-   "It lost another 4.98% Monday, closing at $428.69, as Nvidia's late filing added "
-  ],
-  "seen_at": "2026-12-08",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.sina.com.cn/wm/2026-12-08/doc-inkcmeei6682982.shtml",
-  "title": "英伟达 RTX PRO 5500 或无法对华供货！",
-  "publisher": "新浪财经",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-08",
-  "scope": "5500",
-  "snippets": [
-   "2026 年 12 月 8 日，据《金融时报》报道，一名数据中心高管透露，英伟达已告知中国客户，RTX PRO 5500 GPU 发货的可能性不大。",
-   "过去 5 个月，英伟达 RTX 5090 在中国的价格已从 2 万元上涨至 5 万元，涨幅达 150%。",
-   "RTX PRO 5500 是英伟达基于 Blackwell 架构推出的专业工作站 GPU，配备 84GB GDDR7 显存。",
-   "03 / 暗盘原油、黄金走高，比特币2日暴跌23%，加密货币市值跌破2万亿美元，美伊冲突传来最新消息",
-   "03 / 英伟达危机远未结束！",
-   "02 / 一笔400万元贷款牵出11个关联账户 警方破获空壳公司套贷案，受托支付风控闸门何以失守"
-  ],
-  "seen_at": "2026-12-08",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcmknf6683697.shtml",
-  "title": "英伟达GPU越炒越贵！RTX 5090价格飙至5万元：涨幅超150%",
-  "publisher": "新浪财经",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-08",
-  "scope": "5500",
-  "snippets": [
-   "快科技12月8日消息，据报道， 随着美国加强打击通过东南亚向第三国转运受限制英伟达AI芯片的行为，第三方芯片采购商正在将目光转向欧洲，英国、法国、德国和丹麦等国",
-   "销售商透露， 英伟达RTX 5090显卡过去5个月的非官方渠道的价格从2万元上涨至5万元，涨幅达到150%。",
-   "此前获得美国出口许可的英伟达H200，以及面向专业计算市场的RTX Pro 5500，实际交付仍存在不确定性。",
-   "据国内某大型科技企业称，合计订购约200万颗RTX Pro 5500，但目前仍难以确认具体交付时间。",
-   "虎牙因网络表演危害社会公德被罚2万元 违法所得587.5元被没收"
-  ],
-  "seen_at": "2026-12-09",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1111503737_122504552",
-  "title": "订单1000万、产能600万，英伟达桌面卡成国内AI训练备选方案",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-07",
-  "scope": "5500",
-  "snippets": [
-   "1000 万块 订单，对上 600 万块 产能——这个缺口，就是当下 AI 算力紧张最直白的注脚。",
-   "据三位知情人士中的一位及两位英伟达员工透露，国内公司已订购超过 1000 万块英伟达 RTX PRO 5500——一款面向桌面/工作站场景、符合现行出口规定的显",
-   "而这两位员工表示，英伟达目前的计划是未来一到两年内合计生产 600 万块。",
-   "业内高管预计单卡定价在 1.1 万美元 左右，仅这 600 万块的货值就约 660 亿美元。",
-   "这里有个绕不开的落差： 订单 1000 万，产能 600 万 。",
-   "围绕 RTX PRO 5500，英伟达还在做一件更\"重\"的事：开发配套整机架服务器，一个机架可容纳 256 颗芯片，售价约 600 万美元 （含芯片与其他部件）"
-  ],
-  "seen_at": "2026-12-08",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261207-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%A3%8E%E6%B3%A2%E5%8F%91%E9%85%B5-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E6%8B%9F%E6%94%B6%E7%B4%A7%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6",
-  "title": "英伟达风波发酵 美国国会拟收紧对华芯片出口管制",
-  "publisher": "法广",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-07",
-  "scope": "context",
-  "snippets": [
-   "提出法案的共和党参议员汤姆·科顿11月底说，就中国获取美国芯片而言，英伟达风波只是整个问题的一部分。"
-  ],
-  "seen_at": "2026-12-09",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
-  "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
-  "publisher": "CNBC",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-07",
-  "scope": "context",
-  "snippets": [
-   "Chip analyst Patrick Moorhead, who worked at AMD from 2000-2011, told CNBC, \"Unl",
-   "1 closed-door hearing, House leaders questioned Huang about his affair with Alic",
-   "2 interview that Teter couldn't give clear answers about Nvidia's export control",
-   "Nvidia holds more than 95% of the data center GPU market, while AMD has about 4."
-  ],
-  "seen_at": "2026-12-08",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF",
-  "title": "摩尔线程：摩尔线程关于面向大模型训练的20,000卡全功能GPU产品交付及智算集群点亮进展的自愿性披露公告",
-  "publisher": "巨潮资讯",
-  "source_type": "公告",
-  "published_at": "2026-12-07",
-  "scope": "context",
-  "snippets": [
-   "证券代码：688795证券简称：摩尔线程公告编号：2026-047摩尔线程智能科技（北京）股份有限公司关于面向大模型训练的20,000卡全功能GPU产品交付及智",
-   "摩尔线程智能科技（北京）股份有限公司（以下简称“公司”）全功能GPU产品MTTS5000首次在单体智算集群层面实现20,000卡交付。",
-   "终端客户通过OEM及经销渠道向公司下达订单，公司主要提供基于MTTS5000的全功能GPU产品。",
-   "根据公司经营情况统计，公司就该项目累计订单对应的GPU产品数量已达20,000卡，相关订单涉及产品已全部完成交付。"
-  ],
-  "seen_at": "2026-12-11",
-  "found_via": "巨潮公告"
- },
- {
-  "url": "https://news.ifeng.com/c/8yfXvP3QSdM",
-  "title": "华为昇腾概念炒出“7天5板”！深圳华强：AI算力收入占比不足0.4%",
-  "publisher": "凤凰网",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-07",
-  "scope": "context",
-  "snippets": [],
-  "seen_at": "2026-12-09",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://cj.sina.com.cn/articles/view/1651428902/626ece2602001md5o",
-  "title": "华为昇腾概念股狂飙，谁在“借光”？",
-  "publisher": "新浪财经",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-07",
-  "scope": "context",
-  "snippets": [
-   "蓝鲸新闻12月4日讯（记者 徐甘甘） “我们并不愿意蹭华为的热点，我们也是按照监管的要求，相关采购的金额确实是不足1000万的。",
-   "华胜天成：向华为供货不足100万元",
-   "12月2日晚间，华胜天成发布股票交易异常波动公告，主动交代了一组数字：前三季度向华为直接采购智算服务器不足1000万元，向华为供货不足100万元。",
-   "就在异动公告发布日次，也即12月3日，蓝鲸新闻就 企查查 一则数据向公司求证：根据《zycgr21071303存储服务器采购项目中标公告》，北京华胜天成科技股份",
-   "随后华胜天成证券部进一步解释：“我们并不愿意蹭华为的热点，我们也是按照监管的要求，相关（采购）的金额确实是不足1000万的。",
-   "智明达凭借昇腾APN钻石合作伙伴这一身份实现4天3板涨幅79.4%，但在12月2日晚间发布的《关于股票交易风险提示性公告》中没有介绍与华为合作的具体金额，但提示"
-  ],
-  "seen_at": "2026-12-09",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://news.qq.com/rain/a/20261207A06FIT00",
-  "title": "黄仁勋再遭羞辱式逼问：20秒告诉我 美国为什么要向中国卖芯片",
-  "publisher": "腾讯新闻",
-  "source_type": "公众号",
-  "published_at": "2026-12-06",
-  "scope": "context",
-  "snippets": [
-   "快科技12月7日消息，据报道， 近日英伟达CEO黄仁勋出席 美国参议院银行、住房和城市事务委员会 听证会。"
-  ],
-  "seen_at": "2026-12-07",
-  "found_via": "Bing 新闻"
  }
 ]

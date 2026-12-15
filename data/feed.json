@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T07:20:00+08:00",
-  "agent": "cloud-routine",
+  "updated_at": "2026-12-14T23:36:17+08:00",
+  "agent": "actions-sweep+cloud-routine",
   "searched": [
     "RTX Pro 5500 China shipment Nvidia",
     "RTX PRO 5500 交付 现货 报价 12月",
@@ -496,7 +496,7 @@
       "published_at": "2026-12-08",
       "found_via": "Bing 新闻",
       "snippet": "Nvidia (NASDAQ:NVDA) has reportedly informed Chinese customers that shipments of its RTX Pro 5500 chips are unlikely to proceed, according to a Financial Times ",
-      "seen_at": "2026-12-11"
+      "seen_at": "2026-12-12"
     },
     {
       "title": "Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe",
@@ -751,14 +751,6 @@
   ],
   "mentions": [],
   "heat": {
-    "2026-11-12": {
-      "media": 4,
-      "wechat": 3
-    },
-    "2026-11-13": {
-      "media": 8,
-      "wechat": 0
-    },
     "2026-11-14": {
       "media": 2,
       "wechat": 1
@@ -856,11 +848,19 @@
       "wechat": 1
     },
     "2026-12-10": {
-      "media": 4,
+      "media": 5,
       "wechat": 0
     },
     "2026-12-11": {
-      "media": 1,
+      "media": 6,
+      "wechat": 0
+    },
+    "2026-12-12": {
+      "media": 4,
+      "wechat": 0
+    },
+    "2026-12-13": {
+      "media": 2,
       "wechat": 0
     }
   },
@@ -869,7 +869,7 @@
     "text": "72小时内没有新的5500价格或交付消息。FT称英伟达已告知中国客户5500不太可能发货，微盟约8.6万-8.65万元仍是唯一公开合同价。下个节点是12月17日卢特尼克作证，年底前首批数千颗能否到货也待确认。"
   },
   "sweep": {
-    "date": "2026-12-12",
+    "date": "2026-12-14",
     "candidates": 1,
     "read": 0,
     "added": [],
