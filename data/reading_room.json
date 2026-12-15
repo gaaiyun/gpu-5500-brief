@@ -1,5 +1,382 @@
 [
  {
+  "url": "https://www.tweaktown.com/rss/click/news/115300/?c=news-mf",
+  "title": "NVIDIA reportedly halts shipments of four export-compliant GPUs to China, putting $35B in RTX PRO 55",
+  "publisher": "TweakTown",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-16",
+  "scope": "5500",
+  "snippets": [
+   "NVIDIA has reportedly paused China shipments of four GPUs it could legally expor",
+   "The move puts more than $35 billion in reported RTX PRO 5500 orders on hold;",
+   "The suspension covers four NVIDIA GPUs: the L20, RTX PRO 5000, the RTX PRO 6000D",
+   "Beyond individual cards, Reuters reports NVIDIA also told customers it canceled ",
+   "In October , ByteDance, Alibaba, and Tencent alone reportedly ordered more than ",
+   "Commercial deliveries of the RTX PRO 5500 were originally slated to begin in Q1 "
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "TweakTown"
+ },
+ {
+  "url": "https://www.techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china",
+  "title": "NVIDIA Halts RTX PRO 5500 and RTX PRO 6000D Shipments to China",
+  "publisher": "TechPowerUp",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-16",
+  "scope": "5500",
+  "snippets": [
+   "RTX PRO 5500",
+   "Nov 13th 2026 NVIDIA Allegedly Engineered Scarcity By Funding AI Startups To Buy",
+   "Nov 3rd 2026 NVIDIA GeForce RTX 50-Series Scheduled for up to $500 Price Hike Th",
+   "Oct 10th 2026 NVIDIA Reportedly Ending the RTX 5090, Reserves GB202 Silicon for ",
+   "Mar 30th 2026 NVIDIA Readies Rubin-based GeForce RTX 60-series with Massive RT P",
+   "Jan 16th 2026 NVIDIA Reportedly Ends GeForce RTX 5070 Ti Production, RTX 5060 Ti"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225727788.PDF",
+  "title": "神州数码：关于子公司签署日常经营合同的自愿性公告",
+  "publisher": "巨潮资讯",
+  "source_type": "公告",
+  "published_at": "2026-12-16",
+  "scope": "context",
+  "snippets": [
+   "一、合同签署概况近日，神州数码集团股份有限公司（以下简称“公司”）下属控股子公司北京神州鲲泰信息技术有限公司与北京天翼星联科技有限公司签订了《销售合同》，就银保",
+   "成立日期：2012年2月29日注册资本：3500万元人民币经营范围：技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广；",
+   "2023-2025年三个会计年度，公司及子公司向其销售业务含税金额为人民币75.50万元，自2026年1月1日至今不存在类似销售业务。",
+   "三、合同的主要内容卖方：北京神州鲲泰信息技术有限公司买方：北京天翼星联科技有限公司1、合同金额：87,055,151.12元（含税），数量388台2、合同交易内",
+   "3、付款条款：买方以银行转帐方式支付货款，卖方收到货款后向买方交付等值合法的发票。",
+   "逾期30天仍未付清货款的，卖方可停止发货、要求买方返还已交付货物，同时买方须向卖方支付合同总价款30%的违约金。"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "巨潮公告"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-halts-china-shipments-185149730.html",
+  "title": "Nvidia Reportedly Halts China Shipments of Export-Compliant AI Chips",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-16",
+  "scope": "5500",
+  "snippets": [
+   "A Separate Case for the RTX Pro 5500",
+   "The RTX Pro 5500 cancellation carries a distinct explanation tied to aggregate c",
+   "Reuters' sources say Nvidia also canceled planned small-scale December shipments",
+   "A proposed rack system built around the RTX Pro 5500 would have produced aggrega",
+   "$35 Billion Worth of Orders in Question",
+   "Reuters previously reported that ByteDance, Alibaba, and Tencent had placed orde"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
+  "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro",
+  "publisher": "Tom's Hardware",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-15",
+  "scope": "5500",
+  "snippets": [
+   "According to Reuters , Nvidia has stopped shipments of the L20, RTX Pro 5000, an",
+   "Meanwhile, shipments of RTX Pro 5500 servers, equipped with 256 GPUs, were repor",
+   "Reuters reports that the company’s revenue from its customers whose headquarters",
+   "Although it is unclear if the cancelation only affects the rack-mounted RTX Pro ",
+   "But despite the bans being in place for over four years, there are still reports"
+  ],
+  "seen_at": "2026-12-15",
+  "found_via": "Tom's Hardware"
+ },
+ {
+  "url": "https://www.techspot.com/news/114968-nvidia-suspends-shipments-several-ai-chips-china-amid.html",
+  "title": "Nvidia suspends shipments of several AI chips to China amid mounting scrutiny",
+  "publisher": "www.techspot.com",
+  "source_type": "其他",
+  "published_at": "2026-12-15",
+  "scope": "5500",
+  "snippets": [
+   "According to Reuters , which cited two people familiar with the matter, Nvidia i",
+   "The anonymous sources also said that Nvidia told customers it had canceled small",
+   "One of the sources said Nvidia had planned to sell rack-scale systems packing 25",
+   "Nvidia had expected to start commercial shipments of the RTX Pro 5500 in the fir",
+   "Reuters reported in October that Chinese tech giants ByteDance, Alibaba, and Ten",
+   "The RTX Pro 5500"
+  ],
+  "seen_at": "2026-12-15",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1115217581_128075",
+  "title": "英伟达通知中国客户暂停L20、RTX Pro 5000、RTX Pro 5500和RTX Pro 6000D四款合 ...",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-15",
+  "scope": "5500",
+  "snippets": [
+   "2026年12月15日，两条消息在同一天进入产业视野：路透社报道，英伟达已通知中国客户暂停四款符合美国出口规则的AI芯片出货；",
+   "据路透社12月15日报道，此次暂停涉及L20、RTX Pro 5000、RTX Pro 5500和RTX Pro 6000D。",
+   "知情人士称，英伟达已取消原定12月进行的RTX Pro 5500小批量出货，该产品原计划2027年第一季度开始商业交付。",
+   "此前报道显示，字节跳动、阿里巴巴和腾讯订购了超过300万张RTX Pro 5500，按此前报价合计超过350亿美元。",
+   "英伟达财务数据显示，在截至2026年10月25日的季度里，中国内地和中国香港客户带来的收入升至110.5亿美元，上年同期为29.7亿美元，中国市场在其营收体系中",
+   "自2022年美国限制先进芯片对华销售以来，英伟达主要向中国市场提供符合出口法规、性能相对较低的产品。"
+  ],
+  "seen_at": "2026-12-15",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1115112048_122014422",
+  "title": "突发！英伟达暂停向中国供应 L20、RTX Pro 5000/5500、RTX Pro 6000D",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-15",
+  "scope": "context",
+  "snippets": [
+   "2026 年 12 月 15 日，《路透社》报道，英伟达已通知中国客户，将暂停向中国供应多款符合美国出口管制规定的 AI 芯片。",
+   "英伟达还通知客户，已取消原定于今年 12 月进行的新款 RTX Pro 5500 小批量发货计划。",
+   "英伟达此前预计，RTX Pro 5500 将于 2027 年第一季度开始商业交付。",
+   "根据英伟达财报，在截至 2026 年 10 月 25 日的季度内，来自总部位于中国内地及香港的客户的营收从上年同期的 29.7 亿美元增至 110.5 亿美元。"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
+  "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
+  "publisher": "南华早报",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-15",
+  "scope": "5500",
+  "snippets": [
+   "The suspension covered the L20, RTX Pro 5000, RTX Pro 5500 and RTX Pro 6000D pro"
+  ],
+  "seen_at": "2026-12-15",
+  "found_via": "南华早报科技"
+ },
+ {
+  "url": "https://www.huxiu.com/article/4913567.html",
+  "title": "DeepSeek用华为卡，摆脱英伟达依赖",
+  "publisher": "虎嗅",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-15",
+  "scope": "context",
+  "snippets": [
+   "117.9元是按实际处理的Token量和闲时API价格折算的收入。",
+   "据DeepSeek披露，新版V4.1 Flash（1214）由英伟达GPU和华为昇腾950DT联合训练。",
+   "2024年7月，梁文锋在接受媒体采访时谈到，英伟达能看到下一代的技术趋势，手里有路线图。",
+   "当时，DeepSeek用的是英伟达的H800。",
+   "同样按照闲时价格折算，另一款未具名的竞品单卡每小时收入为318.1元。",
+   "等到下一代V5版本，也许DeepSeek就可以全面摆脱英伟达。"
+  ],
+  "seen_at": "2026-12-15",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.huxiu.com/article/4913564.html",
+  "title": "大厂暗线：台前争AI，台下抢芯片",
+  "publisher": "虎嗅",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-15",
+  "scope": "context",
+  "snippets": [
+   "12月2日，路透社披露，腾讯、阿里巴巴和字节跳动正在调整2027年的算力采购预算，将原本用于购买英伟达芯片及相关算力服务的部分资金，转向国内供应商。",
+   "据知情人士透露，腾讯原计划明年至少投入300亿元采购英伟达芯片，目前正考虑将相关采购及租赁预算的至多一半转向国内供应商。",
+   "更值得关注的是，阿里仍然维持2030年云业务外部收入达到1000亿美元的长期目标，而这一目标背后的AI基础设施规划，本身就建立在平头哥国产芯片供应链计划之上。"
+  ],
+  "seen_at": "2026-12-15",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.epochtimes.com/gb/26/12/15/n14907498.htm",
+  "title": "消息：英伟达暂停向中国供应4款合规AI芯片",
+  "publisher": "www.epochtimes.com",
+  "source_type": "其他",
+  "published_at": "2026-12-15",
+  "scope": "5500",
+  "snippets": [
+   "【大纪元2026年12月15日讯】（大纪元记者赵凤华综合报导）据知情人士透露，英伟达（Nvidia）已暂停向中国发运多款符合美国出口管制规定的AI芯片。",
+   "据路透社引述两名知情人士的消息报导，英伟达这次暂停发货涉及四款产品，包括L20、RTX Pro 5000以及RTX Pro 6000D。",
+   "知情人士透露，英伟达还告知中国的客户，已取消原定于12月对新开发的RTX Pro 5500的小规模发货。",
+   "这批芯片原定于2027年第一季开始商业交付。",
+   "其中一名知情人士说，英伟达原本计划销售由256张RTX Pro 5500组成的机架级系统，但客户已被告知这一产品被取消。",
+   "路透社10月曾报导，字节跳动（ByteDance）、阿里巴巴与腾讯已向英伟达订购了超过300万张RTX Pro 5500显卡，总价值超过350亿美元。"
+  ],
+  "seen_at": "2026-12-15",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+  "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters",
+  "publisher": "CNBC",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-15",
+  "scope": "context",
+  "snippets": [
+   "Nvidia also told customers it cancelled planned December small-scale shipments o",
+   "Nvidia had planned to sell rack-level systems linking 256 RTX Pro 5500 cards, bu",
+   "The company had expected commercial deliveries of the RTX Pro 5500 to begin in t",
+   "Chinese technology giants ByteDance, Alibaba and Tencent had ordered more than 3",
+   "Revenue from customers headquartered in China and Hong Kong rose to $11.05 billi",
+   "The scandal led ​to Jensen Huang's resignation last month before Nvidia's board "
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://videocardz.com/newz/nvidia-reportedly-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china",
+  "title": "NVIDIA reportedly halts RTX PRO 5500 and RTX PRO 6000D shipments to China",
+  "publisher": "VideoCardz",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-15",
+  "scope": "5500",
+  "snippets": [
+   "According to Reuters, citing two people familiar with the situation, NVIDIA has ",
+   "The company has also canceled planned December shipments of its new RTX PRO 5500",
+   "The RTX PRO 5500 was introduced in September as a new high-end workstation GPU w",
+   "NVIDIA was expected to begin commercial shipments in the first quarter of 2027, ",
+   "As we reported last month , Chinese companies had reportedly ordered more than 6",
+   "ByteDance, Alibaba and Tencent alone accounted for more than 3 million units, va"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225728883.PDF",
+  "title": "创业黑马：关于签署日常经营重大合同的公告",
+  "publisher": "巨潮资讯",
+  "source_type": "公告",
+  "published_at": "2026-12-15",
+  "scope": "context",
+  "snippets": [
+   "一、合同签署情况创业黑马科技集团股份有限公司（以下简称“公司”）于2026年12月15日召开第四届董事会第二十八次会议，审议通过了《关于公司签署日常经营重大合同",
+   "根据《深圳证券交易所创业板股票上市规则》《深圳证券交易所上市公司自律监管指引第2号——创业板上市公司规范运作》及《公司章程》等相关规定，上述订单属于公司日常经营",
+   "鉴于订单金额占公司最近一个会计年度经审计主营业务收入的比例超过100%，且绝对金额接近2亿元，公司董事会为了充分保障公司及全体股东的合法权益，确保合同流程的严谨",
+   "二、交易对手方介绍因交易对方信息及具体细节涉及商业机密，完整披露交易具体信息（包括客户名称、报价单定价原则、设备型号等）可能引发违约风险、造成不当竞争，损害公司",
+   "5、违约责任合同对乙方的产品交付延期违约，以及对甲方的服务费支付延期违约，均订立了相应的违约责任处罚条款；",
+   "证券代码：300688证券简称：创业黑马公告编号：2026-069如服务性能、部署质量、运行稳定性等指标未达约定标准且经整改仍无法满足要求，客户有权依约解除相应"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "巨潮公告"
+ },
+ {
+  "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225728881.PDF",
+  "title": "智云股份：关于控股子公司签署日常经营重大销售合同的公告",
+  "publisher": "巨潮资讯",
+  "source_type": "公告",
+  "published_at": "2026-12-15",
+  "scope": "context",
+  "snippets": [
+   "三、合同的主要内容甲方：Z公司乙方：深圳市智云联捷信息运营有限公司（一）合同基本内容乙方根据合同约定向甲方提供高性能服务器及配套定制化设备服务，合同含税总金额为",
+   "大连智云自动化装备股份有限公司-4-四、合同对公司的影响本次合同的签署是公司在触控显示模组自动化设备主业基础上，依托自身在原有领域积累的工程、供应链及智能化技术",
+   "3、算力业务系公司拓展的业务板块，目前尚处于起步建设阶段，相关运营管理体系、专业团队及供应链配套仍在持续完善中。"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "巨潮公告"
+ },
+ {
+  "url": "https://news.qq.com/rain/a/20261215A0AQKD00",
+  "title": "突发！英伟达暂停4款合规GPU对华出货",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-15",
+  "scope": "5500",
+  "snippets": [
+   "12月15日消息，据路透社报道，两名知情人士透露，英伟达已通知中国客户，暂停向中国市场交付多款符合美国 出口管制 规定的AI芯片，包括 L20 、 RTX PR",
+   "超350亿美元潜在订单面临变数",
+   "此次暂停出货的产品当中，最值得关注的是RTX PRO 5500。",
+   "RTX PRO 5500原本是一款面向专业工作站市场开发的产品，并非针对大规模AI数据中心设计的 旗舰级加速器 。",
+   "据路透社今年10月20日独家报道，字节跳动、阿里巴巴和腾讯已经订购了超过300万张RTX PRO 5500 显卡 ，按照每张约11400美元的价格计算，潜在订单",
+   "如果算上其他中国客户，RTX PRO 5500在中国市场的订单总量已经超过600万张。"
+  ],
+  "seen_at": "2026-12-15",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://news.qq.com/rain/a/20261215A0AIZY00",
+  "title": "英伟达涉中企订单逾350亿美元",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-15",
+  "scope": "5500",
+  "snippets": [
+   "观点网讯： 12月15日，英伟达(NVDA.US)已告知中国客户，将暂停交付多款符合美国 出口管制 规定的 AI芯片 。",
+   "据悉，此次暂停交付涉及四款产品，包括 L20 、 RTX Pro 5000 及 RTX Pro 6000D ，这些芯片主要用于运行 AI模型 。",
+   "英伟达 还向客户表示，已取消其新开发的 RTX Pro 5500 原定于12月进行的小规模付运。",
+   "英伟达原本预期RTX Pro 5500将于明年首季开始商业交付。",
+   "另据报道消息， 字节跳动 、 阿里巴巴 及 腾讯 已订购逾300万块RTX Pro 5500，总标价超过350亿美元。"
+  ],
+  "seen_at": "2026-12-15",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://news.mydrivers.com/1/1173/1173486.htm",
+  "title": "英伟达暂停对华供应多款GPU！L20、RTX Pro 5000等合规芯片也被叫停",
+  "publisher": "快科技",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-15",
+  "scope": "5500",
+  "snippets": [
+   "快科技12月15日消息，据报道， 英伟达已通知中国客户，暂停供应多款符合美国出口管制规定的AI芯片。",
+   "除了上述四款产品， 英伟达还取消了新款RTX Pro 5500原定于12月进行的小批量出货计划。",
+   "该产品此前预计于2027年第一季度开始商业交付。",
+   "在截至2026年10月25日的季度中，中国大陆及香港客户贡献营收110.5亿美元（约合人民币737.9亿元），高于去年同期的29.7亿美元（约合人民币198.4",
+   "英伟达海外GPU只租不卖 下财年营收预计少246亿美元",
+   "1毫秒就能定位芯片：严防英伟达GPU入华"
+  ],
+  "seen_at": "2026-12-15",
+  "found_via": "快科技"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/trump-makes-case-selling-ai-161201884.html",
+  "title": "Trump Makes His Case for Selling AI Chips to China",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-15",
+  "scope": "context",
+  "snippets": [
+   "Nvidia's $130 billion fourth-quarter outlook already assumes zero China data cen",
+   "AMD fell 3% to $409 the same day, and it faces the same export-rule policy risk ",
+   "NVIDIA ( NASDAQ:NVDA ) closed at $123.62, down 3.07%.",
+   "That was its lowest close since May 12, 2025, and it left the company with a $2.",
+   "25, Nvidia sold more than $11 billion worth of products to China, including Hong",
+   "Since then, Nvidia has stopped H200 shipments to China and isn't seeking license"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-ai-115526807.html",
+  "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-15",
+  "scope": "5500",
+  "snippets": [
+   "According to Reuters , Nvidia has stopped shipments of the L20, RTX Pro 5000, an",
+   "Meanwhile, shipments of RTX Pro 5500 servers, equipped with 256 GPUs, were repor",
+   "Reuters reports that the company's revenue from its customers whose headquarters",
+   "Although it is unclear if the cancelation only affects the rack-mounted RTX Pro ",
+   "But despite the bans being in place for over four years, there are still reports"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-pullback-reaches-chips-154600508.html",
+  "title": "Nvidia’s China pullback reaches chips used to train smaller AI models",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-15",
+  "scope": "context",
+  "snippets": [
+   "The two sources said the chipmaker also told customers it had canceled small-sca",
+   "Nvidia had expected commercial deliveries of the chip to begin in the first quar",
+   "One source said customers were told the chipmaker had canceled plans to sell rac"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.huxiu.com/article/4913211.html",
   "title": "英伟达的中国生意，谁能接住？",
   "publisher": "虎嗅",
@@ -33,6 +410,24 @@
    "Modder Combines NVIDIA Reflex 2 Frame Warp With 6X Frame Generation In Cyberpunk"
   ],
   "seen_at": "2026-12-14",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://news.qq.com/rain/a/20261214A0GN4900",
+  "title": "英伟达、华为昇腾联合训练！DeepSeek新一代模型曝光，能力升级不止 ...",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-14",
+  "scope": "context",
+  "snippets": [
+   "这一次，它首次明确披露新模型由英伟达与 华为 昇腾950DT 联合训练，同时将升级重点放在自主操作电脑、执行复杂任务和 递归自我改进 上。",
+   "DeepSeek V4.1 Flash通过英伟达和昇腾950DT联合训练。",
+   "可以说是众望所归， 凤凰网科技先前已经从行业人士处了解到，DeepSeek正在尝试用昇腾950DT进行训练，但由于 精度 层面还有一定差距，DeepSeek采取",
+   "从 昇腾平台 的软件适配、 计算与通信库开源 ，到128卡昇腾 超节点 联合优化，双方的关系已经超越了简单的 芯片采购 和 模型部署 。",
+   "DeepSeek明确披露，V4.1 Flash由 英伟达 和昇腾950DT联合训练。",
+   "而这三件事，恰好在V4.1-Flash-1214中形成了联系：昇腾950DT与英伟达提供训练算力，Agent框架提供执行环境，模型自身的工程能力则指向研发基础设"
+  ],
+  "seen_at": "2026-12-15",
   "found_via": "Bing 新闻"
  },
  {
@@ -79,7 +474,7 @@
    "华为昇腾950DT单芯片显存144GB，带宽4TB/s，都只有英伟达B300（GB300机柜中的单颗GPU）的一半。",
    "《财经》从部分算力厂商了解到，在实际使用中，昇腾950DT的推理单卡性能已超过英伟达H200系列，但仍落后于B200、B300系列。"
   ],
-  "seen_at": "2026-12-14",
+  "seen_at": "2026-12-16",
   "found_via": "Bing 新闻"
  },
  {
@@ -217,7 +612,7 @@
    "据21财经雷达，12月12日，华为官方“心声社区”刊登轮值董事长徐直军在“2026全球核心供应伙伴大会”上题为《同心聚力，智创未来》的致辞。",
    "招商证券 指出，腾讯、阿里巴巴和字节跳动正将2027年部分英伟达芯片及算力服务预算转向国产方案，为国内供应商的订单预期提供支撑。"
   ],
-  "seen_at": "2026-12-14",
+  "seen_at": "2026-12-15",
   "found_via": "Bing 新闻"
  },
  {
@@ -228,7 +623,7 @@
   "published_at": "2026-12-12",
   "scope": "context",
   "snippets": [],
-  "seen_at": "2026-12-14",
+  "seen_at": "2026-12-15",
   "found_via": "Bing 新闻"
  },
  {
@@ -246,7 +641,7 @@
    "《和解协议》主要内容如下：（一）合同解除的确认双方一致确认《采购合同》及《补充协议》（以下合称“原协议”）于2026年12月1日解除。",
    "（二）付款安排行云科技按以下金额及时间节点向公司退还订金合计人民币贰亿陆仟陆佰捌拾捌万元整（¥266,880,000.00元）、支付补偿款人民币伍仟零贰拾万元整"
   ],
-  "seen_at": "2026-12-14",
+  "seen_at": "2026-12-15",
   "found_via": "巨潮公告"
  },
  {
@@ -263,392 +658,5 @@
   ],
   "seen_at": "2026-12-12",
   "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcvtyt4518063.shtml",
-  "title": "华为最新发文：昇腾发货量突破百万，未来五年有望十倍增长",
-  "publisher": "新浪财经",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-12",
-  "scope": "context",
-  "snippets": [
-   "在华为2026全球核心供应伙伴大会上，华为轮值董事长徐直军在题为“同心聚力，智创未来”的致辞中透露，华为今年经营规模有望突破历史最高值，超过万亿元人民币，整体好",
-   "此次徐直军首次在供应伙伴大会上披露昇腾2026年发货量突破百万，并给出了未来五年增长10倍的预期。",
-   "他透露，鸿蒙终端已经突破1亿台，但受到存储价格大幅上涨及全球消费低迷影响，华为预计明后年终端业务可能面临暂时困难。",
-   "未来五年能否实现10倍增长，除了芯片性能持续提升，还取决于先进制造、关键物料和整个供应链体系能否跟上需求。",
-   "10 / 英伟达宣布：黄仁勋基本年薪降至1美元，丧失价值上亿美元期权"
-  ],
-  "seen_at": "2026-12-14",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1113498380_122656896",
-  "title": "碾压英伟达！华为芯片再开源，欧美集体变脸，中国算力机会来了",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-11",
-  "scope": "context",
-  "snippets": [
-   "伯恩斯坦全球半导体研究负责人常年稳居全美半导体分析师排名首位，早年曾长期发布看空老牌芯片巨头英特尔的报告，直到英特尔股价累计下跌70%、跌至30美元附近才停止看",
-   "测算结果显示，华为昇腾950DT在满负荷运行状态下每小时可以产生118元营业收入，而英伟达主力旗舰GB200每小时可以产生318元营业收入。",
-   "但对比两款芯片的出厂技术规格就会发现关键差异，昇腾950DT的FP8理论峰值算力只有英伟达GB200的20%。",
-   "按照传统理论算力比例推算，华为单卡每小时最多只能赚取63.6元，但实际运行却赚到了118元，达到英伟达单卡收入的37%，恰好是其纸面算力比例的1.85倍。",
-   "由于美国禁止高端高带宽内存向中国出口，伯恩斯坦直接假设华为采购相关内存组件的价格高达国际正常批发价的整整5倍；",
-   "同时英伟达GB200服务器机柜同样被美国政府禁止直接对华销售，国内企业通过特殊渠道层层转手采购并承担高额合规成本，导致整台机柜在中国市场的实际到手总价飙升至美国"
-  ],
-  "seen_at": "2026-12-12",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1113472279_122575089",
-  "title": "六年前69亿美元收购被翻旧账，英伟达被曝曾向中国作秘密承诺！",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-11",
-  "scope": "context",
-  "snippets": [
-   "据彭博社12月7日报道，英伟达当年为了获得中国监管部门对其收购以色列芯片公司迈络思的批准，曾向中方作出过相关保证。",
-   "英伟达在2019年宣布收购迈络思，交易金额约为69亿美元，也有报道称约70亿美元，并于2020年完成。",
-   "据报道，英伟达自2026年4月起已有资格申请解除相关条件，但在监管部门正式解除之前，这些条件依然具有约束力。",
-   "面对质询，英伟达首席执行官黄仁勋在12月3日的参议院听证会上回应称，这是一份“非公开协议”，而不是所谓的“秘密协议”。",
-   "2024年12月，中国对英伟达启动反垄断调查。"
-  ],
-  "seen_at": "2026-12-11",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225722831.PDF",
-  "title": "行云科技：关于公司日常经营合同解除的进展公告",
-  "publisher": "巨潮资讯",
-  "source_type": "公告",
-  "published_at": "2026-12-11",
-  "scope": "context",
-  "snippets": [
-   "证券代码：300209证券简称：行云科技公告编号：2026-162行云科技股份有限公司关于公司日常经营合同解除的进展公告一、合同签署及履行概况行云科技股份有限公",
-   "截至本公告披露日，公司已退还迈信林8,000万元。",
-   "三、公司于2026年12月10日与华禹智能《质押合同》的主要内容甲方：深圳华禹智能有限公司乙方：行云科技股份有限公司1.被担保债权与担保范围：本合同所担保的主债",
-   "2.质押财产：甲方以其合法所有的动产（包括AI高性能服务器、显卡模组等）为乙方设立质押担保（以下简称“质押财产”），质押财产的实际价值以交付时点验货及评估结果为",
-   "3.违约责任：甲方未按约交付质押财产、擅自处分质押财产或者作出虚假陈述保证的，乙方有权要求甲方限期改正、补充担保，或者直接行使本合同约定的质权，甲方并应赔偿乙方",
-   "四、公司于2026年12月11日与迈信林《和解协议》的主要内容甲方：江苏迈信林航空科技股份有限公司乙方：行云科技股份有限公司1.合同解除确认：双方一致确认《采购"
-  ],
-  "seen_at": "2026-12-14",
-  "found_via": "巨潮公告"
- },
- {
-  "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225720082.PDF",
-  "title": "金刚光伏：关于签署日常经营重大合同的公告",
-  "publisher": "巨潮资讯",
-  "source_type": "公告",
-  "published_at": "2026-12-11",
-  "scope": "context",
-  "snippets": [
-   "特别提示：1、采购与交付风险：本次合同所涉及的服务器产品核心部件及配套需向外部供应商采购，采购环节存在受供应商产能紧张、交付周期延长、价格波动等多重因素制约，导",
-   "一、合同签署情况甘肃金刚光伏股份有限公司（以下简称“公司”）全资孙公司北京金刚数海智算科技有限公司（以下简称“北京金刚”）向算力客户C分批次交付高性能服务器并签",
-   "2、付款方式：本合同含税总金额15,912.96万元，合同签订后2个工作日内，甲方向乙方支付预付款，该预付款分两笔等额抵扣，分别在对应批次应付货款中抵扣，甲方于",
-   "3、货物交付：乙方根据合同约定分批次交付全部产品。",
-   "5、违约责任：（1）乙方逾期发货，按未交付产品总价日万分之二支付违约金；",
-   "同时，公司可围绕客户4差异化算力部署需求，提供从方案设计、整机集成、交付实施到运维保障的全流程服务，有助于深化与客户的业务合作、巩固优质客户资源，为后续算力业务"
-  ],
-  "seen_at": "2026-12-14",
-  "found_via": "巨潮公告"
- },
- {
-  "url": "https://finance.yahoo.com/technology/articles/nvidia-made-chips-available-carve-174217074.html",
-  "title": "Nvidia Made Chips Available to “a Carve Out That Was Selling to China,” Says Mike Pence. It Warns of",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-11",
-  "scope": "context",
-  "snippets": [
-   "8 alleges that a Chinese executive worked with Super Micro's co-founder to send ",
-   "Former Vice President Mike Pence said the next day that it's growing \"more and m",
-   "Nvidia earned $65.3 billion of GAAP net income in its October quarter, so it can",
-   "What to watch: the defense bill's final export language and Nvidia's late-Februa",
-   "It came the same day Nvidia filed its delayed 10-Q , which warns of possible fin",
-   "TIKR tracks 65 analysts on Nvidia."
-  ],
-  "seen_at": "2026-12-14",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvyhi2914145.shtml",
-  "title": "今年经营规模万亿元在望！华为昇腾卖爆了：发货量已突破百万 ...",
-  "publisher": "新浪财经",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-11",
-  "scope": "context",
-  "snippets": [
-   "12月12日，《每日经济新闻》记者获悉，华为总裁办电子邮件近日发布了华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。",
-   "华为将整合数据中心产品化设计、交付和运维经验，以及数字能源在供配电、液冷等方面的研发，打造AIDC（人工智能数据中心）整体解决方案，并推进800V直流供电解决方",
-   "10 / 英伟达宣布：黄仁勋基本年薪降至1美元，丧失价值上亿美元期权"
-  ],
-  "seen_at": "2026-12-12",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvtyq5506798.shtml",
-  "title": "华为徐直军：今年营收有望超过万亿元，昇腾发货量突破百万",
-  "publisher": "新浪财经",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-11",
-  "scope": "context",
-  "snippets": [
-   "12月12日，华为“心声社区”公布了华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞，徐直军表示，华为经受住了最严峻的考验，今年公司经营稳健，规模",
-   "——徐直军在“2026全球核心供应伙伴大会”上的致辞",
-   "5、 坚持诚信廉洁，夯实阳光采购根基。",
-   "10 / 英伟达宣布：黄仁勋基本年薪降至1美元，丧失价值上亿美元期权"
-  ],
-  "seen_at": "2026-12-12",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1113355066_122481562",
-  "title": "谁会成为中国版的 \"英伟达\"？很有可能不是华为，而是这家公司！",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-10",
-  "scope": "context",
-  "snippets": [
-   "一家 2025 年全年还净亏损约 10.01 亿元的公司，2026 年前三季度突然实现归母净利润 3769.73 万元。",
-   "12 月 6 日晚间，摩尔线程公告，全功能 GPU 产品 MTT S5000 首次在单体智算集群层面实现 2 万卡交付。",
-   "据财联社数据，2026 年前三季度营收 32.89 亿元，同比增长 319.15%，归母净利润 3769.73 万元，扭亏为盈；",
-   "第三季度单季营收 15.52 亿元，同比增长 1773.92%，归母净利润 4926.04 万元。",
-   "3769.73 万元净利润对照 1542 亿市值谈不上赚钱，它真正的信号是公司从 \"持续烧钱研发\" 切到 \"规模化商业交付\"。",
-   "研发曾吃掉营收的 86.68%，这种强度下报表转正，说明交付规模开始摊薄固定成本，商业模式跑通第一轮。"
-  ],
-  "seen_at": "2026-12-11",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261210-%E6%B0%91%E8%B0%83-%E8%BF%91%E5%8D%8A%E7%BE%8E%E5%9B%BD%E6%B0%91%E4%BC%97%E8%AE%A4%E4%B8%BA%E9%BB%84%E4%BB%81%E5%8B%8B%E4%B8%8D%E5%BA%94%E9%87%8D%E6%8E%8C%E8%8B%B1%E4%BC%9F%E8%BE%BE",
-  "title": "民调：近半美国民众认为黄仁勋不应重掌英伟达",
-  "publisher": "法广",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-10",
-  "scope": "context",
-  "snippets": [
-   "根据美国政治新闻网站Politico公布的最新民调，47%的受访者认为黄仁勋不应重新出任英伟达执行长，只有28%认为他回任是正确决定。",
-   "在自认属于“让美国再次伟大”（MAGA）阵营的特朗普支持者中，50%认为黄仁勋重新领导英伟达是正确决定，31%则认为他不应回任。"
-  ],
-  "seen_at": "2026-12-11",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225719593.PDF",
-  "title": "特锐德：关于签订算力中心项目合同的公告",
-  "publisher": "巨潮资讯",
-  "source_type": "公告",
-  "published_at": "2026-12-10",
-  "scope": "context",
-  "snippets": [
-   "青岛特锐德电气股份有限公司（以下简称“公司”或“特锐德”）全资公司川开电气有限公司（以下简称“川开电气”）与互联网企业B，于近日签署了算力中心电力模块设备集中采",
-   "二、协议的主要内容1、合作双方甲方：互联网企业B乙方：川开电气有限公司2、合同金额合同总金额预估为5.5亿元~5.8亿元（含税），实际合同总价以实际生效订单为准",
-   "其中，公司的SST借力于特来电HVDC的架构设计能力、成熟的数字化规模化制造能力、稳定的供应链能力，是在特来电12年电力电子充电模块研发制造基础上的升级应用；"
-  ],
-  "seen_at": "2026-12-14",
-  "found_via": "巨潮公告"
- },
- {
-  "url": "https://finance.yahoo.com/technology/articles/nvidia-quietly-rewrites-china-warnings-025141219.html",
-  "title": "Nvidia quietly rewrites China warnings as chip smuggling draws scrutiny",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-10",
-  "scope": "context",
-  "snippets": [
-   "The 10-Q Nvidia filed Wednesday , under a five-day extension after it missed its",
-   "Near where the foreclosure paragraph stood, the filing now says flatly that Nvid",
-   "In August, Nvidia said its licensed H200 shipments made up less than 1 percent o",
-   "The new filing drops that figure and says revenue from the broader Hopper data c",
-   "A $400 million H200 charge for excess inventory and purchase commitments, first "
-  ],
-  "seen_at": "2026-12-12",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-vows-tighter-control-ai-202807438.html",
-  "title": "Nvidia vows tighter control of AI chips after China smuggling scandal",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-10",
-  "scope": "context",
-  "snippets": [
-   "Mr Huang's comments came a day after Nvidia confirmed that his salary would be c",
-   "Mr Huang's net worth remains around $110bn."
-  ],
-  "seen_at": "2026-12-11",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reduces-jensen-huang-salary-105309685.html",
-  "title": "Nvidia Reduces Jensen Huang’s Salary to $1 as Regulatory Filings Detail Export-Control, Governance a",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-10",
-  "scope": "context",
-  "snippets": [
-   "Nvidia (NASDAQ:NVDA) has reduced Chief Executive Officer Jensen Huang's annual b",
-   "Huang agreed to forfeit approximately $189 million in unvested stock awards when",
-   "His target base salary for fiscal 2026 had been $1.5 million.",
-   "Nvidia's delayed quarterly Form 10-Q filing contained 14 pages of risk disclosur",
-   "Nvidia disclosed that it had purchased or committed to approximately $11 billion",
-   "Nvidia shares rose 2% in after-hours trading on Wednesday but have declined appr"
-  ],
-  "seen_at": "2026-12-10",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-prices-surge-china-111328883.html",
-  "title": "Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-10",
-  "scope": "context",
-  "snippets": [
-   "Nvidia's B300 servers were being advertised for $2.7 million each, messages on C",
-   "While not Nvidia's latest chip, the B300 can be deployed in large language model",
-   "Faced with this crackdown, some sellers have tried to organize auctions in Malay"
-  ],
-  "seen_at": "2026-12-10",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-000157919.html",
-  "title": "Nvidia Files Delayed 10-Q, Warns ‘Material’ Fines ‘Reasonably Possible’ On Taiwan Chip Export Review",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-10",
-  "scope": "context",
-  "snippets": [
-   "CEO Jensen Huang's base pay drops to $1 with no cash incentives or equity awards",
-   "Nvidia Corp.(NVDA) share price added 2.5% after-hours after the chipmaker filed ",
-   "Taiwanese buyers generated roughly $30.3 billion for Nvidia, accounting for more",
-   "Huang will receive a $1 annual base salary and no additional cash bonuses or sto",
-   "Even with the pay cut, Huang held an estimated $111.2 billion fortune at Wednesd",
-   "Meanwhile, CFO Colette Kress is slated to receive a $250,000 cash award and rest"
-  ],
-  "seen_at": "2026-12-10",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1112485140_313170",
-  "title": "花旗：RTX PRO 5500中国订单超一千万片，图形DRAM需求获潜在上行，三星 ...",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-09",
-  "scope": "5500",
-  "snippets": [
-   "据格隆汇得悉，花旗于12月7日发布全球半导体快评指出， 据The Information 12月2日报道，RTX PRO 5500的中国订单总量已超过约1000",
-   "该行认为，强劲的订单动能反映出美国出口限制收紧背景下对AI算力的巨大压抑需求，为2027年图形DRAM需求带来潜在上行；",
-   "从订单结构看，此前路透社报道字节跳动、 阿里巴巴与腾讯下单约300万片、价值350亿美元，包含其他中国客户在内的总订单达约600万片，远超英伟达的计划产能。",
-   "该行认为，这些订单如今正获得更高可见度，可能为2027年更强的图形DRAM需求带来上行。",
-   "产品属性方面，该行指出，RTX PRO 5500是一款为专业计算机而非大规模数据中心应用设计的工作站GPU，虽然算力不及H200与B300，但仍是中国客户可获取",
-   "测算上，基于约1000万片的报道订单，假设每颗GPU搭载84GB的GDDR7，该行估计潜在DRAM需求约67亿Gb (1000万×84GB×8)，相当于其当前全"
-  ],
-  "seen_at": "2026-12-09",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1112387488_122584648",
-  "title": "突发！美国媒体挖出黄仁勋最新“罪证”：英伟达和中国有秘密协议 ...",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-09",
-  "scope": "context",
-  "snippets": [
-   "报道直接把2020年英伟达收购以色列迈络思（Mellanox）时，和中国监管机构达成的常规反垄断附条件承诺，包装成一份专门用来帮中国绕开美国出口管制的“秘密协议",
-   "译文：英伟达与北京的 “秘密协议”，直到上周才对美国公开，作者：乔希・博斯韦尔 更新时间：美国东部时间 2026 年 12 月 7 日晚 8:33｜CBS 新闻",
-   "整件事的源头，是英伟达当年斥资约69亿美元收购迈络思。",
-   "迈络思主营高速互联网络设备，2019年营收13亿美元，其中3.72亿美元来自中国市场。",
-   "中国市场监管总局在2020年4月附条件批准这笔交易，一共设置七项约束条件，前五条完整公开：禁止搭售、不得歧视客户、保障产品互操作性、维持开源承诺、保护第三方厂商",
-   "早在 2024 年底，中国市场监管总局就已经宣布，对英伟达启动反垄断调查，核查它有没有兑现当年公平、持续供货的承诺。"
-  ],
-  "seen_at": "2026-12-11",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1112283346_122986145",
-  "title": "英伟达对华秘密承诺曝光：继续供GPU、不把Mellanox技术迁回美国",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-09",
-  "scope": "context",
-  "snippets": [
-   "12月7日，美国众议院公开了一份183页的闭门笔录，英伟达总法律顾问蒂姆·泰特在笔录中明确承认，公司在2019年以69亿美元收购以色列公司Mellanox时，向",
-   "2020年英伟达对中国拍胸脯保证供货，2022年10月美国商务部一纸禁令直接掐断高端芯片出口。"
-  ],
-  "seen_at": "2026-12-09",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html",
-  "title": "奥迪未来几年将再裁员12500人；台积电、三星暂停部分中国客户的先进制程车规芯片项目；卢伟冰回应小米18定价：还在讨论，做不到4999元起",
-  "publisher": "雷峰网",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-09",
-  "scope": "5500",
-  "snippets": [
-   "7.英伟达 RTX PRO 5500 或无法对华供货",
-   "12 月 8 日消息，据媒体报道，多位汽车供应链人士透露，台积电、三星近期暂停了部分中国客户的先进制程车规芯片项目。",
-   "与此同时，瓦力科技注册资本由100万元增加至110.20万元。",
-   "小鹏客服表示，图灵AI智驾预计从2027年第二季度起面向新购车用户推出付费订阅，具体价格和套餐尚未公布。",
-   "蔚来还有覆盖更多功能的NAD订阅方案，价格为每月680元。",
-   "一次性买断标准价为36000元，12月1日至2027年1月4日下订的用户，可凭阶段性补贴在车辆交付30天内以15000元购买。"
-  ],
-  "seen_at": "2026-12-09",
-  "found_via": "雷峰网"
- },
- {
-  "url": "https://tech.ifeng.com/c/8yiQ9Sr7sAm",
-  "title": "美国媒体挖出黄仁勋最新“罪证”：英伟达和中国有秘密协议？",
-  "publisher": "凤凰网",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-09",
-  "scope": "context",
-  "snippets": [
-   "报道直接把2020年英伟达收购以色列迈络思（Mellanox）时，和中国监管机构达成的常规反垄断附条件承诺，包装成一份专门用来帮中国绕开美国出口管制的“秘密协议",
-   "译文：英伟达与北京的 “秘密协议”，直到上周才对美国公开，作者：乔希・博斯韦尔 更新时间：美国东部时间 2026 年 12 月 7 日晚 8:33｜CBS 新闻",
-   "整件事的源头，是英伟达当年斥资约69亿美元收购迈络思。",
-   "迈络思主营高速互联网络设备，2019年营收13亿美元，其中3.72亿美元来自中国市场。",
-   "中国市场监管总局在2020年4月附条件批准这笔交易，一共设置七项约束条件，前五条完整公开：禁止搭售、不得歧视客户、保障产品互操作性、维持开源承诺、保护第三方厂商",
-   "早在 2024 年底，中国市场监管总局就已经宣布，对英伟达启动反垄断调查，核查它有没有兑现当年公平、持续供货的承诺。"
-  ],
-  "seen_at": "2026-12-10",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225717228.PDF",
-  "title": "ST豆神：关于全资孙公司签订算力服务合同的公告",
-  "publisher": "巨潮资讯",
-  "source_type": "公告",
-  "published_at": "2026-12-09",
-  "scope": "context",
-  "snippets": [
-   "一、合同签署情况近日，豆神教育科技（北京）股份有限公司（以下简称“公司”）全资孙公司北京豆神智算科技有限公司（以下简称“豆神智算”或“乙方”）与客户VD（以下简",
-   "2.类似交易情况：豆神智算与VD于今年签署了《云产品服务协议》及相关补充协议，合同总额为人民币5,633.28万元。",
-   "三、合同的主要内容甲方：VD乙方：北京豆神智算科技有限公司1.合同金额：含税服务费总额为人民币30,912万元。",
-   "VD应于2026年12月15日前，向豆神智算支付首期款人民币4,636.80万元，截至目前，豆神智算已收到部分款项人民币1,932.00万元，该款项用于抵扣VD",
-   "发生下述违约情形的，违约方应按以下约定向守约方支付违约金：（1）乙方逾期交付算力服务的，自逾期之日起，豆神智算应按照逾期交付部分对应的月服务费的万分之一（0.0",
-   "5四、合同对上市公司的影响1.本次合同含税总金额为人民币30,912万元，服务期限为60个月。"
-  ],
-  "seen_at": "2026-12-11",
-  "found_via": "巨潮公告"
- },
- {
-  "url": "https://static.cninfo.com.cn/finalpage/2026-12-09/1225714175.PDF",
-  "title": "阳光股份：关于签署日常经营重大合同的进展公告",
-  "publisher": "巨潮资讯",
-  "source_type": "公告",
-  "published_at": "2026-12-09",
-  "scope": "context",
-  "snippets": [
-   "3、本协议所涉及的服务器设备尚需统筹采购，受市场供需、行业政策及供应链稳定性影响，可能面临采购难度加大、成本波动、供应商无法持续稳定供货以及设备和配件无法按期齐",
-   "4、本协议总金额较高，服务器设备采购支出规模较大，采购资金来源于公司自有资金及自筹资金，若公司无法及时、足额筹集到相关款项，则本次采购存在因采购支付款项不能及时",
-   "5、本次采购资金主要来源于自有资金及自筹资金，预计会提升公司资产负债率；",
-   "二、协议进展情况鉴于双方已签订的《算力综合服务协议》《算力综合服务补充协议》，约定阳光金汇在2026年11月30日前完成算力综合服务的交付。",
-   "现双方确认截至2026年11月30日已交付合同约定总数量的51.8%，双方均同意剩余算力综合服务数量在不晚于2027年3月31日之前交付完毕。"
-  ],
-  "seen_at": "2026-12-11",
-  "found_via": "巨潮公告"
  }
 ]
