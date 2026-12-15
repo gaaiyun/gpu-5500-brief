@@ -1,24 +1,41 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T04:19:45+08:00",
-  "agent": "actions-sweep+cloud-routine",
+  "updated_at": "2026-12-16T07:10:00+08:00",
+  "agent": "cloud-routine",
   "searched": [
-    "RTX Pro 5500 China shipment",
-    "RTX PRO 5500 中国 报价 现货",
-    "Nvidia China export license Lutnick testimony December 17",
-    "RTX PRO 5500 订单 取消 交付 英伟达 最新",
-    "RTX 5090 国内 价格 12月",
-    "RTX PRO 6000 大陆 价格 渠道",
-    "GDDR7 price supply December 2026",
-    "BIS export controls Nvidia China chips new rule",
-    "US closes China AI chip loopholes Singapore Malaysia Thailand",
-    "浪潮 联想 新华三 RTX PRO 5500 服务器 样卡 交付",
-    "昇腾950 价格 供应 寒武纪 涨价 12月",
-    "算力租赁 价格 英伟达 采购公告 RTX PRO 5500 上市公司",
-    "Nvidia Rubin TSMC capacity allocation 2027 workstation GPU",
-    "Nvidia China RTX Pro 5500 Bloomberg Reuters this week"
+    "RTX Pro 5500 China Nvidia halt shipments Reuters",
+    "RTX PRO 5500 英伟达 暂停 渠道 报价 现货",
+    "Lutnick Senate Banking Committee December 17 Nvidia China export",
+    "昇腾950 寒武纪 价格 供应 12月",
+    "RTX 5090 国内 价格 涨价 12月",
+    "GDDR7 price shortage December 2026",
+    "Senate Banking letter Commerce revoke Nvidia export licenses China December 14",
+    "丽台 PNY 英伟达 RTX PRO 5500 中国 渠道 取消",
+    "浪潮 新华三 超聚变 英伟达 暂停 合规 GPU 影响 服务器 交付",
+    "Nvidia Rubin production TSMC allocation China December 2026",
+    "RTX PRO 6000 国内 价格 报价 12月 现货",
+    "算力租赁 价格 12月 上调 英伟达 暂停 供应",
+    "Nvidia China halt shipments analysts reaction RTX Pro 5500 Huang response"
   ],
   "items": [
+    {
+      "id": "senate-banking-20261214-nvidia-licenses",
+      "title": "四名参议员致函商务部，要求撤销或暂停英伟达对华出口许可",
+      "published_at": "2026-12-14",
+      "publisher": "美国参议院银行委员会（信函）",
+      "source_type": "官方",
+      "scope": "context",
+      "url": "https://www.banking.senate.gov/wp-content/uploads/2026/12/2026.12.14-Letter-to-Commerce-re-Export-Control-Actions.pdf",
+      "grade": "A",
+      "summary": "参议院银行委员会12月14日致函商务部长卢特尼克，要求撤销或暂停所有涉及英伟达AI芯片和服务器系统运往中国及东南亚中间商的有效出口许可，并要求商务部判断英伟达向联邦官员的陈述是否“materially false or misleading”。信函要求在12月17日听证前书面答复。",
+      "impact": "推断：这是英伟达暂停合规卡对华出货的政治背景。听证若转向收紧许可，5500年底前到货的可能性更低。",
+      "watch": "12月17日听证与商务部答复",
+      "corroboration": [
+        "https://thehill.com/policy/technology/6279754-lawmakers-demand-nvidia-chip-ban/",
+        "https://www.yahoo.com/news/politics/articles/bipartisan-senators-press-lutnick-crack-220640635.html"
+      ],
+      "checked_at": "2026-12-16"
+    },
     {
       "id": "news-20261215-6e9276",
       "title": "快科技：英伟达暂停供应多款GPU，取消RTX Pro 5500原定12月出货计划",
@@ -914,8 +931,8 @@
     }
   },
   "take": {
-    "date": "2026-12-15",
-    "text": "72小时内没有新的5500价格或交付消息，FT称英伟达已告知中国客户5500不太可能发货仍是最新信号。新增昇腾发货过百万，国产替代在加码。下个节点是12月17日卢特尼克到参议院银行委员会，年底首批能否到货待确认。"
+    "date": "2026-12-16",
+    "text": "路透12月15日称英伟达已取消5500原定12月的小批量出货，原因和时长未说明。年底首批到货基本无望，别按到货排期报价。12月17日卢特尼克听证是下一个节点。"
   },
   "sweep": {
     "date": "2026-12-16",
