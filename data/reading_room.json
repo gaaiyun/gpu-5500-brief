@@ -71,6 +71,21 @@
   "found_via": "INSIDE"
  },
  {
+  "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730258.PDF",
+  "title": "金刚光伏：关于日常经营重大合同的进展公告",
+  "publisher": "巨潮资讯",
+  "source_type": "公告",
+  "published_at": "2026-12-16",
+  "scope": "context",
+  "snippets": [
+   "一、合同概述甘肃金刚光伏股份有限公司（以下简称“公司”）全资孙公司北京金刚数海智算科技有限公司（以下简称“北京金刚”）与算力客户C于2026年12月11日签署了",
+   "二、本次进展及补充协议主要内容2026年12月15日，北京金刚与算力客户C签署《〈销售合同〉补充协议》，因算力客户C需求变更，经双方友好协商，对原合同项下产品部",
+   "主要变更内容如下：甲方（购货方）：算力客户C乙方（供货方）：北京金刚（一）补充协议调整后，合同含税总金额为人民币13,905.92万元。"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "巨潮公告"
+ },
+ {
   "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225729895.PDF",
   "title": "数字政通：关于全资二级子公司签署日常经营重大合同的进展公告",
   "publisher": "巨潮资讯",
@@ -153,6 +168,24 @@
    "A proposed rack system built around the RTX Pro 5500 would have produced aggrega",
    "$35 Billion Worth of Orders in Question",
    "Reuters previously reported that ByteDance, Alibaba, and Tencent had placed orde"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-freeze-hands-chinas-ai-042126919.html",
+  "title": "Nvidia freeze hands China's AI chip market to Huawei, local rivals",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-16",
+  "scope": "5500",
+  "snippets": [
+   "ByteDance, Alibaba and Tencent had ordered more than 3mn RTX Pro 5500 cards wort",
+   "Nvidia had already stopped shipping H200s to China in November and is not seekin",
+   "Huawei held 28% of China's data-centre AI accelerator market in the first half o",
+   "Commerce Secretary Howard Lutnick faces the Senate Banking Committee on December",
+   "Nvidia has halted China shipments of several AI chips that US rules still let it",
+   "Nvidia also told customers it had cancelled small December deliveries of its new"
   ],
   "seen_at": "2026-12-16",
   "found_via": "Bing 新闻"
@@ -648,35 +681,6 @@
    "同期，华为的出货量达到57.2万颗，市场份额升至28%，与英伟达的差距缩小至6个百分点。"
   ],
   "seen_at": "2026-12-16",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://news.mydrivers.com/1/1173/1173062.htm",
-  "title": "华为：2027年中国大模型冲击10万亿参数！国产昇腾芯片摆脱英伟达GPU ...",
-  "publisher": "快科技",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-14",
-  "scope": "context",
-  "snippets": [],
-  "seen_at": "2026-12-14",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/markets/stocks/articles/why-sell-nvidia-chips-highly-011035249.html",
-  "title": "Why Sell Nvidia Chips to “Highly Questionable Kazakh” Banks if Demand Is Insatiable? Jim Chanos Asks",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-14",
-  "scope": "context",
-  "snippets": [
-   "Freedom Holding ordered more than $400 million of Nvidia chips for an AI hub in ",
-   "At 8.8x forward earnings, Nvidia's price already reflects serious doubts about w",
-   "8 that it had placed its first order with Nvidia ( NVDA:NASDAQ ): more than $400",
-   "Analysts expect revenue to rise from $216 billion in the year ended January 2026",
-   "That $727 billion is about 72% above this year's expected $423 billion, slightly",
-   "TIKR Tracks 65 Analysts on Nvidia."
-  ],
-  "seen_at": "2026-12-14",
   "found_via": "Bing 新闻"
  }
 ]
