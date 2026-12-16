@@ -71,6 +71,21 @@
   "found_via": "INSIDE"
  },
  {
+  "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225729895.PDF",
+  "title": "数字政通：关于全资二级子公司签署日常经营重大合同的进展公告",
+  "publisher": "巨潮资讯",
+  "source_type": "公告",
+  "published_at": "2026-12-16",
+  "scope": "context",
+  "snippets": [
+   "根据合同约定，政通智算将向A公司采购服务器，累计采购金额预计为人民币57,600万元（含税）。",
+   "按采购金额计算，本合同金额占公司最近一期经审计总资产的15.06%，属于公司日常经营重大采购合同，已经公司第六届董事会第二十一次会议审议通过。",
+   "根据原合同约定，政通智算已将首笔预付款2,880万元存入以政通智算名义开立的双方共管账户。"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "巨潮公告"
+ },
+ {
   "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225727788.PDF",
   "title": "神州数码：关于子公司签署日常经营合同的自愿性公告",
   "publisher": "巨潮资讯",
@@ -143,6 +158,24 @@
   "found_via": "Bing 新闻"
  },
  {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-avgo-mu-amd-jump-074436172.html",
+  "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidi",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-16",
+  "scope": "context",
+  "snippets": [
+   "Nvidia halted H200 shipments to China last month and reportedly suspended shipme",
+   "Broadcom replaced Nvidia as BofA's top semiconductor pick for 2027, despite the ",
+   "Shares of Nvidia (NVDA), Broadcom (AVGO), Micron Technology (MU) and Advanced Mi",
+   "NVDA's rebound followed a 4% drop on Tuesday that left the stock just over 50% b",
+   "In January, the Trump administration decided to review applications to export Nv",
+   "However, Nvidia's export licenses required the company to bring its H200 chips i"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
   "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro",
   "publisher": "Tom's Hardware",
@@ -175,6 +208,19 @@
    "The RTX Pro 5500"
   ],
   "seen_at": "2026-12-15",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1115566927_120099845",
+  "title": "7家AI大厂用华为昇腾芯片训练出最新大模型，国产大模型去英伟达化 ...",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-15",
+  "scope": "context",
+  "snippets": [
+   "华为轮值董事长徐直军在全球核心供应伙伴大会上透露，2026年昇腾发货量突破百万，未来5年有望取得10倍增长，昇腾芯片将以几乎一年一代、算力翻倍的速度演进。"
+  ],
+  "seen_at": "2026-12-16",
   "found_via": "Bing 新闻"
  },
  {
@@ -587,6 +633,24 @@
   "found_via": "Bing 新闻"
  },
  {
+  "url": "https://news.qq.com/rain/a/20261214A05KIW00",
+  "title": "英伟达的中国生意，谁能接住？",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-14",
+  "scope": "context",
+  "snippets": [
+   "其中，腾讯原计划明年在英伟达芯片上支出至少300亿元，目前正考虑将购买、租赁英伟达芯片及相关硬件的预算最多一半转向国内供应商。",
+   "根据IDC的数据，2026年上半年，英伟达在中国",
+   "显示，2026年，中国人工智能算力市场规模预计达到515亿美元，同比增长37%，到2030年有望进一步增至1501亿美元。",
+   "02.三家大厂，三种采购逻辑",
+   "IDC数据显示，2026年上半年，英伟达在中国数据中心AI芯片市场的出货量为67.8万颗，同比下降44%，市场份额降至34%。",
+   "同期，华为的出货量达到57.2万颗，市场份额升至28%，与英伟达的差距缩小至6个百分点。"
+  ],
+  "seen_at": "2026-12-16",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://news.mydrivers.com/1/1173/1173062.htm",
   "title": "华为：2027年中国大模型冲击10万亿参数！国产昇腾芯片摆脱英伟达GPU ...",
   "publisher": "快科技",
@@ -611,67 +675,6 @@
    "Analysts expect revenue to rise from $216 billion in the year ended January 2026",
    "That $727 billion is about 72% above this year's expected $423 billion, slightly",
    "TIKR Tracks 65 Analysts on Nvidia."
-  ],
-  "seen_at": "2026-12-14",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1114236460_115571",
-  "title": "华为昇腾年出货超100万卡，其他国产芯片产能也在提升",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-13",
-  "scope": "context",
-  "snippets": [
-   "12月11日，华为内网“心声社区”刊发了华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的演讲。",
-   "英伟达仍居首位，但出货量同比下降44%，降至67.8万颗，市场份额降至33.8%。",
-   "华为今年9月披露的路线图显示，昇腾950系列2026年规模供应，其中950DT主要用于推理，950PR主要用于训练。",
-   "昇腾960系列2026年发布，2027年分季度交付。",
-   "华为昇腾950DT单芯片显存144GB，带宽4TB/s，都只有英伟达B300（GB300机柜中的单颗GPU）的一半。",
-   "《财经》从部分算力厂商了解到，在实际使用中，昇腾950DT的推理单卡性能已超过英伟达H200系列，但仍落后于B200、B300系列。"
-  ],
-  "seen_at": "2026-12-16",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1114157523_114986",
-  "title": "七家国产大模型加速“跑通”昇腾，真实流量部署仍是下一关",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-13",
-  "scope": "context",
-  "snippets": [
-   "按闲时价格折算，每卡每小时收入约118元。",
-   "12月12日，徐直军在华为全球核心供应伙伴大会上进一步披露，2026年昇腾发货量突破百万，未来5年昇腾有望实现10倍增长，芯片算力将以几乎一年一代翻倍的速度持续"
-  ],
-  "seen_at": "2026-12-13",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1114107526_222256",
-  "title": "不止DeepSeek，Kimi、Minimax等多家大模型厂商和昇腾合作",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-13",
-  "scope": "context",
-  "snippets": [
-   "根据其披露的实际线上运行数据，在平均输入长度约为9.8万Tokens（词元）的情况下，搭载昇腾950DT的算力平台首字时延中位数为277毫秒，单流输出速度达到每"
-  ],
-  "seen_at": "2026-12-14",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://news.qq.com/rain/a/20261214A04TCX00",
-  "title": "冯骥评GPT-6.3：惨绝人寰/华为昇腾发货量超百万/仅3C认证的充电宝或 ...",
-  "publisher": "腾讯新闻",
-  "source_type": "公众号",
-  "published_at": "2026-12-13",
-  "scope": "context",
-  "snippets": [
-   "💻 美国电脑价格同比上涨 10.5%，涨幅超过整体通胀率的两倍",
-   "🎬 环球影业成为今年首家北美票房突破 20 亿美元的片厂",
-   "美国电脑价格同比上涨 10.5%，涨幅超过整体通胀率的两倍",
-   "环球影业成为今年首家北美票房突破 20 亿美元的片厂"
   ],
   "seen_at": "2026-12-14",
   "found_via": "Bing 新闻"
