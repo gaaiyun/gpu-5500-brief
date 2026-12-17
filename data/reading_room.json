@@ -1,5 +1,23 @@
 [
  {
+  "url": "https://www.sohu.com/a/1115287678_116365",
+  "title": "350亿美元；英伟达把对华交付按下了暂停键",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-17",
+  "scope": "5500",
+  "snippets": [
+   "12 月 15 日，英伟达通知中国客户，暂停交付多款 AI 芯片。",
+   "原定 12 月小规模付运的 RTX Pro 5500，也被取消了。",
+   "据报道，字节跳动、阿里巴巴和腾讯已经订了超过 300 万块 RTX Pro 5500，总标价超过 350 亿美元。",
+   "350亿美元这个数字有多重",
+   "350 亿美元，按现在的汇率算，差不多是两千五百亿元人民币。",
+   "它一个季度的数据中心收入也就几百亿美元，350 亿占的比例不低。"
+  ],
+  "seen_at": "2026-12-17",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225730584.PDF",
   "title": "行云科技：关于公司签订重大销售合同的公告",
   "publisher": "巨潮资讯",
@@ -103,6 +121,21 @@
   ],
   "seen_at": "2026-12-16",
   "found_via": "INSIDE"
+ },
+ {
+  "url": "https://www.caixin.com/2026-12-16/102516220.html",
+  "title": "英伟达暂停对华供应多款非管制芯片 涉及L20、RTX PRO 5000等产品",
+  "publisher": "财新",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-16",
+  "scope": "context",
+  "snippets": [
+   "近日，多名知情人士向财新证实，英伟达已通知中国客户，将暂停向中国供应多款符合美国出口管制要求的AI芯片，包括L20、RTX PRO 5000及RTX PRO 6",
+   "此外，H20、H200等高性能数据中心芯片则需经过美国政府逐案审批，并满足相关附加条件后方可出口，但实际获批和交付推进基本处于停滞状态。",
+   "13:53 转卖比特币洗钱700余万元 金融官员郝刚案细节披露"
+  ],
+  "seen_at": "2026-12-17",
+  "found_via": "Bing 新闻"
  },
  {
   "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730258.PDF",
@@ -646,41 +679,6 @@
    "Shares of Nvidia (NASDAQ: NVDA) are currently trading at $119.22."
   ],
   "seen_at": "2026-12-17",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-ai-115526807.html",
-  "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-15",
-  "scope": "5500",
-  "snippets": [
-   "According to Reuters , Nvidia has stopped shipments of the L20, RTX Pro 5000, an",
-   "Meanwhile, shipments of RTX Pro 5500 servers, equipped with 256 GPUs, were repor",
-   "Reuters reports that the company's revenue from its customers whose headquarters",
-   "Although it is unclear if the cancelation only affects the rack-mounted RTX Pro ",
-   "But despite the bans being in place for over four years, there are still reports"
-  ],
-  "seen_at": "2026-12-17",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-halts-shipments-china-ai-202628616.html",
-  "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-15",
-  "scope": "context",
-  "snippets": [
-   "Since Washington introduced restrictions on advanced semiconductor exports in 20",
-   "Separately, Nvidia canceled limited December shipments of its new RTX Pro 5500, ",
-   "Reuters did not specify whether the RTX Pro 5500 was among the four suspended pr",
-   "In October, ByteDance, Alibaba, and Tencent reportedly ordered more than 3 milli",
-   "The company also reportedly abandoned plans for a system connecting 256 RTX Pro ",
-   "According to its latest quarterly filing, revenue from customers headquartered i"
-  ],
-  "seen_at": "2026-12-16",
   "found_via": "Bing 新闻"
  }
 ]
