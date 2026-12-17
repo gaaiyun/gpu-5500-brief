@@ -1,5 +1,23 @@
 [
  {
+  "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
+  "title": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs",
+  "publisher": "Tom's Hardware",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-17",
+  "scope": "5500",
+  "snippets": [
+   "Ingrasys Technology Inc., a Foxconn subsidiary that manufactures AI servers, has",
+   "According to Nikkei Asia , hundreds of Nvidia B200 chips were stolen from its as",
+   "government has also been clamping down on AI chip smuggling, starting with the a",
+   "The lawmakers also focused on his relationship with former Megaspeed executive A",
+   "The AI chip giant has also recently suspended deliveries of Nvidia L20, RTX Pro ",
+   "One ex-TSMC manager was indicted earlier this year under Taiwan’s National Secur"
+  ],
+  "seen_at": "2026-12-17",
+  "found_via": "Tom's Hardware"
+ },
+ {
   "url": "https://www.sohu.com/a/1115287678_116365",
   "title": "350亿美元；英伟达把对华交付按下了暂停键",
   "publisher": "搜狐号",
@@ -36,6 +54,24 @@
   "found_via": "巨潮公告"
  },
  {
+  "url": "https://news.qq.com/rain/a/20261217A0BRO200",
+  "title": "特朗普G20表态“愿向中国出口更多芯片”，背后是美国内部另一场更 ...",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-17",
+  "scope": "context",
+  "snippets": [
+   "12月3日，英伟达创始人兼首席执行官黄仁勋出席 参议院银行委员会 听证会，接受有关美国 AI芯片出口管制 的质询。",
+   "报告梳理了美国自2018年以来对华先进 半导体 出口管制的演变，并将特朗普政府放宽部分芯片出口限制、 英伟达 与东南亚数据中心企业Megaspeed的关系、商务",
+   "2025年12月8日，特朗普宣布，美国将允许英伟达向中国获批客户出售 H200芯片 ，条件之一是美国政府取得相关芯片销售收入的25%。",
+   "2026年1月， 美国商务部工业与安全局（BIS） 调整许可审查政策，对英伟达H200及 AMD MI325X 等产品改为 逐案审查 ，而不是此前的 推定拒绝 ",
+   "H200出口还附带了一系列条件，包括芯片必须先在美国接受 第三方实验室测试 ，中国获得的数量不得超过英伟达相关芯片总产量的一定比例，以及限制芯片被转移到其他国家",
+   "但《华盛顿邮报》采访的多名美国前商务部官员称，在英伟达H200芯片出口审批过程中，其他联邦部门获得的审查时间有时只有一天，另一些受访者称不足一周。"
+  ],
+  "seen_at": "2026-12-17",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://news.mydrivers.com/1/1173/1173996.htm",
   "title": "中美达成芯片合作共识！特朗普：愿向中国出口更多芯片",
   "publisher": "快科技",
@@ -50,6 +86,24 @@
   ],
   "seen_at": "2026-12-17",
   "found_via": "快科技"
+ },
+ {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-halts-china-shipments-much-112140857.html",
+  "title": "NVDA Halts China Shipments: How Much Revenue At Risk?",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-17",
+  "scope": "5500",
+  "snippets": [
+   "Nvidia (NVDA) has told Chinese customers it is suspending shipments of the L20, ",
+   "It also canceled planned server racks linking 256 RTX Pro 5500 cards, whose comb",
+   "In the quarter ended October 25, customers headquartered in China and Hong Kong ",
+   "Of that, $2.4 billion came from Hopper data center chips.",
+   "Nvidia has since stopped shipping its H200, a Hopper chip, to China and is not c",
+   "The remaining $8.65 billion, about 7.5% of total revenue, covers all other sales"
+  ],
+  "seen_at": "2026-12-17",
+  "found_via": "Bing 新闻"
  },
  {
   "url": "https://www.tweaktown.com/rss/click/news/115300/?c=news-mf",
@@ -626,59 +680,6 @@
    "另据报道消息， 字节跳动 、 阿里巴巴 及 腾讯 已订购逾300万块RTX Pro 5500，总标价超过350亿美元。"
   ],
   "seen_at": "2026-12-15",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://news.mydrivers.com/1/1173/1173486.htm",
-  "title": "英伟达暂停对华供应多款GPU！L20、RTX Pro 5000等合规芯片也被叫停",
-  "publisher": "快科技",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-15",
-  "scope": "5500",
-  "snippets": [
-   "快科技12月15日消息，据报道， 英伟达已通知中国客户，暂停供应多款符合美国出口管制规定的AI芯片。",
-   "除了上述四款产品， 英伟达还取消了新款RTX Pro 5500原定于12月进行的小批量出货计划。",
-   "该产品此前预计于2027年第一季度开始商业交付。",
-   "在截至2026年10月25日的季度中，中国大陆及香港客户贡献营收110.5亿美元（约合人民币737.9亿元），高于去年同期的29.7亿美元（约合人民币198.4",
-   "英伟达海外GPU只租不卖 下财年营收预计少246亿美元",
-   "1毫秒就能定位芯片：严防英伟达GPU入华"
-  ],
-  "seen_at": "2026-12-15",
-  "found_via": "快科技"
- },
- {
-  "url": "https://finance.yahoo.com/technology/ai/articles/trump-makes-case-selling-ai-161201884.html",
-  "title": "Trump Makes His Case for Selling AI Chips to China",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-15",
-  "scope": "context",
-  "snippets": [
-   "Nvidia's $130 billion fourth-quarter outlook already assumes zero China data cen",
-   "AMD fell 3% to $409 the same day, and it faces the same export-rule policy risk ",
-   "NVIDIA ( NASDAQ:NVDA ) closed at $123.62, down 3.07%.",
-   "That was its lowest close since May 12, 2025, and it left the company with a $2.",
-   "25, Nvidia sold more than $11 billion worth of products to China, including Hong",
-   "Since then, Nvidia has stopped H200 shipments to China and isn't seeking license"
-  ],
-  "seen_at": "2026-12-16",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-four-224600706.html",
-  "title": "Nvidia Suspends China Shipments of Four Chips Still Cleared for Export",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-15",
-  "scope": "context",
-  "snippets": [
-   "Bitcoin ETF Outflows Top $700 Million As Crypto Prices Plunge",
-   "Nvidia reportedly canceled its first December shipments of the RTX Pro 5500, a g",
-   "Revenue from customers headquartered in China and Hong Kong reached $11.05 billi",
-   "25, up from $2.97 billion a year earlier and accounting for approximately 9.5% o",
-   "Shares of Nvidia (NASDAQ: NVDA) are currently trading at $119.22."
-  ],
-  "seen_at": "2026-12-17",
   "found_via": "Bing 新闻"
  }
 ]
