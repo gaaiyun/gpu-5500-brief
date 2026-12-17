@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:13:35+08:00",
+  "updated_at": "2026-12-17T11:26:28+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -72,8 +72,7 @@
       "impact": "RTX PRO 5500 原定的小批量出货计划被取消，商业交付时间可能推迟。",
       "watch": "确认RTX Pro 5500 是否仅取消小批量出货，还是全面暂停。",
       "corroboration": [
-        "https://videocardz.com/newz/nvidia-reportedly-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china",
-        "https://finance.yahoo.com/technology/ai/articles/nvidia-freeze-hands-chinas-ai-042126919.html"
+        "https://videocardz.com/newz/nvidia-reportedly-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china"
       ],
       "claims": [],
       "checked_at": "2026-12-15",
@@ -123,7 +122,9 @@
       "impact": "RTX PRO 5500原定12月样品和2027年Q1商业交付计划取消，后续交付面临重大不确定性。",
       "watch": "核实英伟达官方回应及暂停具体原因。",
       "corroboration": [
-        "https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-ai-115526807.html"
+        "https://finance.yahoo.com/technology/ai/articles/nvidia-freeze-hands-chinas-ai-042126919.html",
+        "https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-ai-115526807.html",
+        "https://news.mydrivers.com/1/1173/1173996.htm"
       ],
       "claims": [
         {
@@ -506,6 +507,16 @@
   ],
   "leads": [
     {
+      "title": "White House holds back on Nvidia ban as Huawei struggles to fill China's AI gap",
+      "publisher": "DIGITIMES",
+      "source_type": "行业媒体",
+      "url": "https://www.digitimes.com/news/a20261216PD216/nvidia-huawei-chips-market-shipments.html",
+      "published_at": "2026-12-17",
+      "found_via": "DIGITIMES",
+      "snippet": "As the US Congress steps up scrutiny of Nvidia chip flows, the company has sharply changed its stance toward the China market. The company has reportedly told C",
+      "seen_at": "2026-12-17"
+    },
+    {
       "title": "RTX Pro 5500 cancelled orders",
       "publisher": "Startup Fortune",
       "source_type": "其他",
@@ -516,23 +527,23 @@
       "seen_at": "2026-12-17"
     },
     {
-      "title": "NVIDIA Halts RTX PRO 5500 and RTX PRO 6000D Shipments to China",
-      "publisher": "TechPowerUp",
+      "title": "NVIDIA Reportedly Pauses RTX PRO 5500 and RTX PRO 6000D Shipments To China",
+      "publisher": "thinkcomputers.org",
       "source_type": "其他",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObUtSZnpVY0MteGZmbDUzcGF5RkY3WmdiWW9naWd3RkJvV3lDOUdEUTlHSktEaVhkak1XNV9wV1FwS1NrVDV3MlB6Wk9LV3g4eWl2aUF4cV8ybm1rUFZiTzh1R2RHUkNkMlRuTGhVQVdpLVRKYURTZG1aTldYcmhpR3A5VVE3UXpOVWVpM0l5cjlDZHA3MHJyMndQWVJfd9IBowFBVV95cUxPSmJLSUR4Rm1IaXR2Vy1mcDRUN1RFLXpvMm4xWDNsRERLdW5lSEpSZlBnaDNXSEI1bFFaem5RTG8xdWtpbGJtNHBqMHNKSVh6bTk2RDRONG1jbWRzZGtVakN1MVdDNWJzd3phSEJFR1h2Q1k3ZDFLYm5nT0RnYXg0Zi1HdWFKRTRqcGwwMllnUXZXZmFoRTVOVm5tUTFJdWR2OENB?oc=5",
+      "url": "https://thinkcomputers.org/nvidia-reportedly-pauses-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china/",
       "published_at": "2026-12-16",
-      "found_via": "Google 新闻",
-      "snippet": "",
+      "found_via": "Bing 新闻",
+      "snippet": "Nvidia reportedly paused shipments of several China-approved AI chips amid increased U.S. scrutiny, including the L20 and RTX Pro models.",
       "seen_at": "2026-12-17"
     },
     {
       "title": "NVIDIA reportedly halts shipments of four export-compliant GPUs to China, puttin",
       "publisher": "TweakTown",
-      "source_type": "行业媒体",
-      "url": "https://www.tweaktown.com/rss/click/news/115300/?c=news-mf",
+      "source_type": "其他",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNV3k2NWZaSVVRUUNPMkF2R1lwS01NWjhNR255MDFPTzB5RDgtT0w0YlVkR2V0cGh3YU1BaV9wS09XNVBmTW5VajV6czhyVTBUQzJVTUZpdjAtRHRsdW1NVldXRFRoLUJzUnNuLWZCZkR5a2tMbXFSZFZ6dnRhV3Z6bDJjTm83aFZoZ0dDUUtKN0xtcFlQZEZLdHVkcHAxbmhVa1B6R081anQweFJrQzJYd3VJVjI5bWtFTHh2ZkkxTlY5bDBvWjhiN1R3VkJRZExiME5UU2pLV3NBMElsckFXd3U4M2lJV01ZdUFVaVR5VFoydGo3RUxMRmFIZFFGN3g0?oc=5",
       "published_at": "2026-12-16",
-      "found_via": "TweakTown",
-      "snippet": "The suspension covers the L20, RTX PRO 5000, China-exclusive RTX PRO 6000D, and planned December deliveries of the new RTX PRO 5500. Continue reading at TweakTo",
+      "found_via": "Google 新闻",
+      "snippet": "",
       "seen_at": "2026-12-17"
     },
     {
@@ -586,10 +597,20 @@
       "seen_at": "2026-12-16"
     },
     {
+      "title": "Nvidia Spent Years Fighting To Keep China Sales Alive. Now It’s Halting Shipment",
+      "publisher": "www.ibtimes.com",
+      "source_type": "其他",
+      "url": "https://www.ibtimes.com/nvidia-suspends-ai-chip-shipments-china-3810904",
+      "published_at": "2026-12-15",
+      "found_via": "Bing 新闻",
+      "snippet": "The move includes several existing products and the planned RTX Pro 5500, which reportedly drew more than $35 billion in orders from Chinese tech companies.",
+      "seen_at": "2026-12-17"
+    },
+    {
       "title": "英伟达暂停向中国交付L20等芯片并取消RTX Pro 5500出货",
       "publisher": "TradingView",
       "source_type": "其他",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16MlR5VjZTTVFZMGVGSVdUY0FybmFmZUJEd1JHRTdFbWNWSURmMlJiQlBxdmRuaU9aekY3Z2FTbi1pZ3FKRDFNeGp3eUpxaWhtV0R2a0hlTjFlVVZ5dVFuLVZxQ1FqQTA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HUmpHbkNPcWNiNmRDcGVKS2RTMnRFS0hya3hTSWZEYzFyVDZSV3Q0T0hzeXROVGgzQnVhd19ZZTczOTJQWnd2a2t3NXRubExEQ0x6T0Rzc2tJbGJ0M1B1dHZnT3Rwdw?oc=5",
       "published_at": "2026-12-15",
       "found_via": "Google 新闻",
       "snippet": "",
@@ -653,16 +674,6 @@
       "published_at": "2026-12-15",
       "found_via": "Bing 新闻",
       "snippet": "路透社最近援引知情人士的消息透露了一个关键变化：英伟达已经取消了原计划12月向中国小规模发货的新款RTX Pro 5500处理器。这件事之所以值得注意，是因为它打破了过去两年的一种默契——即便美国管制收紧，英伟达总能通过推出性能削减的“合规低配版”来维持对华生意。如今连这种专门为中国市场定制的“特供芯片”都停止交付，说",
-      "seen_at": "2026-12-16"
-    },
-    {
-      "title": "Nvidia Spent Years Fighting To Keep China Sales Alive. Now It's Halting Shipment",
-      "publisher": "www.msn.com",
-      "source_type": "其他",
-      "url": "https://www.msn.com/en-us/news/other/nvidia-spent-years-fighting-to-keep-china-sales-alive-now-its-halting-shipments-of-ai-chips-washington-hasnt-banned/ar-AA2jCbC9",
-      "published_at": "2026-12-15",
-      "found_via": "Bing 新闻",
-      "snippet": "The move includes several existing products and the planned RTX Pro 5500, which reportedly drew more than $35 billion in orders from Chinese tech companies.",
       "seen_at": "2026-12-16"
     },
     {
@@ -794,16 +805,6 @@
       "found_via": "Bing 新闻",
       "snippet": "Nvidia (NASDAQ:NVDA) has reportedly informed Chinese customers that shipments of its RTX Pro 5500 chips are unlikely to proceed, according to a Financial Times ",
       "seen_at": "2026-12-12"
-    },
-    {
-      "title": "Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe",
-      "publisher": "Investing.com",
-      "source_type": "其他",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxON0luaG9iQXFuZWdkZzRhZjg4Y1I4WldsWGkzRlptcWkta3dPWXdiWGd2MWM5allRdWtVZGFUYzBlREc0TkV0RFhGVFdBbEpYV09ENW9VWm9JTVBnNE9QYUp3WkJGNkN5NWNfRXFPcTk2RG1xMTJreEUyZF9HeGVBVDJ1cWU4cGZSM1cxT0dMU2tHRjRqSXV5Z2hLY3Q0S3hrQ25nVHNlUnZfLXdQRUwxYWNoam1oNExDUjRtejNydWttQnlJbFlRdmtDWVZjMlk5N0N3dWIyd1dDcmJZV2d3QXpfd0w?oc=5",
-      "published_at": "2026-12-08",
-      "found_via": "Google 新闻",
-      "snippet": "",
-      "seen_at": "2026-12-08"
     }
   ],
   "mentions": [],
@@ -913,11 +914,11 @@
       "wechat": 7
     },
     "2026-12-16": {
-      "media": 26,
+      "media": 27,
       "wechat": 1
     },
     "2026-12-17": {
-      "media": 2,
+      "media": 5,
       "wechat": 0
     }
   },
@@ -928,20 +929,20 @@
   "sweep": {
     "date": "2026-12-17",
     "candidates": 7,
-    "read": 6,
+    "read": 4,
     "added": [],
-    "corroborated": 2,
+    "corroborated": 3,
     "model": "@cf/zai-org/glm-4.7-flash",
     "notes": [
       "云端条目未通过复核 https://www.sohu.com/a/1106862858_122066678：原文没有这些数字",
-      "钛媒体 RSS 失败：HTTPSConnectionPool(host='www.tmtpost.com', port=443): Read timed out. (read timeout=28)",
+      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300",
-      "重复报道 news-20261215-6e9276：https://finance.yahoo.com/technology/ai/articles/nvidia-freeze-hands-chinas-ai-042126919.html",
+      "读取失败 https://www.digitimes.com/news/a20261216PD216/nvidia-huawei-chips-market-shipments.html：正文未提到 RTX PRO 5500",
+      "读取失败 https://www.techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china：403 Client Error: Forbidden for url: https://www.techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-ship",
+      "重复报道 news-20261215-181800：https://finance.yahoo.com/technology/ai/articles/nvidia-freeze-hands-chinas-ai-042126919.html",
       "重复报道 news-20261215-181800：https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-ai-115526807.html",
-      "未通过核对 https://www.tweaktown.com/rss/click/news/115300/?c=news-mf：摘要出现原文没有的数字",
-      "未通过核对 https://www.tweaktown.com/news/115300/nvidia-reportedly-halts-shipments-of-four-export-compliant-gpus-to-china-putting-dollars35b-in-rtx-pro-5500-orders-on-hold/index.html：摘要出现原文没有的数字",
-      "未通过核对 https://www.techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china：摘要出现原文没有的数字",
-      "重复报道 news-20261215-181800：https://www.sohu.com/a/1115112048_122014422"
+      "重复报道 news-20261215-181800：https://news.mydrivers.com/1/1173/1173996.htm",
+      "未通过核对 https://www.tweaktown.com/news/115300/nvidia-reportedly-halts-shipments-of-four-export-compliant-gpus-to-china-putting-dollars35b-in-rtx-pro-5500-orders-on-hold/index.html：摘要出现原文没有的数字"
     ]
   }
 }
