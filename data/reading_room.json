@@ -36,6 +36,24 @@
   "found_via": "Bing 新闻"
  },
  {
+  "url": "https://www.androidheadlines.com/2026/12/nvidia-pauses-legal-ai-chip-shipments-china-rtx-pro.html",
+  "title": "Nvidia Reportedly Pauses AI Chip Shipments to China Amid Growing US Scrutiny—Eve",
+  "publisher": "www.androidheadlines.com",
+  "source_type": "其他",
+  "published_at": "2026-12-17",
+  "scope": "5500",
+  "snippets": [
+   "Nvidia reportedly paused shipments of four US-compliant AI chips to China—includ",
+   "According to Reuters , citing two people familiar with the matter, Nvidia told i",
+   "Nvidia also canceled planned December deliveries of a new rack system linking 25",
+   "That cancellation hits Chinese tech giants ByteDance, Alibaba, and Tencent, whic",
+   "That controversy led Huang to briefly step down last month before Nvidia’s board",
+   "On the financial side, buyers in China and Hong Kong brought in $11.05 billion i"
+  ],
+  "seen_at": "2026-12-18",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225730584.PDF",
   "title": "行云科技：关于公司签订重大销售合同的公告",
   "publisher": "巨潮资讯",
@@ -52,6 +70,21 @@
   ],
   "seen_at": "2026-12-18",
   "found_via": "巨潮公告"
+ },
+ {
+  "url": "https://news.qq.com/rain/a/20261218A05BTA00",
+  "title": "特朗普支持松绑后！美财长松口：比英伟达H200更先进芯片未来或可 ...",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-17",
+  "scope": "context",
+  "snippets": [
+   "快科技12月18日消息， 据媒体报道，当地时间12月16日，美国财政部长斯科特·贝森特在迈阿密举行的美国商业论坛上表示，随着英伟达和AMD不断推出新一代AI芯片",
+   "贝森特表示，美国总统特朗普曾多次强调，不能让中国获得美国最先进的技术，并将 英伟达 H200划为现阶段对华AI芯片出口的性能上限。",
+   "该政策涵盖的半导体产品包括英伟达H200及其同类产品，以及其他技术水平较低的芯片。"
+  ],
+  "seen_at": "2026-12-18",
+  "found_via": "Bing 新闻"
  },
  {
   "url": "https://news.qq.com/rain/a/20261217A0BRO200",
@@ -156,7 +189,7 @@
    "Mar 30th 2026 NVIDIA Readies Rubin-based GeForce RTX 60-series with Massive RT P",
    "Jan 16th 2026 NVIDIA Reportedly Ends GeForce RTX 5070 Ti Production, RTX 5060 Ti"
   ],
-  "seen_at": "2026-12-17",
+  "seen_at": "2026-12-18",
   "found_via": "Bing 新闻"
  },
  {
@@ -428,7 +461,7 @@
    "英伟达财务数据显示，在截至2026年10月25日的季度里，中国内地和中国香港客户带来的收入升至110.5亿美元，上年同期为29.7亿美元，中国市场在其营收体系中",
    "自2022年美国限制先进芯片对华销售以来，英伟达主要向中国市场提供符合出口法规、性能相对较低的产品。"
   ],
-  "seen_at": "2026-12-16",
+  "seen_at": "2026-12-18",
   "found_via": "Bing 新闻"
  },
  {
@@ -645,41 +678,6 @@
    "虽然英伟达创始人兼首席执行官黄仁勋曾公开称，公司在该市场的份额已降至零，但是字节跳动、阿里巴巴和腾讯合计采购了超过三百万颗GPU，总价值至少达到350亿美元。"
   ],
   "seen_at": "2026-12-16",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://news.qq.com/rain/a/20261215A0AQKD00",
-  "title": "突发！英伟达暂停4款合规GPU对华出货",
-  "publisher": "腾讯新闻",
-  "source_type": "公众号",
-  "published_at": "2026-12-15",
-  "scope": "5500",
-  "snippets": [
-   "12月15日消息，据路透社报道，两名知情人士透露，英伟达已通知中国客户，暂停向中国市场交付多款符合美国 出口管制 规定的AI芯片，包括 L20 、 RTX PR",
-   "超350亿美元潜在订单面临变数",
-   "此次暂停出货的产品当中，最值得关注的是RTX PRO 5500。",
-   "RTX PRO 5500原本是一款面向专业工作站市场开发的产品，并非针对大规模AI数据中心设计的 旗舰级加速器 。",
-   "据路透社今年10月20日独家报道，字节跳动、阿里巴巴和腾讯已经订购了超过300万张RTX PRO 5500 显卡 ，按照每张约11400美元的价格计算，潜在订单",
-   "如果算上其他中国客户，RTX PRO 5500在中国市场的订单总量已经超过600万张。"
-  ],
-  "seen_at": "2026-12-15",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://news.qq.com/rain/a/20261215A0AIZY00",
-  "title": "英伟达涉中企订单逾350亿美元",
-  "publisher": "腾讯新闻",
-  "source_type": "公众号",
-  "published_at": "2026-12-15",
-  "scope": "5500",
-  "snippets": [
-   "观点网讯： 12月15日，英伟达(NVDA.US)已告知中国客户，将暂停交付多款符合美国 出口管制 规定的 AI芯片 。",
-   "据悉，此次暂停交付涉及四款产品，包括 L20 、 RTX Pro 5000 及 RTX Pro 6000D ，这些芯片主要用于运行 AI模型 。",
-   "英伟达 还向客户表示，已取消其新开发的 RTX Pro 5500 原定于12月进行的小规模付运。",
-   "英伟达原本预期RTX Pro 5500将于明年首季开始商业交付。",
-   "另据报道消息， 字节跳动 、 阿里巴巴 及 腾讯 已订购逾300万块RTX Pro 5500，总标价超过350亿美元。"
-  ],
-  "seen_at": "2026-12-15",
   "found_via": "Bing 新闻"
  }
 ]
