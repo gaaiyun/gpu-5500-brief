@@ -23,6 +23,17 @@
         "dingtalk",
         "pushplus"
       ]
+    },
+    {
+      "at": "2026-12-18T21:52+08:00",
+      "keys": [
+        "feed|leiphone-20261218-390b62",
+        "feed|tomshardware-20261217-69b5b5"
+      ],
+      "channels": [
+        "dingtalk",
+        "pushplus"
+      ]
     }
   ]
 }
