@@ -1,5 +1,37 @@
 [
  {
+  "url": "https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html",
+  "title": "60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系",
+  "publisher": "雷峰网",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-18",
+  "scope": "5500",
+  "snippets": [
+   "1.60万保时捷报价13万无人买！",
+   "4.海底捞CEO张勇任新职，年薪1000万元",
+   "60万保时捷报价13万无人买！",
+   "12月16日消息，据媒体报道，在杭州汽车城，汽车互联网营销从业者小宋在视频中介绍，一辆当初落地60多万元的保时捷Macan，如今报价13万元仍无人接手，另外仅4",
+   "针对媒体“保时捷哪款车型降价幅度最大”的问题，4S店工作人员回应称：“帕拉梅拉车型降价幅度最大，目前报价能在豪车税101.7万起征点以下，而且降价没有减多少配置",
+   "保时捷发布的2026年上半年全球交付数据显示，中国市场完成交付14501台，同比下滑32%，为全球主要区域中降幅最大的市场。"
+  ],
+  "seen_at": "2026-12-18",
+  "found_via": "雷峰网"
+ },
+ {
+  "url": "https://static.cninfo.com.cn/finalpage/2026-12-18/1225733426.PDF",
+  "title": "行云科技：关于公司签订重大销售合同的进展公告",
+  "publisher": "巨潮资讯",
+  "source_type": "公告",
+  "published_at": "2026-12-18",
+  "scope": "context",
+  "snippets": [
+   "一、合同签署情况概述近日，行云科技股份有限公司（以下简称“公司”）与VI客户签署了《采购合同》，公司向VI客户提供算力服务器，合同含税总金额为人民币47,000",
+   "三、合同履行进展对公司的影响本次交易含税总金额为47,000.00万元，预计将对公司2026年度经营业绩产生一定积极影响，且对应货款已按期回笼，增加了公司营运资"
+  ],
+  "seen_at": "2026-12-18",
+  "found_via": "巨潮公告"
+ },
+ {
   "url": "https://news.mydrivers.com/1/1174/1174402.htm",
   "title": "美国财政部长：英伟达H200可对华出售 未来将放宽性能上限",
   "publisher": "快科技",
@@ -16,6 +48,24 @@
   ],
   "seen_at": "2026-12-18",
   "found_via": "快科技"
+ },
+ {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/lutnick-chip-location-rule-could-123200002.html",
+  "title": "What Lutnick’s Chip Location Rule Could Mean for Nvidia and AMD Stock",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-18",
+  "scope": "context",
+  "snippets": [
+   "Lutnick told senators a rule requiring location verification software on chips i",
+   "China-based customers drive only about 10% of NVIDIA's revenue, and guidance alr",
+   "AMD holds licenses to ship MI308 and MI325 chips to China, so a China-focused ru",
+   "NVIDIA ( NASDAQ:NVDA ) closed the session at $137.77, up 11.75%.",
+   "Advanced Micro Devices ( NASDAQ:AMD ) closed at $507.18, up 11.60%.",
+   "NVIDIA traded at $135.04 and AMD at $497.86."
+  ],
+  "seen_at": "2026-12-18",
+  "found_via": "Bing 新闻"
  },
  {
   "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
@@ -252,8 +302,7 @@
   "scope": "context",
   "snippets": [
    "近日，多名知情人士向财新证实，英伟达已通知中国客户，将暂停向中国供应多款符合美国出口管制要求的AI芯片，包括L20、RTX PRO 5000及RTX PRO 6",
-   "此外，H20、H200等高性能数据中心芯片则需经过美国政府逐案审批，并满足相关附加条件后方可出口，但实际获批和交付推进基本处于停滞状态。",
-   "13:59 全球再通胀浪潮下的中国价格“剪刀差”"
+   "此外，H20、H200等高性能数据中心芯片则需经过美国政府逐案审批，并满足相关附加条件后方可出口，但实际获批和交付推进基本处于停滞状态。"
   ],
   "seen_at": "2026-12-18",
   "found_via": "Bing 新闻"
@@ -628,59 +677,5 @@
   ],
   "seen_at": "2026-12-15",
   "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
-  "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters",
-  "publisher": "CNBC",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-15",
-  "scope": "context",
-  "snippets": [
-   "Nvidia also told customers it cancelled planned December small-scale shipments o",
-   "Nvidia had planned to sell rack-level systems linking 256 RTX Pro 5500 cards, bu",
-   "The company had expected commercial deliveries of the RTX Pro 5500 to begin in t",
-   "Chinese technology giants ByteDance, Alibaba and Tencent had ordered more than 3",
-   "Revenue from customers headquartered in China and Hong Kong rose to $11.05 billi",
-   "The scandal led ​to Jensen Huang's resignation last month before Nvidia's board "
-  ],
-  "seen_at": "2026-12-18",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://videocardz.com/newz/nvidia-reportedly-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china",
-  "title": "NVIDIA reportedly halts RTX PRO 5500 and RTX PRO 6000D shipments to China",
-  "publisher": "VideoCardz",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-15",
-  "scope": "5500",
-  "snippets": [
-   "According to Reuters, citing two people familiar with the situation, NVIDIA has ",
-   "The company has also canceled planned December shipments of its new RTX PRO 5500",
-   "The RTX PRO 5500 was introduced in September as a new high-end workstation GPU w",
-   "NVIDIA was expected to begin commercial shipments in the first quarter of 2027, ",
-   "As we reported last month , Chinese companies had reportedly ordered more than 6",
-   "ByteDance, Alibaba and Tencent alone accounted for more than 3 million units, va"
-  ],
-  "seen_at": "2026-12-16",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225728883.PDF",
-  "title": "创业黑马：关于签署日常经营重大合同的公告",
-  "publisher": "巨潮资讯",
-  "source_type": "公告",
-  "published_at": "2026-12-15",
-  "scope": "context",
-  "snippets": [
-   "一、合同签署情况创业黑马科技集团股份有限公司（以下简称“公司”）于2026年12月15日召开第四届董事会第二十八次会议，审议通过了《关于公司签署日常经营重大合同",
-   "根据《深圳证券交易所创业板股票上市规则》《深圳证券交易所上市公司自律监管指引第2号——创业板上市公司规范运作》及《公司章程》等相关规定，上述订单属于公司日常经营",
-   "鉴于订单金额占公司最近一个会计年度经审计主营业务收入的比例超过100%，且绝对金额接近2亿元，公司董事会为了充分保障公司及全体股东的合法权益，确保合同流程的严谨",
-   "二、交易对手方介绍因交易对方信息及具体细节涉及商业机密，完整披露交易具体信息（包括客户名称、报价单定价原则、设备型号等）可能引发违约风险、造成不当竞争，损害公司",
-   "5、违约责任合同对乙方的产品交付延期违约，以及对甲方的服务费支付延期违约，均订立了相应的违约责任处罚条款；",
-   "证券代码：300688证券简称：创业黑马公告编号：2026-069如服务性能、部署质量、运行稳定性等指标未达约定标准且经整改仍无法满足要求，客户有权依约解除相应"
-  ],
-  "seen_at": "2026-12-17",
-  "found_via": "巨潮公告"
  }
 ]
