@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T10:37:45+08:00",
+  "checked_at": "2026-12-18T14:32:24+08:00",
   "date": "2026-12-18",
   "checks": [
     {
       "source_id": "weimob",
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "url": "https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml",
       "published_at": "2026-11-26",
       "status": "ok",
@@ -14,12 +14,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml",
-      "last_success_at": "2026-12-18T10:37:45+08:00",
+      "last_success_at": "2026-12-18T14:32:24+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "nandu",
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "url": "https://news.10jqka.com.cn/20261110/c681643247.shtml",
       "published_at": "2026-11-10",
       "status": "ok",
@@ -28,12 +28,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://news.10jqka.com.cn/20261110/c681643247.shtml",
-      "last_success_at": "2026-12-18T10:37:45+08:00",
+      "last_success_at": "2026-12-18T14:32:24+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "bloomberg",
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "url": "https://money.udn.com/money/story/5603/9856924",
       "published_at": "2026-11-04",
       "status": "ok",
@@ -42,12 +42,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://money.udn.com/money/story/5603/9856924",
-      "last_success_at": "2026-12-18T10:37:45+08:00",
+      "last_success_at": "2026-12-18T14:32:24+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "leiphone",
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "url": "https://www.leiphone.com/category/chips/STx9ZzfDNh5W80Bm.html",
       "published_at": "2026-10-20",
       "status": "ok",
@@ -56,12 +56,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://www.leiphone.com/category/chips/STx9ZzfDNh5W80Bm.html",
-      "last_success_at": "2026-12-18T10:37:45+08:00",
+      "last_success_at": "2026-12-18T14:32:24+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "yicai",
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "url": "https://finance.sina.com.cn/tech/roll/2026-10-09/doc-iniurfei2972823.shtml",
       "published_at": "2026-10-09",
       "status": "ok",
@@ -70,12 +70,12 @@
       },
       "sha256": "a20cab755b429c67067d7a51efa5a4455a7c1884f8e321fb4242cd318c465c0b",
       "final_url": "https://finance.sina.com.cn/tech/roll/2026-10-09/doc-iniurfei2972823.shtml",
-      "last_success_at": "2026-12-18T10:37:45+08:00",
+      "last_success_at": "2026-12-18T14:32:24+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "url": "https://www.nvidia.com/en-eu/products/workstations/professional-desktop-gpus/rtx-pro-5500/",
       "published_at": null,
       "status": "ok",
@@ -88,12 +88,12 @@
       },
       "sha256": "05da004aa211d27fc31945f4bf7833a26e36248bea5d323ff18c6c9688308e8d",
       "final_url": "https://www.nvidia.com/en-eu/products/workstations/professional-desktop-gpus/rtx-pro-5500/",
-      "last_success_at": "2026-12-18T10:37:45+08:00",
+      "last_success_at": "2026-12-18T14:32:24+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "smm",
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "url": "https://news.smm.cn/news/104154895",
       "published_at": "2026-10-13",
       "status": "ok",
@@ -103,12 +103,12 @@
       },
       "sha256": "6af43aafc054904aedfd5e0fb8f250a43b829180a0ab0d6516d794a6834a2427",
       "final_url": "https://news.smm.cn/news/104154895",
-      "last_success_at": "2026-12-18T10:37:45+08:00",
+      "last_success_at": "2026-12-18T14:32:24+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "cls",
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "url": "https://www.cls.cn/detail/2500747",
       "published_at": "2026-10-09",
       "status": "ok",
@@ -117,12 +117,12 @@
       },
       "sha256": "03412743bcdfaf091c4a274cd4a8be8f44db26128f5d61d14285f4f1429f35cb",
       "final_url": "https://www.cls.cn/detail/2500747",
-      "last_success_at": "2026-12-18T10:37:45+08:00",
+      "last_success_at": "2026-12-18T14:32:24+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/10/20/bytedance-alibaba-tencent-place-over-us35-billion-worth-of-nvidia-chip-orders-reuters-exclusive/",
       "published_at": "2026-10-20",
       "status": "ok",
@@ -131,12 +131,12 @@
       },
       "sha256": "03412743bcdfaf091c4a274cd4a8be8f44db26128f5d61d14285f4f1429f35cb",
       "final_url": "https://www.bnnbloomberg.ca/business/company-news/2026/10/20/bytedance-alibaba-tencent-place-over-us35-billion-worth-of-nvidia-chip-orders-reuters-exclusive/",
-      "last_success_at": "2026-12-18T10:37:45+08:00",
+      "last_success_at": "2026-12-18T14:32:24+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "trendforce",
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "url": "https://www.trendforce.com/news/2026/10/21/news-nvidia-rtx-pro-5500-reportedly-draws-35b-in-china-orders-with-supply-seen-at-just-5-10/",
       "published_at": "2026-10-21",
       "status": "ok",
@@ -145,12 +145,12 @@
       },
       "sha256": "03412743bcdfaf091c4a274cd4a8be8f44db26128f5d61d14285f4f1429f35cb",
       "final_url": "https://www.trendforce.com/news/2026/10/21/news-nvidia-rtx-pro-5500-reportedly-draws-35b-in-china-orders-with-supply-seen-at-just-5-10/",
-      "last_success_at": "2026-12-18T10:37:45+08:00",
+      "last_success_at": "2026-12-18T14:32:24+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "youzu",
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "url": "https://static.cninfo.com.cn/finalpage/2026-11-04/1225656231.PDF",
       "published_at": "2026-11-04",
       "status": "ok",
@@ -159,12 +159,12 @@
       },
       "sha256": "00d90998fd271a0c272cf7d90cf6c33cbe589b0deb6de648d0356a8290a613d4",
       "final_url": "https://static.cninfo.com.cn/finalpage/2026-11-04/1225656231.PDF",
-      "last_success_at": "2026-12-18T10:37:45+08:00",
+      "last_success_at": "2026-12-18T14:32:24+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "tansun",
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-10/2026-10-13/12638891.PDF",
       "published_at": "2026-10-13",
       "status": "ok",
@@ -173,12 +173,12 @@
       },
       "sha256": "122d27eb4b3682cd76c2c5b3743935f9cab91bed346e1d7c7b60d478a3ddd4e8",
       "final_url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-10/2026-10-13/12638891.PDF",
-      "last_success_at": "2026-12-18T10:37:45+08:00",
+      "last_success_at": "2026-12-18T14:32:24+08:00",
       "changed_since_last": false
     },
     {
       "source_id": "qudao",
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "url": "https://qudao.co/api/trends?timeframe=daily",
       "published_at": null,
       "market": {
@@ -342,7 +342,7 @@
         },
         "source_url": "https://qudao.co/api/trends?timeframe=daily",
         "homepage": "https://qudao.co/",
-        "collected_at": "2026-12-18T10:37:45+08:00",
+        "collected_at": "2026-12-18T14:32:24+08:00",
         "age_days": 0,
         "verification": "platform_reference",
         "independent_market_samples": false,
@@ -538,7 +538,7 @@
       },
       "sha256": "9b6c106a57d579538c42bc52175c6c6fcf7b275e8f2faf628f1f75284bf31e43",
       "final_url": "https://qudao.co/api/trends?timeframe=daily",
-      "last_success_at": "2026-12-18T10:37:45+08:00",
+      "last_success_at": "2026-12-18T14:32:24+08:00",
       "changed_since_last": false
     }
   ],
@@ -546,35 +546,35 @@
     {
       "id": "cn",
       "status": "ok",
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "url": "https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20when%3A21d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "count": 12
     },
     {
       "id": "price",
       "status": "ok",
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "url": "https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20%28%E4%BB%B7%E6%A0%BC%20OR%20%E6%8A%A5%E4%BB%B7%20OR%20%E4%BA%A4%E4%BB%98%20OR%20price%20OR%20delivery%29%20when%3A21d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
-      "count": 5
+      "count": 6
     },
     {
       "id": "global",
       "status": "ok",
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "url": "https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20%28Reuters%20OR%20NVIDIA%20OR%20supply%29%20when%3A21d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "count": 4
     },
     {
       "id": "major",
       "status": "ok",
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "url": "https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20%28site%3Areuters.com%20OR%20site%3Abloomberg.com%20OR%20site%3Acls.cn%20OR%20site%3Ayicai.com%20OR%20site%3Astcn.com%20OR%20site%3Ajiemian.com%20OR%20site%3A21jingji.com%20OR%20site%3Atrendforce.com%20OR%20site%3Adigitimes.com%29%20when%3A21d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
       "count": 0
     }
   ],
   "headlines": [],
   "headlines_carried_forward": false,
-  "headline_collection_at": "2026-12-18T10:37:45+08:00",
+  "headline_collection_at": "2026-12-18T14:32:24+08:00",
   "forecast_review": {
     "status": "review_required",
     "anchor_age_days": 22,
@@ -749,7 +749,7 @@
     },
     "source_url": "https://qudao.co/api/trends?timeframe=daily",
     "homepage": "https://qudao.co/",
-    "collected_at": "2026-12-18T10:37:45+08:00",
+    "collected_at": "2026-12-18T14:32:24+08:00",
     "age_days": 0,
     "verification": "platform_reference",
     "independent_market_samples": false,
@@ -947,7 +947,7 @@
       "EUR": 7.1905,
       "GBP": 8.5711
     },
-    "checked_at": "2026-12-18T10:37:45+08:00",
+    "checked_at": "2026-12-18T14:32:24+08:00",
     "error": ""
   },
   "fx_history": {
@@ -1182,8 +1182,8 @@
       "id": "fr_pny_pb",
       "status": "ok",
       "price": 16469.95,
-      "checked_at": "2026-12-18T10:37:45+08:00",
-      "last_success_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
+      "last_success_at": "2026-12-18T14:32:24+08:00",
       "price_since": "2026-09-30",
       "stock": "In stock in over 15 days",
       "stock_since": "2026-11-04"
@@ -1192,7 +1192,7 @@
       "id": "uk_gbics_sb",
       "status": "failed",
       "price": 12810.0,
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "last_success_at": "2026-12-10T14:24:14+08:00",
       "price_since": "2026-10-29",
       "stock": "Pre order now for stock allocation",
@@ -1203,8 +1203,8 @@
       "id": "fr_ldlc_oem",
       "status": "ok",
       "price": 18259.95,
-      "checked_at": "2026-12-18T10:37:45+08:00",
-      "last_success_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
+      "last_success_at": "2026-12-18T14:32:24+08:00",
       "price_since": "2026-11-26",
       "previous_price": 18260.0,
       "stock": "In stock in over 15 days",
@@ -1214,8 +1214,8 @@
       "id": "de_lieske_sb",
       "status": "ok",
       "price": 13963.75,
-      "checked_at": "2026-12-18T10:37:45+08:00",
-      "last_success_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
+      "last_success_at": "2026-12-18T14:32:24+08:00",
       "price_since": "2026-12-05",
       "previous_price": 13940.36,
       "stock": "ready for dispatch within 20 working days",
@@ -1508,7 +1508,7 @@
         "EUR": 7.1905,
         "GBP": 8.5711
       },
-      "checked_at": "2026-12-18T10:37:45+08:00",
+      "checked_at": "2026-12-18T14:32:24+08:00",
       "error": ""
     },
     "domestic": {
@@ -2008,11 +2008,31 @@
       }
     ],
     "model": null,
-    "generated_at": "2026-12-18T10:37:45+08:00",
+    "generated_at": "2026-12-18T14:32:24+08:00",
     "error": "400 Client Error: Bad Request for url: https://gpu-5500-intelligence.gaaiyun-risk-selfcheck.workers.dev/summarize"
   },
   "feed": {
     "items": [
+      {
+        "id": "news-20261218-eae845",
+        "title": "英伟达暂停RTX Pro 5500小批量出货，H200出口许可审批遇阻",
+        "published_at": "2026-12-18",
+        "publisher": "快科技",
+        "source_type": "行业媒体",
+        "url": "https://news.mydrivers.com/1/1174/1174402.htm",
+        "grade": "B",
+        "summary": "快科技12月18日援引路透社称，英伟达暂停L20、RTX Pro 5000、RTX Pro 6000D出货，并取消原定12月进行的RTX Pro 5500小批量出货计划；美国商务部长卢特尼克证实H200出口许可审批存在阻力。",
+        "impact": "RTX Pro 5500交付进一步推迟，H200进口成本上升。",
+        "watch": "核实RTX Pro 5500小批量出货取消的具体时间节点。",
+        "grade_label": "单一可信来源",
+        "corroboration": [],
+        "claims": [],
+        "price_cny": null,
+        "scope": "5500",
+        "tier": "核实",
+        "checked_at": "2026-12-18",
+        "age_days": 0
+      },
       {
         "id": "news-20261216-32664f",
         "title": "腾讯新闻：NVIDIA暂停RTX Pro 5500发货，取消256卡机架系统",
@@ -2067,9 +2087,7 @@
         "watch": "确认RTX Pro 5500 是否仅取消小批量出货，还是全面暂停。",
         "grade_label": "单一可信来源",
         "corroboration": [
-          "https://videocardz.com/newz/nvidia-reportedly-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china",
-          "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
-          "https://www.techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china"
+          "https://videocardz.com/newz/nvidia-reportedly-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china"
         ],
         "claims": [],
         "price_cny": null,
@@ -2090,9 +2108,7 @@
         "impact": "RTX PRO 5500 服务器出货取消，可能影响大型云厂商的集群部署计划。",
         "watch": "核实服务器出货取消是否意味着单卡出货也受影响。",
         "grade_label": "单一可信来源",
-        "corroboration": [
-          "https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-ai-115526807.html"
-        ],
+        "corroboration": [],
         "claims": [],
         "price_cny": null,
         "scope": "5500",
@@ -2455,29 +2471,6 @@
         "tier": "核实",
         "checked_at": "2026-12-06",
         "age_days": 15
-      },
-      {
-        "id": "theinformation-20261202-5500-cluster-training",
-        "title": "The Information：中国公司考虑把5500集群用于AI训练作为备选",
-        "published_at": "2026-12-02",
-        "publisher": "韩国中央日报转述The Information",
-        "source_type": "主流媒体",
-        "url": "https://www.koreajoongangdaily.com/business/chinese-ai-firms-build-makeshift-clusters-from-nvidia-desktop-chips/13004590",
-        "grade": "B",
-        "summary": "The Information（记者Qianer Liu）12月2日援引知情人士：中国公司考虑把符合美国出口规则的RTX Pro 5500等桌面GPU成串联集群，用于AI训练，字节等已发现可训练较小模型。转述媒体称，这类卡显存性能和容量有限，中国公司已要求服务器厂商提升性能；英伟达曾开发的256卡服务器近期已通知部分供应商暂停。",
-        "impact": "推断：训练用途让5500需求不只是工作站，对高密度整机的需求落空，但单卡抢货逻辑不变；256卡服务器暂停意味着大陆买家只能拿PCIe单卡自行组装。",
-        "watch": "256卡服务器是否确认暂停",
-        "grade_label": "单一可信来源",
-        "corroboration": [
-          "https://www.techmeme.com/261202/p28",
-          "https://en.sedaily.com/world/2026/12/03/chinas-ai-firms-order-10-million-desktop-gpus-from-nvidia"
-        ],
-        "claims": [],
-        "price_cny": null,
-        "scope": "5500",
-        "tier": "核实",
-        "checked_at": "2026-12-03",
-        "age_days": 16
       }
     ],
     "leads": [
@@ -2527,22 +2520,22 @@
         "snippet": ""
       },
       {
-        "title": "NVIDIA Reportedly Pauses RTX PRO 5500 and RTX PRO 6000D Shipments To China",
-        "publisher": "thinkcomputers.org",
-        "source_type": "其他",
-        "url": "https://thinkcomputers.org/nvidia-reportedly-pauses-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china/",
-        "published_at": "2026-12-16",
-        "found_via": "Bing 新闻",
-        "snippet": "Nvidia reportedly paused shipments of several China-approved AI chips amid increased U.S. scrutiny, including the L20 and RTX Pro models."
-      },
-      {
         "title": "NVIDIA reportedly halts shipments of four export-compliant GPUs to China, puttin",
         "publisher": "TweakTown",
-        "source_type": "其他",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNV3k2NWZaSVVRUUNPMkF2R1lwS01NWjhNR255MDFPTzB5RDgtT0w0YlVkR2V0cGh3YU1BaV9wS09XNVBmTW5VajV6czhyVTBUQzJVTUZpdjAtRHRsdW1NVldXRFRoLUJzUnNuLWZCZkR5a2tMbXFSZFZ6dnRhV3Z6bDJjTm83aFZoZ0dDUUtKN0xtcFlQZEZLdHVkcHAxbmhVa1B6R081anQweFJrQzJYd3VJVjI5bWtFTHh2ZkkxTlY5bDBvWjhiN1R3VkJRZExiME5UU2pLV3NBMElsckFXd3U4M2lJV01ZdUFVaVR5VFoydGo3RUxMRmFIZFFGN3g0?oc=5",
+        "source_type": "行业媒体",
+        "url": "https://www.tweaktown.com/news/115300/nvidia-reportedly-halts-shipments-of-four-export-compliant-gpus-to-china-putting-dollars35b-in-rtx-pro-5500-orders-on-hold/index.html",
         "published_at": "2026-12-16",
-        "found_via": "Google 新闻",
-        "snippet": ""
+        "found_via": "Bing 新闻",
+        "snippet": "The suspension covers the L20, RTX PRO 5000, China-exclusive RTX PRO 6000D, and planned December deliveries of the new RTX PRO 5500."
+      },
+      {
+        "title": "NVIDIA Halts RTX PRO 5500 and RTX PRO 6000D Shipments to China",
+        "publisher": "TechPowerUp",
+        "source_type": "行业媒体",
+        "url": "https://www.techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china",
+        "published_at": "2026-12-16",
+        "found_via": "Bing 新闻",
+        "snippet": "NVIDIA is officially halting sales of four graphics cards to China to comply with United States export controls, according to Reuters. Among these are NVIDIA's"
       },
       {
         "title": "消息称英伟达暂停向中国客户出货L20、RTX Pro 5000/5500/6000D",
@@ -2590,19 +2583,19 @@
         "snippet": ""
       },
       {
+        "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, can",
+        "publisher": "雅虎财经",
+        "source_type": "主流媒体",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-ai-115526807.html",
+        "published_at": "2026-12-15",
+        "found_via": "Bing 新闻",
+        "snippet": "Shipments of L20, RTX Pro 5000, and the RTX Pro 6000D to China were quietly halted with no announcement from the company, while it also told clients that it was"
+      },
+      {
         "title": "英伟达暂停向中国交付L20等芯片并取消RTX Pro 5500出货",
         "publisher": "TradingView",
         "source_type": "其他",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HUmpHbkNPcWNiNmRDcGVKS2RTMnRFS0hya3hTSWZEYzFyVDZSV3Q0T0hzeXROVGgzQnVhd19ZZTczOTJQWnd2a2t3NXRubExEQ0x6T0Rzc2tJbGJ0M1B1dHZnT3Rwdw?oc=5",
-        "published_at": "2026-12-15",
-        "found_via": "Google 新闻",
-        "snippet": ""
-      },
-      {
-        "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, can",
-        "publisher": "Tom's Hardware",
-        "source_type": "其他",
-        "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQZmluaEJJOWUtbmYxaklJaTYwcm5nSU9jZC1VQkM1cGpFOXVVeHdrTjVhZW5DaGtudGNLRWhqZXZTeHlHNG1ydGwzSHhwR2VuVkdlQ1hyRWxKaVNxb2ZtNlZDZ1FfYTYzRTUxWUlUbGZrdF9hckRONWxmM2dCODhfNmNWV1VPVi1nOUNNMHBBbk1hZW9uQldqNEgzTmNFdXV2bjgybU5KZW5fek1JV1VWdUs1SW9ENUpxVU85T1h2bXJVX2FtcVpqM0tia18ybl91d2lyS3ZTcFJRRGtfQTZPcDFRRFQtV3VGUUtSMUcxbTJiU0hSNkFwcFZsLWxTaGROY2szVm1pZi1PQndyMDJCQXd5c3h6a2U2Zkx5X3JYdXUtVnhfb2pKTnZjN21nd3ZrNlc1OGR3Zk1adTZhYmtlY3BlOVc?oc=5",
         "published_at": "2026-12-15",
         "found_via": "Google 新闻",
         "snippet": ""
@@ -2753,23 +2746,26 @@
       }
     ],
     "rejected": [],
-    "updated_at": "2026-12-18T10:37:44+08:00",
+    "updated_at": "2026-12-18T14:32:23+08:00",
     "agent": "actions-sweep+cloud-routine",
     "sweep": {
       "date": "2026-12-18",
-      "candidates": 5,
-      "read": 4,
-      "added": [],
-      "corroborated": 3,
+      "candidates": 6,
+      "read": 5,
+      "added": [
+        "news-20261218-eae845"
+      ],
+      "corroborated": 0,
       "model": "@cf/zai-org/glm-4.7-flash",
       "notes": [
         "云端条目未通过复核 https://www.sohu.com/a/1106862858_122066678：原文没有这些数字",
         "GDELT \"RTX PRO 5500\" 失败：HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=12)",
+        "Google 新闻 \"RTX PRO 5500\" when:3d 失败：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20when%3A3d&hl=",
         "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300",
-        "重复报道 tomshardware-20261215-651d58：https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-ai-115526807.html",
-        "重复报道 news-20261215-6e9276：https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
-        "重复报道 news-20261215-6e9276：https://www.techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china",
-        "未通过核对 https://www.sohu.com/a/1115217581_128075：公众号/社媒只能是 C 级且必须逐条核对说法"
+        "未通过核对 https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-ai-115526807.html：摘要出现原文没有的数字",
+        "重复报道 news-20261218-eae845：https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
+        "未通过核对 https://www.tweaktown.com/news/115300/nvidia-reportedly-halts-shipments-of-four-export-compliant-gpus-to-china-putting-dollars35b-in-rtx-pro-5500-orders-on-hold/index.html：摘要出现原文没有的数字",
+        "未通过核对 https://www.techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china：摘要出现原文没有的数字"
       ]
     },
     "mentions": [],
@@ -2898,8 +2894,13 @@
     "take": null
   },
   "digest": {
-    "headline": "今日无新报价，距最近一次新报价 13 天（德国 B2B OEM 版，2026-12-05）",
+    "headline": "今日 1 条新报价或新动态",
     "items": [
+      {
+        "tag": "情报",
+        "text": "[B 单一可信来源] 英伟达暂停RTX Pro 5500小批量出货，H200出口许可审批遇阻（快科技）",
+        "url": "https://news.mydrivers.com/1/1174/1174402.htm"
+      },
       {
         "tag": "渠道",
         "text": "1 条渠道声明（未核实），如：TradingView：英伟达暂停向中国交付L20等芯片并取消RTX Pro 5500出货",
@@ -2907,30 +2908,11 @@
       },
       {
         "tag": "线索",
-        "text": "8 条未核实线索，如：NVIDIA suspends shipments to China of the L20, RTX PRO 5000, RTX PRO 6000D and t（Foro3D）",
+        "text": "9 条未核实线索，如：NVIDIA suspends shipments to China of the L20, RTX PRO 5000, RTX PRO 6000D and t（Foro3D）",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0ItYWFGRS1aVnFIR1EzU1hPNXRQZU13MURucUNFUk1fbHl5ZUdHcXhGYjVQMjRJQTJRaUFPUlpIc0tDWGxvWW5IWFM1NXd2YzZ1ZFVzbTllZVoycnRSYWhpTGNYdWJHRE0yc3lPVl95WjNpWURyODltNnZlZm40dXJCQmRwc1RwRlFZVmpUbW5lbjNiZ2RIT2k3RDFPMnZWTnRoWjJ2Z0FfTEhRcmZjd0R3?oc=5"
-      },
-      {
-        "tag": "检索",
-        "text": "今日检索到 5 篇可读来源，读正文 4 篇，新增 0 条"
-      },
-      {
-        "tag": "近7天",
-        "text": "12-15 快科技：英伟达暂停供应多款GPU，取消RTX Pro 5500原定12月出货计划",
-        "url": "https://news.mydrivers.com/1/1173/1173486.htm"
-      },
-      {
-        "tag": "近7天",
-        "text": "12-15 南华早报：英伟达暂停对华供应L20、RTX Pro 5000、RTX Pro 5500、RTX Pro 6000D",
-        "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
-      },
-      {
-        "tag": "近7天",
-        "text": "12-15 Tom's Hardware：英伟达暂停对华供应合规芯片，取消RTX Pro 5500服务器出货",
-        "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
       }
     ],
-    "quiet": true,
+    "quiet": false,
     "days_since_quote": 13,
     "last_quote": {
       "label": "德国 B2B OEM 版",
