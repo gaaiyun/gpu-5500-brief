@@ -1,5 +1,38 @@
 [
  {
+  "url": "https://news.qq.com/rain/a/20261219A0H7R900",
+  "title": "英伟达对华禁售H200！华为AI芯片明年冲200万颗 存致命短板",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-19",
+  "scope": "context",
+  "snippets": [
+   "12月19日消息，据外媒报道称， 华为计划2027年把 AI芯片 出货量翻倍至200万颗以上，意在从英伟达手中抢夺中国市场份额。",
+   "2022年起美国限制中国获取 英伟达 尖端产品，加速了 本土替代 。",
+   "另据英伟达 10-Q财报文件 ，公司已于2026年11月宣布停止向中国市场发货 H200 ，也不再为其继任者申请对华许可，此前美方下发的小批量许可受中方限制未能"
+  ],
+  "seen_at": "2026-12-20",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-biggest-china-rival-plans-145240189.html",
+  "title": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-19",
+  "scope": "context",
+  "snippets": [
+   "Huawei told suppliers it wants to ship over 2 million AI chips in 2027, double 2",
+   "18, at $141.22, up 2.50%, after rising 11.75% on Thursday.",
+   "15 close of $119.22.",
+   "The 2027 number comes from unnamed sources, and Huawei, NVIDIA, SMIC and CXMT di",
+   "In the first half of 2026, NVIDIA held 34% of China's data-center AI chip market",
+   "NVIDIA shipped 678,000 accelerators in China over that period, down 44% from a y"
+  ],
+  "seen_at": "2026-12-20",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1116561574_121097259",
   "title": "想断了华为的“泼天富贵”？美国财政部长：英伟达H200可卖给中国",
   "publisher": "搜狐号",
@@ -44,7 +77,7 @@
    "一、合同签署情况概述近日，行云科技股份有限公司（以下简称“公司”）与VI客户签署了《采购合同》，公司向VI客户提供算力服务器，合同含税总金额为人民币47,000",
    "三、合同履行进展对公司的影响本次交易含税总金额为47,000.00万元，预计将对公司2026年度经营业绩产生一定积极影响，且对应货款已按期回笼，增加了公司营运资"
   ],
-  "seen_at": "2026-12-19",
+  "seen_at": "2026-12-20",
   "found_via": "巨潮公告"
  },
  {
@@ -98,7 +131,7 @@
    "Advanced Micro Devices ( NASDAQ:AMD ) closed at $507.18, up 11.60%.",
    "NVIDIA traded at $135.04 and AMD at $497.86."
   ],
-  "seen_at": "2026-12-19",
+  "seen_at": "2026-12-20",
   "found_via": "Bing 新闻"
  },
  {
@@ -170,7 +203,7 @@
    "4.违约责任：乙方未按照本合同约定的时间完成交货的，乙方应将逾期交付的标的物对应的已支付的合同款项(如有)退还给甲方，乙方应按逾期交付标的金额的万分之五的标准向",
    "四、合同对上市公司的影响1.本次总金额约47,000万元，若合同顺利履行，将对公司本年度经营业绩产生积极影响；"
   ],
-  "seen_at": "2026-12-19",
+  "seen_at": "2026-12-20",
   "found_via": "巨潮公告"
  },
  {
@@ -337,7 +370,7 @@
    "二、本次进展及补充协议主要内容2026年12月15日，北京金刚与算力客户C签署《〈销售合同〉补充协议》，因算力客户C需求变更，经双方友好协商，对原合同项下产品部",
    "主要变更内容如下：甲方（购货方）：算力客户C乙方（供货方）：北京金刚（一）补充协议调整后，合同含税总金额为人民币13,905.92万元。"
   ],
-  "seen_at": "2026-12-19",
+  "seen_at": "2026-12-20",
   "found_via": "巨潮公告"
  },
  {
@@ -352,7 +385,7 @@
    "按采购金额计算，本合同金额占公司最近一期经审计总资产的15.06%，属于公司日常经营重大采购合同，已经公司第六届董事会第二十一次会议审议通过。",
    "根据原合同约定，政通智算已将首笔预付款2,880万元存入以政通智算名义开立的双方共管账户。"
   ],
-  "seen_at": "2026-12-19",
+  "seen_at": "2026-12-20",
   "found_via": "巨潮公告"
  },
  {
@@ -370,7 +403,7 @@
    "3、付款条款：买方以银行转帐方式支付货款，卖方收到货款后向买方交付等值合法的发票。",
    "逾期30天仍未付清货款的，卖方可停止发货、要求买方返还已交付货物，同时买方须向卖方支付合同总价款30%的违约金。"
   ],
-  "seen_at": "2026-12-19",
+  "seen_at": "2026-12-20",
   "found_via": "巨潮公告"
  },
  {
@@ -643,39 +676,6 @@
    "Securities and Exchange Commission , revenue from customers headquartered in Chi"
   ],
   "seen_at": "2026-12-17",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.huxiu.com/article/4913567.html",
-  "title": "DeepSeek用华为卡，摆脱英伟达依赖",
-  "publisher": "虎嗅",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-15",
-  "scope": "context",
-  "snippets": [
-   "117.9元是按实际处理的Token量和闲时API价格折算的收入。",
-   "据DeepSeek披露，新版V4.1 Flash（1214）由英伟达GPU和华为昇腾950DT联合训练。",
-   "2024年7月，梁文锋在接受媒体采访时谈到，英伟达能看到下一代的技术趋势，手里有路线图。",
-   "当时，DeepSeek用的是英伟达的H800。",
-   "同样按照闲时价格折算，另一款未具名的竞品单卡每小时收入为318.1元。",
-   "等到下一代V5版本，也许DeepSeek就可以全面摆脱英伟达。"
-  ],
-  "seen_at": "2026-12-15",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.huxiu.com/article/4913564.html",
-  "title": "大厂暗线：台前争AI，台下抢芯片",
-  "publisher": "虎嗅",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-15",
-  "scope": "context",
-  "snippets": [
-   "12月2日，路透社披露，腾讯、阿里巴巴和字节跳动正在调整2027年的算力采购预算，将原本用于购买英伟达芯片及相关算力服务的部分资金，转向国内供应商。",
-   "据知情人士透露，腾讯原计划明年至少投入300亿元采购英伟达芯片，目前正考虑将相关采购及租赁预算的至多一半转向国内供应商。",
-   "更值得关注的是，阿里仍然维持2030年云业务外部收入达到1000亿美元的长期目标，而这一目标背后的AI基础设施规划，本身就建立在平头哥国产芯片供应链计划之上。"
-  ],
-  "seen_at": "2026-12-15",
   "found_via": "Bing 新闻"
  }
 ]
