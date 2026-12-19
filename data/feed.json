@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T14:09:40+08:00",
+  "updated_at": "2026-12-19T21:12:52+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -488,13 +488,23 @@
   ],
   "leads": [
     {
-      "title": "NVIDIA suspends shipments to China of the L20, RTX PRO 5000, RTX PRO 6000D and t",
-      "publisher": "Foro3D",
+      "title": "NVIDIA Suspends Shipments of the RTX Pro 5500 and Pro 6000D",
+      "publisher": "overclocking.com",
       "source_type": "其他",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0ItYWFGRS1aVnFIR1EzU1hPNXRQZU13MURucUNFUk1fbHl5ZUdHcXhGYjVQMjRJQTJRaUFPUlpIc0tDWGxvWW5IWFM1NXd2YzZ1ZFVzbTllZVoycnRSYWhpTGNYdWJHRE0yc3lPVl95WjNpWURyODltNnZlZm40dXJCQmRwc1RwRlFZVmpUbW5lbjNiZ2RIT2k3RDFPMnZWTnRoWjJ2Z0FfTEhRcmZjd0R3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTWZxM0dvd1MzdVF2Z1pnRERYR015cDZDTlo2ZGhVTkdkZjN3MHZNNWZ3N01SeV85VF8zNHVIWGxwdmwyM3liVnBFdmFnb1VsTTV3OUp0RUV5bXhIWGxhdTJJUTZ2eFVvN2tqUXhZUzJjZFIwWVIzUWVNN3FKcEJ0di1jXy1EOUJfY0E5T25WenBEQQ?oc=5",
       "published_at": "2026-12-18",
       "found_via": "Google 新闻",
       "snippet": "",
+      "seen_at": "2026-12-19"
+    },
+    {
+      "title": "350亿美元；英伟达把对华交付按下了暂停键",
+      "publisher": "搜狐号",
+      "source_type": "公众号",
+      "url": "https://www.sohu.com/a/1115287678_116365",
+      "published_at": "2026-12-17",
+      "found_via": "Bing 新闻",
+      "snippet": "12 月 15 日，英伟达通知中国客户，暂停交付多款 AI 芯片。涉及四款产品，包括 L20、RTX Pro 5000 和 RTX Pro 6000D。 原定 12 月小规模付运的 RTX Pro 5500，也被取消了。这款本来计划明年一季度开始商业交付。 受影响最大的是订单。据报道，字节跳动、阿里巴巴和腾讯已经订了超",
       "seen_at": "2026-12-19"
     },
     {
@@ -546,6 +556,16 @@
       "found_via": "Google 新闻",
       "snippet": "",
       "seen_at": "2026-12-17"
+    },
+    {
+      "title": "NVIDIA Reportedly Pauses RTX PRO 5500 and RTX PRO 6000D Shipments To China",
+      "publisher": "thinkcomputers.org",
+      "source_type": "其他",
+      "url": "https://thinkcomputers.org/nvidia-reportedly-pauses-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china/",
+      "published_at": "2026-12-16",
+      "found_via": "Bing 新闻",
+      "snippet": "Nvidia reportedly paused shipments of several China-approved AI chips amid increased U.S. scrutiny, including the L20 and RTX Pro models.",
+      "seen_at": "2026-12-19"
     },
     {
       "title": "NVIDIA reportedly halts shipments of four export-compliant GPUs to China, puttin",
@@ -606,16 +626,6 @@
       "found_via": "Google 新闻",
       "snippet": "",
       "seen_at": "2026-12-16"
-    },
-    {
-      "title": "NVIDIA Halts RTX PRO 5500 and RTX PRO 6000D Shipments to China",
-      "publisher": "TechPowerUp",
-      "source_type": "行业媒体",
-      "url": "https://www.techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china",
-      "published_at": "2026-12-15",
-      "found_via": "Bing 新闻",
-      "snippet": "NVIDIA is officially halting sales of four graphics cards to China to comply with United States export controls, according to Reuters. Among these are NVIDIA's ",
-      "seen_at": "2026-12-19"
     },
     {
       "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, can",
@@ -776,16 +786,6 @@
       "found_via": "WebSearch",
       "snippet": "美国对新加坡、马来西亚、印尼、泰国、巴西的芯片许可新规后，马来西亚和泰国部分数据中心建设暂停（12月10日首次报道）",
       "seen_at": "2026-12-15"
-    },
-    {
-      "title": "Citi: RTX PRO 5500 orders in China exceed 10 million units; graphic DRAM demand ",
-      "publisher": "富途牛牛",
-      "source_type": "其他",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUzF4NmhTVmxOb3cxYkRLdEZsQzVkeTZ1clRDcmEtNHdrMjBNT1lVOGU5NnNjR2Y0dXl3VHVJdEJUd2lOdzBSMUx6dmNDYUptQ2s0VWZvSWpadEVRa3RXOGRfN1dGTG4xbktaNzhRN2xKeWpoaVhOSnNhSWJZcG4zTmpkNjlhcVEzcDVNNXJPSE9lQWdfalMtX0l3?oc=5",
-      "published_at": "2026-12-09",
-      "found_via": "Google 新闻",
-      "snippet": "",
-      "seen_at": "2026-12-09"
     }
   ],
   "mentions": [],
@@ -891,11 +891,11 @@
       "wechat": 1
     },
     "2026-12-17": {
-      "media": 11,
+      "media": 15,
       "wechat": 1
     },
     "2026-12-18": {
-      "media": 5,
+      "media": 6,
       "wechat": 0
     },
     "2026-12-19": {
@@ -909,7 +909,7 @@
   },
   "sweep": {
     "date": "2026-12-19",
-    "candidates": 4,
+    "candidates": 3,
     "read": 2,
     "added": [],
     "corroborated": 0,
@@ -919,8 +919,7 @@
       "云端条目未通过复核 https://www.sohu.com/a/1106862858_122066678：原文没有这些数字",
       "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300",
-      "读取失败 https://www.techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china：403 Client Error: Forbidden for url: https://www.techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-ship",
-      "重复报道 news-20261215-6dd500：https://www.sohu.com/a/1115287678_116365",
+      "未通过核对 https://www.sohu.com/a/1115287678_116365：公众号/社媒只能是 C 级且必须逐条核对说法",
       "未通过核对 https://www.sohu.com/a/1115217581_128075：摘要出现原文没有的数字"
     ]
   }
