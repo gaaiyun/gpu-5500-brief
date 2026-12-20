@@ -1,5 +1,23 @@
 [
  {
+  "url": "https://www.sohu.com/a/1117318946_122371772",
+  "title": "光刻机再强也怕最后一公里！美国丢的两车芯片值13亿元，第三批 ...",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-20",
+  "scope": "context",
+  "snippets": [
+   "今年8月29日，一批价值高达1140万美元的英伟达芯片，从奥克兰装车，原定运往得克萨斯州。",
+   "在过去的2025年，弗里蒙特和联合城两地的警方，也曾多次调查针对英伟达货物的入室盗窃案件，涉案金额超过750万美元。",
+   "更令人匪夷所思的是，今年9月，一群窃贼竟然在弗里蒙特偷走了两辆印有英伟达标志的挂车，打开一看，里面装的竟然是18吨沙子，原来那是自动驾驶卡车公司用来压车的配重。",
+   "美国物流行业媒体统计显示，从6月初到8月中旬，已经报案的数据中心设备和高价值科技货物被盗金额高达1.1亿美元，单起最高的损失更是达到了3800万美元。",
+   "两人均当庭表示不认罪，并被裁定以10万美元的保释金为条件释放。",
+   "中国海关总署的数据清晰地表明，2025年中国进口集成电路高达4200多亿美元，连续多年位居进口第一大商品。"
+  ],
+  "seen_at": "2026-12-20",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1117239300_128075",
   "title": "英伟达探索保留先进AI服务器产权，通过合作协议约束服务器部署与 ...",
   "publisher": "搜狐号",
@@ -659,18 +677,5 @@
   ],
   "seen_at": "2026-12-17",
   "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
-  "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
-  "publisher": "南华早报",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-15",
-  "scope": "5500",
-  "snippets": [
-   "The suspension covered the L20, RTX Pro 5000, RTX Pro 5500 and RTX Pro 6000D pro"
-  ],
-  "seen_at": "2026-12-15",
-  "found_via": "南华早报科技"
  }
 ]
