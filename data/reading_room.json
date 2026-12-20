@@ -1,5 +1,18 @@
 [
  {
+  "url": "https://www.sohu.com/a/1117239300_128075",
+  "title": "英伟达探索保留先进AI服务器产权，通过合作协议约束服务器部署与 ...",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-19",
+  "scope": "context",
+  "snippets": [
+   "2026年12月18日，一则报道披露，黄仁勋向美国议员解释了一种针对先进AI芯片转移风险的安排思路：服务器所有权仍由英伟达持有，设备部署与使用则纳入合作协议约束"
+  ],
+  "seen_at": "2026-12-20",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://news.qq.com/rain/a/20261219A0H7R900",
   "title": "英伟达对华禁售H200！华为AI芯片明年冲200万颗 存致命短板",
   "publisher": "腾讯新闻",
@@ -658,24 +671,6 @@
    "据英伟达的财报，截至今年10月25日，公司对中国大陆和香港客户销售额达到110.5亿美元，远超去年同期的29.7亿美元。"
   ],
   "seen_at": "2026-12-18",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.ibtimes.com/nvidia-suspends-ai-chip-shipments-china-3810904",
-  "title": "Nvidia Spent Years Fighting To Keep China Sales Alive. Now It’s Halting Shipment",
-  "publisher": "www.ibtimes.com",
-  "source_type": "其他",
-  "published_at": "2026-12-15",
-  "scope": "5500",
-  "snippets": [
-   "It has also canceled planned December shipments of a newer chip that attracted m",
-   "Nvidia has informed Chinese customers that it is pausing deliveries of four prod",
-   "Nvidia has canceled planned small-scale December shipments of its RTX Pro 5500 c",
-   "The chipmaker had also developed rack-level systems connecting 256 RTX Pro 5500 ",
-   "In an October report , Reuters revealed that ByteDance, Alibaba and Tencent had ",
-   "Securities and Exchange Commission , revenue from customers headquartered in Chi"
-  ],
-  "seen_at": "2026-12-17",
   "found_via": "Bing 新闻"
  }
 ]

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T03:57:03+08:00",
+  "updated_at": "2026-12-20T10:08:09+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -914,6 +914,7 @@
       "云端条目未通过复核 https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml：原文没有这些数字",
       "云端条目未通过复核 https://www.sohu.com/a/1106862858_122066678：原文没有这些数字",
       "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
+      "Google 新闻 \"RTX PRO 5500\" when:3d 失败：503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20when%3A3d&h",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }
