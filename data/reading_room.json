@@ -125,7 +125,7 @@
    "一、合同签署情况概述近日，行云科技股份有限公司（以下简称“公司”）与VI客户签署了《采购合同》，公司向VI客户提供算力服务器，合同含税总金额为人民币47,000",
    "三、合同履行进展对公司的影响本次交易含税总金额为47,000.00万元，预计将对公司2026年度经营业绩产生一定积极影响，且对应货款已按期回笼，增加了公司营运资"
   ],
-  "seen_at": "2026-12-20",
+  "seen_at": "2026-12-21",
   "found_via": "巨潮公告"
  },
  {
@@ -179,7 +179,7 @@
    "Advanced Micro Devices ( NASDAQ:AMD ) closed at $507.18, up 11.60%.",
    "NVIDIA traded at $135.04 and AMD at $497.86."
   ],
-  "seen_at": "2026-12-20",
+  "seen_at": "2026-12-21",
   "found_via": "Bing 新闻"
  },
  {
@@ -251,7 +251,7 @@
    "4.违约责任：乙方未按照本合同约定的时间完成交货的，乙方应将逾期交付的标的物对应的已支付的合同款项(如有)退还给甲方，乙方应按逾期交付标的金额的万分之五的标准向",
    "四、合同对上市公司的影响1.本次总金额约47,000万元，若合同顺利履行，将对公司本年度经营业绩产生积极影响；"
   ],
-  "seen_at": "2026-12-20",
+  "seen_at": "2026-12-21",
   "found_via": "巨潮公告"
  },
  {
@@ -563,41 +563,6 @@
   "found_via": "Bing 新闻"
  },
  {
-  "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business",
-  "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro",
-  "publisher": "Tom's Hardware",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-15",
-  "scope": "5500",
-  "snippets": [
-   "According to Reuters , Nvidia has stopped shipments of the L20, RTX Pro 5000, an",
-   "Meanwhile, shipments of RTX Pro 5500 servers, equipped with 256 GPUs, were repor",
-   "Reuters reports that the company’s revenue from its customers whose headquarters",
-   "Although it is unclear if the cancelation only affects the rack-mounted RTX Pro ",
-   "But despite the bans being in place for over four years, there are still reports"
-  ],
-  "seen_at": "2026-12-15",
-  "found_via": "Tom's Hardware"
- },
- {
-  "url": "https://www.techspot.com/news/114968-nvidia-suspends-shipments-several-ai-chips-china-amid.html",
-  "title": "Nvidia suspends shipments of several AI chips to China amid mounting scrutiny",
-  "publisher": "www.techspot.com",
-  "source_type": "其他",
-  "published_at": "2026-12-15",
-  "scope": "5500",
-  "snippets": [
-   "According to Reuters , which cited two people familiar with the matter, Nvidia i",
-   "The anonymous sources also said that Nvidia told customers it had canceled small",
-   "One of the sources said Nvidia had planned to sell rack-scale systems packing 25",
-   "Nvidia had expected to start commercial shipments of the RTX Pro 5500 in the fir",
-   "Reuters reported in October that Chinese tech giants ByteDance, Alibaba, and Ten",
-   "The RTX Pro 5500"
-  ],
-  "seen_at": "2026-12-15",
-  "found_via": "Bing 新闻"
- },
- {
   "url": "https://www.sohu.com/a/1115566927_120099845",
   "title": "7家AI大厂用华为昇腾芯片训练出最新大模型，国产大模型去英伟达化 ...",
   "publisher": "搜狐号",
@@ -677,5 +642,23 @@
   ],
   "seen_at": "2026-12-17",
   "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://news.qq.com/rain/a/20261021A07X2300",
+  "title": "2300多亿抢工作站显卡，大厂等它来救急",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-10-21",
+  "scope": "5500",
+  "snippets": [
+   "近日，据路透社报道，三家中国互联网大厂合计订购了超过300万块 英伟达 RTX PRO 5500 显卡。",
+   "按照每块约11400美元的目录价计算，这批订单的潜在金额超过350亿美元。",
+   "要知道，RTX PRO 5500是一张工作站显卡。",
+   "据报道，中国客户对这款卡的总订单已经超过600万块，而英伟达告诉合作伙伴，2027年这款卡的全球产量，可能不超过300万块。",
+   "英伟达已向合作伙伴打过招呼，最终可能只能满足所订数量的5%至10%。",
+   "对中国客户来说，RTX PRO 5500有一个很实在的优势：合规，能买。"
+  ],
+  "seen_at": "2026-12-21",
+  "found_via": "人工转入"
  }
 ]
