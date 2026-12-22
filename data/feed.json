@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:05:06+08:00",
+  "updated_at": "2026-12-22T15:31:23+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -488,6 +488,16 @@
   ],
   "leads": [
     {
+      "title": "英特尔获中国科技巨头超200万颗AI芯片采购承诺，潜在订单金额最高 ...",
+      "publisher": "腾讯新闻",
+      "source_type": "公众号",
+      "url": "https://news.qq.com/rain/a/20261222A0AIQ900",
+      "published_at": "2026-12-22",
+      "found_via": "Bing 新闻",
+      "snippet": "BlockBeats 消息，12 月 22 日，据路透社报道，英特尔已获得中国主要云服务商对其新款 Crescent Island AI 芯片的采购承诺，字节跳动、阿里巴巴和腾讯等企业承诺合计采购超过 200 万颗，潜在订单金额约 160 亿至 220 亿美元。不过，目前相关采购尚未形成正式订单。 英特尔正将 Cres",
+      "seen_at": "2026-12-22"
+    },
+    {
       "title": "NVIDIA Suspends Shipments of the RTX Pro 5500 and Pro 6000D",
       "publisher": "overclocking.com",
       "source_type": "其他",
@@ -776,16 +786,6 @@
       "found_via": "云端条目未通过复核",
       "snippet": "华为轮值董事长徐直军在2026全球核心供应伙伴大会致辞中首次披露昇腾2026年发货量突破百万，并给出未来五年增长10倍的预期。",
       "seen_at": "2026-12-16"
-    },
-    {
-      "title": "Malaysia and Thailand Data Centre Builds Paused After US Chip Curbs, Sources Say",
-      "publisher": "nezt.com转述",
-      "source_type": "其他",
-      "url": "https://www.nezt.com/journal/malaysia-and-thailand-data-centre-builds-paused-after-us-chip-curbs-sources-say",
-      "published_at": "2026-12-10",
-      "found_via": "WebSearch",
-      "snippet": "美国对新加坡、马来西亚、印尼、泰国、巴西的芯片许可新规后，马来西亚和泰国部分数据中心建设暂停（12月10日首次报道）",
-      "seen_at": "2026-12-15"
     }
   ],
   "mentions": [],
@@ -899,8 +899,8 @@
       "wechat": 0
     },
     "2026-12-22": {
-      "media": 4,
-      "wechat": 0
+      "media": 10,
+      "wechat": 1
     }
   },
   "take": {
@@ -909,16 +909,20 @@
   },
   "sweep": {
     "date": "2026-12-22",
-    "candidates": 1,
-    "read": 0,
+    "candidates": 3,
+    "read": 2,
     "added": [],
     "corroborated": 0,
-    "model": null,
+    "model": "@cf/zai-org/glm-4.7-flash",
     "notes": [
       "云端条目未通过复核 https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml：原文没有这些数字",
       "云端条目未通过复核 https://www.sohu.com/a/1106862858_122066678：原文没有这些数字",
-      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
-      "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
+      "GDELT \"RTX PRO 5500\" 失败：HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=12)",
+      "钛媒体 RSS 失败：HTTPSConnectionPool(host='www.tmtpost.com', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeout",
+      "雷峰网 RSS 失败：HTTPSConnectionPool(host='www.leiphone.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutEr",
+      "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300",
+      "无关：https://news.mydrivers.com/1/1175/1175210.htm",
+      "未通过核对 https://news.qq.com/rain/a/20261222A0AIQ900：摘要出现原文没有的数字"
     ]
   }
 }
