@@ -1,5 +1,21 @@
 [
  {
+  "url": "https://finance.yahoo.com/technology/ai/articles/intel-eyes-22-billion-ai-201912629.html",
+  "title": "Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-23",
+  "scope": "5500",
+  "snippets": [
+   "export restrictions, Intel ( INTC , Financials ) may sell up to $22 billion wort",
+   "According to reports, Intel is undercutting Nvidia's approximately $11,400 RTX P",
+   "Accordingly, the commitments could be worth anywhere from $16 billion to $22 bil",
+   "The opportunity could give Intel a much-needed foothold in an AI chip market tha"
+  ],
+  "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
   "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud gi",
   "publisher": "Tom's Hardware",
@@ -16,6 +32,24 @@
   ],
   "seen_at": "2026-12-23",
   "found_via": "Tom's Hardware"
+ },
+ {
+  "url": "https://www.sohu.com/a/1118453842_122576004",
+  "title": "旧案再起风波！英伟达向中国作秘密承诺？华盛顿硅谷掀起争论",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-22",
+  "scope": "context",
+  "snippets": [
+   "12月7日，彭博社报道，说英伟达当年为了让中国监管部门点头，作出过相关安排。",
+   "英伟达在2019年宣布收购迈络思，交易金额约69亿美元，2020年正式完成，审批链上最后一颗钉子，攥在中国监管部门手里。",
+   "英伟达从2026年4月起才有资格申请解除相关条件，在监管正式松绑之前，这些条款依然牢牢捆着它，一条都少不了。",
+   "英伟达的回应出现在12月3日的参议院听证会上，黄仁勋把它称作一份非公开协议，而不是秘密协议，两个词只差一个字，味道却完全两样。",
+   "2024年12月，中国对英伟达启动反垄断调查，九个月后，监管部门完成初步调查，认为英伟达存在违反反垄断法与收购附加条件的情形，决定开展进一步调查。",
+   "信息来源：美联社丨2026-12-7丨有证据显示，为获得关键技术，英伟达同意了中国提出的“非公开”条款 返回搜狐，查看更多"
+  ],
+  "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
  },
  {
   "url": "https://www.sohu.com/a/1118340232_128469",
@@ -145,6 +179,24 @@
   "found_via": "Bing 新闻"
  },
  {
+  "url": "https://news.qq.com/rain/a/20261222A0CHY400",
+  "title": "英伟达停供窗口期，英特尔GPU瞄准1340亿元大单：中国AI算力采购格局 ...",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-22",
+  "scope": "context",
+  "snippets": [
+   "导语： 2026年12月22日，路透社披露的一则消息在AI芯片市场引发连锁反应：在英伟达多款AI芯片暂停对华供货的背景下，英特尔正加速切入中国AI芯片市场，其C",
+   "一、200万颗承诺背后：一张尚未落笔的千亿订单",
+   "根据路透社报道，中国多家科技巨头已向英特尔表达采购超过200万颗Crescent Island GPU的意向。",
+   "按照英特尔向中国客户提供的8000至11000美元报价区间测算，这笔潜在订单规模超过200亿美元，折合人民币约1340亿元。",
+   "LPDDR5X而非HBM的选择，则是在显存成本、带宽与供应稳定性之间做折中；",
+   "英特尔对中国客户的报价为8000至11000美元，低于英伟达RTX PRO 5500此前约11400美元的报价。"
+  ],
+  "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://news.qq.com/rain/a/20261222A0AIQ900",
   "title": "英特尔获中国科技巨头超200万颗AI芯片采购承诺，潜在订单金额最高 ...",
   "publisher": "腾讯新闻",
@@ -209,6 +261,24 @@
    "Intel is marketing its upcoming Crescent Island processor as an alternative to N",
    "The company is offering its chips for between $8,000 and $11,000 each, undercutt",
    "Nvidia chief executive Jensen Huang has estimated China's AI chip market at appr"
+  ],
+  "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-falls-4-congress-passes-184033257.html",
+  "title": "Nvidia Falls 4% as Congress Passes Chip Export Curbs: Schumer Warns of “The First Step of Many”",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-22",
+  "scope": "context",
+  "snippets": [
+   "Nvidia fell 4%, with two toolmakers lower, after the House passed a chip export-",
+   "Nvidia ( NVDA:NASDAQ ) fell 4% this morning.",
+   "TIKR tracks 65 analysts on Nvidia.",
+   "Customers in China and Hong Kong brought Nvidia $11.05 billion in the quarter en",
+   "And its $130.0 billion revenue outlook for this quarter already assumes no data ",
+   "AI clouds, industrial and enterprise buyers made up 45.3% of Nvidia's data cente"
   ],
   "seen_at": "2026-12-23",
   "found_via": "Bing 新闻"
@@ -594,67 +664,5 @@
   ],
   "seen_at": "2026-12-19",
   "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china",
-  "title": "NVIDIA Halts RTX PRO 5500 and RTX PRO 6000D Shipments to China",
-  "publisher": "TechPowerUp",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-16",
-  "scope": "5500",
-  "snippets": [
-   "RTX PRO 5500",
-   "Nov 13th 2026 NVIDIA Allegedly Engineered Scarcity By Funding AI Startups To Buy",
-   "Nov 3rd 2026 NVIDIA GeForce RTX 50-Series Scheduled for up to $500 Price Hike Th",
-   "Oct 10th 2026 NVIDIA Reportedly Ending the RTX 5090, Reserves GB202 Silicon for ",
-   "Mar 30th 2026 NVIDIA Readies Rubin-based GeForce RTX 60-series with Massive RT P",
-   "Jan 16th 2026 NVIDIA Reportedly Ends GeForce RTX 5070 Ti Production, RTX 5060 Ti"
-  ],
-  "seen_at": "2026-12-18",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.caixin.com/2026-12-16/102516220.html",
-  "title": "英伟达暂停对华供应多款非管制芯片 涉及L20、RTX PRO 5000等产品",
-  "publisher": "财新",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-16",
-  "scope": "context",
-  "snippets": [
-   "近日，多名知情人士向财新证实，英伟达已通知中国客户，将暂停向中国供应多款符合美国出口管制要求的AI芯片，包括L20、RTX PRO 5000及RTX PRO 6",
-   "此外，H20、H200等高性能数据中心芯片则需经过美国政府逐案审批，并满足相关附加条件后方可出口，但实际获批和交付推进基本处于停滞状态。"
-  ],
-  "seen_at": "2026-12-19",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730258.PDF",
-  "title": "金刚光伏：关于日常经营重大合同的进展公告",
-  "publisher": "巨潮资讯",
-  "source_type": "公告",
-  "published_at": "2026-12-16",
-  "scope": "context",
-  "snippets": [
-   "一、合同概述甘肃金刚光伏股份有限公司（以下简称“公司”）全资孙公司北京金刚数海智算科技有限公司（以下简称“北京金刚”）与算力客户C于2026年12月11日签署了",
-   "二、本次进展及补充协议主要内容2026年12月15日，北京金刚与算力客户C签署《〈销售合同〉补充协议》，因算力客户C需求变更，经双方友好协商，对原合同项下产品部",
-   "主要变更内容如下：甲方（购货方）：算力客户C乙方（供货方）：北京金刚（一）补充协议调整后，合同含税总金额为人民币13,905.92万元。"
-  ],
-  "seen_at": "2026-12-20",
-  "found_via": "巨潮公告"
- },
- {
-  "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225729895.PDF",
-  "title": "数字政通：关于全资二级子公司签署日常经营重大合同的进展公告",
-  "publisher": "巨潮资讯",
-  "source_type": "公告",
-  "published_at": "2026-12-16",
-  "scope": "context",
-  "snippets": [
-   "根据合同约定，政通智算将向A公司采购服务器，累计采购金额预计为人民币57,600万元（含税）。",
-   "按采购金额计算，本合同金额占公司最近一期经审计总资产的15.06%，属于公司日常经营重大采购合同，已经公司第六届董事会第二十一次会议审议通过。",
-   "根据原合同约定，政通智算已将首笔预付款2,880万元存入以政通智算名义开立的双方共管账户。"
-  ],
-  "seen_at": "2026-12-20",
-  "found_via": "巨潮公告"
  }
 ]

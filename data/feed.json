@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T00:43:19+08:00",
+  "updated_at": "2026-12-23T05:40:04+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -893,11 +893,11 @@
       "wechat": 0
     },
     "2026-12-22": {
-      "media": 22,
+      "media": 25,
       "wechat": 2
     },
     "2026-12-23": {
-      "media": 1,
+      "media": 3,
       "wechat": 0
     }
   },
@@ -907,11 +907,9 @@
   },
   "sweep": {
     "date": "2026-12-23",
-    "candidates": 8,
-    "read": 7,
-    "added": [
-      "news-20261222-1e0d70"
-    ],
+    "candidates": 7,
+    "read": 6,
+    "added": [],
     "corroborated": 0,
     "model": "@cf/zai-org/glm-4.7-flash",
     "notes": [
@@ -919,11 +917,11 @@
       "云端条目未通过复核 https://www.sohu.com/a/1106862858_122066678：原文没有这些数字",
       "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300",
+      "无关：https://finance.yahoo.com/technology/ai/articles/intel-eyes-22-billion-ai-201912629.html",
       "无关：https://news.mydrivers.com/1/1175/1175257.htm",
       "无关：https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
       "无关：https://tech.ifeng.com/c/8z4AxOLUq2C",
       "无关：https://tech.ifeng.com/c/8z484JNvEtU",
-      "无关：https://news.qq.com/rain/a/20261222A0F5FQ00",
       "无关：https://news.qq.com/rain/a/20261222A0FGF800"
     ]
   }
