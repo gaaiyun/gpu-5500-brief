@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T15:31:23+08:00",
+  "updated_at": "2026-12-23T00:43:19+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -23,6 +23,22 @@
     "巨潮公告 GPU / 英伟达 / 算力 / 采购合同 / 日常经营合同 / 重大合同"
   ],
   "items": [
+    {
+      "id": "news-20261222-1e0d70",
+      "title": "天阳科技采购RTX PRO 5500未披露风险被罚400万元",
+      "published_at": "2026-12-22",
+      "publisher": "快科技",
+      "source_type": "行业媒体",
+      "url": "https://news.mydrivers.com/1/1175/1175210.htm",
+      "grade": "B",
+      "summary": "西藏监管局拟对天阳科技及高管罚款400万元，因10月9日发布采购2万张RTX PRO 5500的公众号文章未披露风险及影响。",
+      "impact": "监管处罚可能影响其他公司采购RTX PRO 5500的信息披露合规性，增加渠道采购的合规成本。",
+      "watch": "核实监管处罚的具体执行情况及后续合规要求。",
+      "corroboration": [],
+      "claims": [],
+      "checked_at": "2026-12-23",
+      "found_via": "快科技"
+    },
     {
       "id": "leiphone-20261218-390b62",
       "title": "雷峰网：英伟达暂停RTX Pro 5500等芯片交付",
@@ -466,24 +482,6 @@
       ],
       "claims": [],
       "checked_at": "2026-12-03"
-    },
-    {
-      "id": "reuters-20261202-budget-shift",
-      "title": "路透：腾讯、阿里、字节将部分2027年英伟达预算转向国产芯片",
-      "published_at": "2026-12-02",
-      "publisher": "路透社（Yahoo Finance转载）",
-      "source_type": "主流媒体",
-      "scope": "context",
-      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html",
-      "grade": "B",
-      "summary": "路透12月2日援引四名知情人士：腾讯、阿里、字节正把2027年原计划用于英伟达芯片采购和算力租赁的部分预算转向国产芯片。腾讯正考虑把最多一半相关预算转出，其原计划明年在英伟达芯片上至少花300亿元。三家都未敲定转移幅度，国产产能能否跟上需求仍不确定；英伟达拒绝置评。",
-      "impact": "推断：三家大客户预算外流，会削弱它们对5500的抢货意愿，渠道期货溢价可能松动；但国产产能有限，短期内5500仍是少数可买的合规卡。",
-      "watch": "三家是否调整5500订单量",
-      "corroboration": [
-        "https://www.trendforce.com/news/2026/12/02/news-tencent-alibaba-bytedance-reportedly-shift-2027-nvidia-budgets-toward-domestic-ai-chips-as-u-s-curbs-tighten/"
-      ],
-      "claims": [],
-      "checked_at": "2026-12-03"
     }
   ],
   "leads": [
@@ -790,10 +788,6 @@
   ],
   "mentions": [],
   "heat": {
-    "2026-11-22": {
-      "media": 6,
-      "wechat": 2
-    },
     "2026-11-23": {
       "media": 7,
       "wechat": 4
@@ -899,8 +893,12 @@
       "wechat": 0
     },
     "2026-12-22": {
-      "media": 10,
-      "wechat": 1
+      "media": 22,
+      "wechat": 2
+    },
+    "2026-12-23": {
+      "media": 1,
+      "wechat": 0
     }
   },
   "take": {
@@ -908,21 +906,25 @@
     "text": "路透12月15日称英伟达已取消5500原定12月的小批量出货，原因和时长未说明。年底首批到货基本无望，别按到货排期报价。12月17日卢特尼克听证是下一个节点。"
   },
   "sweep": {
-    "date": "2026-12-22",
-    "candidates": 3,
-    "read": 2,
-    "added": [],
+    "date": "2026-12-23",
+    "candidates": 8,
+    "read": 7,
+    "added": [
+      "news-20261222-1e0d70"
+    ],
     "corroborated": 0,
     "model": "@cf/zai-org/glm-4.7-flash",
     "notes": [
       "云端条目未通过复核 https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml：原文没有这些数字",
       "云端条目未通过复核 https://www.sohu.com/a/1106862858_122066678：原文没有这些数字",
-      "GDELT \"RTX PRO 5500\" 失败：HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=12)",
-      "钛媒体 RSS 失败：HTTPSConnectionPool(host='www.tmtpost.com', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeout",
-      "雷峰网 RSS 失败：HTTPSConnectionPool(host='www.leiphone.com', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutEr",
+      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300",
-      "无关：https://news.mydrivers.com/1/1175/1175210.htm",
-      "未通过核对 https://news.qq.com/rain/a/20261222A0AIQ900：摘要出现原文没有的数字"
+      "无关：https://news.mydrivers.com/1/1175/1175257.htm",
+      "无关：https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+      "无关：https://tech.ifeng.com/c/8z4AxOLUq2C",
+      "无关：https://tech.ifeng.com/c/8z484JNvEtU",
+      "无关：https://news.qq.com/rain/a/20261222A0F5FQ00",
+      "无关：https://news.qq.com/rain/a/20261222A0FGF800"
     ]
   }
 }

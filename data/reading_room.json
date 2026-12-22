@@ -1,5 +1,101 @@
 [
  {
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+  "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud gi",
+  "publisher": "Tom's Hardware",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-22",
+  "scope": "5500",
+  "snippets": [
+   "Intel has reportedly secured purchase commitments worth $16 billion to $22 billi",
+   "The Intel GPU D270 offers 1.3 FP8 PFLOPS, which is considerably behind the 9 FP8",
+   "SemiAnalysis reports that Intel intends to sell its accelerators for $8,000 to $",
+   "Alibaba, ByteDance, and Tencent had previously ordered over three million of the",
+   "Intel chief executive Lip-Bu Tan revealed last month that one customer had commi",
+   "Whether Intel can capitalize on China's AI processor market, estimated by Nvidia"
+  ],
+  "seen_at": "2026-12-23",
+  "found_via": "Tom's Hardware"
+ },
+ {
+  "url": "https://www.sohu.com/a/1118340232_128469",
+  "title": "替代英伟达？传英特尔新GPU获中国200亿美元大单！",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-22",
+  "scope": "context",
+  "snippets": [
+   "北京时间12月22日，据路透社援引三名知情人士的消息称，英特尔新一代GPU芯片Crescent Island已在中国市场获得大规模采购承诺。",
+   "其中，包括字节跳动、阿里巴巴和腾讯在内的中国客户承诺采购的数量超过200万颗，潜在交易金额可能超过200亿美元。",
+   "据悉，随着英伟达近期暂停多款原本符合美国出口管制要求的AI芯片对华供货，英特尔正加紧与中国客户接洽，试图将Crescent Island作为英伟达RTX PRO",
+   "今年10月20日，路透社曾报道称，字节跳动、阿里巴巴和腾讯已订购超过300万张英伟达RTX PRO 5500显卡，按照当时每张约11400美元的报价计算，潜在订",
+   "而来自中国市场的RTX PRO 5500整体订购需求更是超过了600万张。",
+   "RTX PRO 5500原本是一款面向专业工作站市场的GPU产品，虽然其性能远不及英伟达面向数据中心市场推出的H200、B200及B300等AI芯片，但在美国限"
+  ],
+  "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1118334943_100202199",
+  "title": "华为昇腾AI芯片年出货量突破100万后，一个奇怪的情况就出现了",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-22",
+  "scope": "context",
+  "snippets": [],
+  "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1118278927_122224247",
+  "title": "美国会331票通过出口管制法案，卡中国AI芯片，中方把反制话挑明",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-22",
+  "scope": "context",
+  "snippets": [
+   "出口到中国大陆和中国澳门的芯片累计数量，不得超过同类芯片供应美国终端用户数量的50%。",
+   "处罚也跟着加码，单次违规民事罚款上限从30万美元提到120万美元，或者按交易金额4倍计算取高值，民事和刑事追诉时效延长到10年。"
+  ],
+  "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://tech.ifeng.com/c/8z4AxOLUq2C",
+  "title": "曝英特尔获中国客户200万颗Crescent Island芯片承诺，2027年二季度量产",
+  "publisher": "凤凰网",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-22",
+  "scope": "5500",
+  "snippets": [
+   "IT之家 12 月 22 日消息，据路透社今日报道，字节跳动、阿里巴巴、腾讯等中国科技企业已承诺采购超过 200 万颗英特尔 Crescent Island 芯",
+   "按照目前报价计算，相关采购承诺总价值约为 160 亿至 220 亿美元（IT之家注：现汇率约合 1,073.92 亿至 1,476.64 亿元人民币）。",
+   "三名知情人士称，英特尔正在中国市场积极推广 Crescent Island 芯片，销售人员已与中国客户进行非公开会面，将其作为英伟达 RTX Pro 5500 ",
+   "据路透社报道，英特尔向客户提供的 Crescent Island 报价为每颗 8,000 至 11,000 美元（现汇率约合 53,696 至 73,832 元",
+   "两名知情人士透露，英特尔已向客户公司承诺每年可供应超 50 万颗 Crescent Island 芯片，并以年产量达到 100 万颗为目标。",
+   "英特尔 CEO 陈立武今年 11 月也曾透露，公司已获得一笔接近 22 亿美元的客户采购承诺，并预计另一家超大规模云服务商（Hyperscaler）也将跟进。"
+  ],
+  "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://tech.ifeng.com/c/8z484JNvEtU",
+  "title": "英伟达暂停供货！英特尔GPU有望拿下中国1340亿元超级大单",
+  "publisher": "凤凰网",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-22",
+  "scope": "5500",
+  "snippets": [
+   "快科技12月22日消息，据路透社报道， 随着英伟达暂停多款AI芯片对华供货，英特尔正加速争夺中国AI芯片市场，有望拿下价值超过200亿美元（约合人民币1340亿",
+   "知情人士透露，中国科技巨头已承诺采购超过200万颗英特尔Crescent Island新款AI GPU，不过目前尚未形成正式订单。",
+   "英特尔正在向中国客户推介这款GPU，将其作为英伟达RTX PRO 5500的替代产品。",
+   "价格方面， 英特尔向中国客户提供的报价为8000至11000美元（约合人民币5.36万至7.37万元），低于英伟达RTX PRO 5500此前约11400美元的",
+   "产能方面，英特尔预计每年可供应超过50万颗Crescent Island GPU，并计划将年产量提升至100万颗，预计2027年第二季度启动规模化量产。"
+  ],
+  "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737435.PDF",
   "title": "行云科技：关于公司日常经营合同解除的进展公告",
   "publisher": "巨潮资讯",
@@ -13,8 +109,40 @@
    "3.除本次交易外，公司与华禹智能不存在任何业务往来，华禹智能非公司自有供应链渠道的供应商，本次事项不会对公司自有供应链体系、算力业务的持续开展产生重大不利影响。",
    "2.预付款回收及资产减值风险：上游供应商剩余违约金额较大，截至本公告披露日仍有部分款项尚待收回。"
   ],
-  "seen_at": "2026-12-22",
+  "seen_at": "2026-12-23",
   "found_via": "巨潮公告"
+ },
+ {
+  "url": "https://news.qq.com/rain/a/20261222A0FGF800",
+  "title": "中国多家科技企业合计订购约200万颗英特尔D270 GPU",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-22",
+  "scope": "5500",
+  "snippets": [
+   "包括字节跳动、阿里巴巴和腾讯在内的客户已下单采购这批GPU，订单总额达200亿美元。",
+   "英特尔销售团队私下与多家中国科技巨头会面，向它们推介自家最新的AI GPU，主打卖点是能有力替代已在国内禁售的 英伟达 RTX PRO 5500。",
+   "英特尔有望借此接手英伟达此前靠RTX PRO和H100 GPU在中国占据的市场份额。",
+   "昨天传出消息，英特尔首席执行官陈立武透露，已有一家客户承诺采购总值近22亿美元的“Crescent Island”GPU。"
+  ],
+  "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://news.qq.com/rain/a/20261222A0F5FQ00",
+  "title": "英伟达暂停供货！英特尔GPU意外成为市场香饽饽",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-22",
+  "scope": "5500",
+  "snippets": [
+   "12月22日消息，据 路透社 报道， 随着英伟达暂停多款 AI芯片 对华供货， 英特尔 意外迎来了拓展中国 AI芯片 市场的机会，其新一代 数据中心GPU 已受",
+   "知情人士透露， 英特尔 Crescent Island 新款AI GPU有望成为 英伟达 RTX PRO 5500 的替代产品。",
+   "价格方面， 英特尔 向中国客户提供的报价低于英伟达 RTX PRO 5500 的报价。",
+   "产能方面，预计每年可供应超过50万颗 Crescent Island GPU，并计划将年产量提升至100万颗，预计2027年第二季度启动 规模化量产 。"
+  ],
+  "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
  },
  {
   "url": "https://news.qq.com/rain/a/20261222A0AIQ900",
@@ -34,6 +162,23 @@
   "found_via": "Bing 新闻"
  },
  {
+  "url": "https://news.mydrivers.com/1/1175/1175257.htm",
+  "title": "英伟达暂停供货！英特尔GPU意外成为市场香饽饽",
+  "publisher": "快科技",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-22",
+  "scope": "5500",
+  "snippets": [
+   "快科技12月22日消息，据路透社报道， 随着英伟达暂停多款AI芯片对华供货，英特尔意外迎来了拓展中国AI芯片市场的机会，其新一代数据中心GPU已受到中国市场的青",
+   "知情人士透露，英特尔Crescent Island新款AI GPU有望成为英伟达RTX PRO 5500的替代产品。",
+   "价格方面，英特尔向中国客户提供的报价低于英伟达RTX PRO 5500的报价。",
+   "产能方面，预计每年可供应超过50万颗Crescent Island GPU，并计划将年产量提升至100万颗，预计2027年第二季度启动规模化量产。",
+   "一篇公众号文章引来400万元罚单"
+  ],
+  "seen_at": "2026-12-23",
+  "found_via": "快科技"
+ },
+ {
   "url": "https://news.mydrivers.com/1/1175/1175210.htm",
   "title": "上市公司蹭英伟达热点误导投资者！一篇公众号文章引来400万元罚单",
   "publisher": "快科技",
@@ -48,8 +193,43 @@
    "按照约定，天阳科技提供算力云服务，单个订单服务周期长达60个月，按月结算服务费。",
    "RTX 4070 Ti靠英伟达官方App一键开启帧生成：60帧秒变120帧"
   ],
-  "seen_at": "2026-12-22",
+  "seen_at": "2026-12-23",
   "found_via": "快科技"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/intel-secures-22-billion-china-140400146.html",
+  "title": "Intel secures up to $22 billion in China AI chip commitments as Nvidia falters",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-22",
+  "scope": "context",
+  "snippets": [
+   "Intel Corp ( NASDAQ:INTC , XETRA:INL ), the American semiconductor manufacturer,",
+   "The commitments are valued at between $16 billion and $22 billion, although they",
+   "Intel is marketing its upcoming Crescent Island processor as an alternative to N",
+   "The company is offering its chips for between $8,000 and $11,000 each, undercutt",
+   "Nvidia chief executive Jensen Huang has estimated China's AI chip market at appr"
+  ],
+  "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-nvidia-doesn-t-145204780.html",
+  "title": "Jim Cramer: Nvidia “Doesn’t Need China.” The House Just Voted 331-0 to Find Out",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-22",
+  "scope": "context",
+  "snippets": [
+   "Nvidia shares fell 4% today after the House passed a chip export-control package",
+   "Nvidia ( NVDA:NASDAQ ) fell 4% this morning after the House voted 331-0 on Monda",
+   "TIKR tracks 65 analysts on Nvidia.",
+   "Nvidia's outlook for the quarter ending in January, $130 billion of revenue, ass",
+   "Even so, revenue hit $115.8 billion in the quarter ended Oct.",
+   "That's $423 billion for the year ending January 2027 and $918 billion two years "
+  ],
+  "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
  },
  {
   "url": "https://www.sohu.com/a/1118212382_121157270",
@@ -97,7 +277,7 @@
    "After the hearing, it reiterated its Strong Buy rating and $350 price target.",
    "It has stayed between 72% and 78% in every quarter but one over the past three y"
   ],
-  "seen_at": "2026-12-22",
+  "seen_at": "2026-12-23",
   "found_via": "Bing 新闻"
  },
  {
@@ -398,76 +578,6 @@
   "found_via": "Bing 新闻"
  },
  {
-  "url": "https://news.qq.com/rain/a/20261217A0BRO200",
-  "title": "特朗普G20表态“愿向中国出口更多芯片”，背后是美国内部另一场更 ...",
-  "publisher": "腾讯新闻",
-  "source_type": "公众号",
-  "published_at": "2026-12-17",
-  "scope": "context",
-  "snippets": [
-   "12月3日，英伟达创始人兼首席执行官黄仁勋出席 参议院银行委员会 听证会，接受有关美国 AI芯片出口管制 的质询。",
-   "报告梳理了美国自2018年以来对华先进 半导体 出口管制的演变，并将特朗普政府放宽部分芯片出口限制、 英伟达 与东南亚数据中心企业Megaspeed的关系、商务",
-   "2025年12月8日，特朗普宣布，美国将允许英伟达向中国获批客户出售 H200芯片 ，条件之一是美国政府取得相关芯片销售收入的25%。",
-   "2026年1月， 美国商务部工业与安全局（BIS） 调整许可审查政策，对英伟达H200及 AMD MI325X 等产品改为 逐案审查 ，而不是此前的 推定拒绝 ",
-   "H200出口还附带了一系列条件，包括芯片必须先在美国接受 第三方实验室测试 ，中国获得的数量不得超过英伟达相关芯片总产量的一定比例，以及限制芯片被转移到其他国家",
-   "但《华盛顿邮报》采访的多名美国前商务部官员称，在英伟达H200芯片出口审批过程中，其他联邦部门获得的审查时间有时只有一天，另一些受访者称不足一周。"
-  ],
-  "seen_at": "2026-12-17",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://news.mydrivers.com/1/1173/1173996.htm",
-  "title": "中美达成芯片合作共识！特朗普：愿向中国出口更多芯片",
-  "publisher": "快科技",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-17",
-  "scope": "5500",
-  "snippets": [
-   "当地时间12月16日，特朗普在接受路透社采访时进一步证实，先进AI芯片是此次中美元首会晤的主要议题之一。",
-   "值得注意的是，12月16日，路透社援引知情人士的消息报道称，英伟达已通知中国客户，暂停多款符合美国出口管制要求的AI芯片的对华出货，涉及L20、RTX Pro ",
-   "美国商务部长卢特尼克预计将于当地时间12月17日出席参议院银行委员会听证会，接受有关英伟达及对华AI芯片出口管制问题的质询。",
-   "给3500亿美元投资还不够 美国被曝直接索要三星15%股权：差点复刻Intel"
-  ],
-  "seen_at": "2026-12-17",
-  "found_via": "快科技"
- },
- {
-  "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-halts-china-shipments-much-112140857.html",
-  "title": "NVDA Halts China Shipments: How Much Revenue At Risk?",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-17",
-  "scope": "5500",
-  "snippets": [
-   "Nvidia (NVDA) has told Chinese customers it is suspending shipments of the L20, ",
-   "It also canceled planned server racks linking 256 RTX Pro 5500 cards, whose comb",
-   "In the quarter ended October 25, customers headquartered in China and Hong Kong ",
-   "Of that, $2.4 billion came from Hopper data center chips.",
-   "Nvidia has since stopped shipping its H200, a Hopper chip, to China and is not c",
-   "The remaining $8.65 billion, about 7.5% of total revenue, covers all other sales"
-  ],
-  "seen_at": "2026-12-17",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.tweaktown.com/rss/click/news/115300/?c=news-mf",
-  "title": "NVIDIA reportedly halts shipments of four export-compliant GPUs to China, putting $35B in RTX PRO 55",
-  "publisher": "TweakTown",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-16",
-  "scope": "5500",
-  "snippets": [
-   "NVIDIA has reportedly paused China shipments of four GPUs it could legally expor",
-   "The move puts more than $35 billion in reported RTX PRO 5500 orders on hold;",
-   "The suspension covers four NVIDIA GPUs: the L20, RTX PRO 5000, the RTX PRO 6000D",
-   "Read more : ByteDance, Alibaba, and Tencent order NVIDIA RTX PRO 5500 chips wort",
-   "Read more : NVIDIA's RTX PRO 5500 is China's most wanted GPU, and almost nobody ",
-   "Beyond individual cards, Reuters reports NVIDIA also told customers it canceled "
-  ],
-  "seen_at": "2026-12-17",
-  "found_via": "TweakTown"
- },
- {
   "url": "https://www.tweaktown.com/news/115300/nvidia-reportedly-halts-shipments-of-four-export-compliant-gpus-to-china-putting-dollars35b-in-rtx-pro-5500-orders-on-hold/index.html",
   "title": "NVIDIA reportedly halts shipments of four export-compliant GPUs to China, putting $35B in RTX PRO 55",
   "publisher": "TweakTown",
@@ -546,127 +656,5 @@
   ],
   "seen_at": "2026-12-20",
   "found_via": "巨潮公告"
- },
- {
-  "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225727788.PDF",
-  "title": "神州数码：关于子公司签署日常经营合同的自愿性公告",
-  "publisher": "巨潮资讯",
-  "source_type": "公告",
-  "published_at": "2026-12-16",
-  "scope": "context",
-  "snippets": [
-   "一、合同签署概况近日，神州数码集团股份有限公司（以下简称“公司”）下属控股子公司北京神州鲲泰信息技术有限公司与北京天翼星联科技有限公司签订了《销售合同》，就银保",
-   "成立日期：2012年2月29日注册资本：3500万元人民币经营范围：技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广；",
-   "2023-2025年三个会计年度，公司及子公司向其销售业务含税金额为人民币75.50万元，自2026年1月1日至今不存在类似销售业务。",
-   "三、合同的主要内容卖方：北京神州鲲泰信息技术有限公司买方：北京天翼星联科技有限公司1、合同金额：87,055,151.12元（含税），数量388台2、合同交易内",
-   "3、付款条款：买方以银行转帐方式支付货款，卖方收到货款后向买方交付等值合法的发票。",
-   "逾期30天仍未付清货款的，卖方可停止发货、要求买方返还已交付货物，同时买方须向卖方支付合同总价款30%的违约金。"
-  ],
-  "seen_at": "2026-12-20",
-  "found_via": "巨潮公告"
- },
- {
-  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-freeze-hands-chinas-ai-042126919.html",
-  "title": "Nvidia freeze hands China's AI chip market to Huawei, local rivals",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-16",
-  "scope": "5500",
-  "snippets": [
-   "ByteDance, Alibaba and Tencent had ordered more than 3mn RTX Pro 5500 cards wort",
-   "Nvidia had already stopped shipping H200s to China in November and is not seekin",
-   "Huawei held 28% of China's data-centre AI accelerator market in the first half o",
-   "Commerce Secretary Howard Lutnick faces the Senate Banking Committee on December",
-   "Nvidia has halted China shipments of several AI chips that US rules still let it",
-   "Nvidia also told customers it had cancelled small December deliveries of its new"
-  ],
-  "seen_at": "2026-12-17",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-caught-between-trumps-131859093.html",
-  "title": "Nvidia Stock Caught Between Trump's China Chip Offer and Its Own Shipment Halt",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-16",
-  "scope": "context",
-  "snippets": [
-   "That leaves Nvidia (NVDA) shareholders with two opposite signals about a market ",
-   "The stock closed Tuesday at $119.22, down 3.56%.",
-   "Nvidia also scrapped small December shipments of its new RTX Pro 5500.",
-   "Nvidia's filing shows that China, including Hong Kong, brought in $11.05 billion",
-   "25, up from $2.97 billion a year earlier.",
-   "Shares rose 1.83% to $121.40 in early premarket trading on Wednesday."
-  ],
-  "seen_at": "2026-12-17",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1115217581_128075",
-  "title": "英伟达通知中国客户暂停L20、RTX Pro 5000、RTX Pro 5500和RTX Pro 6000D四款合 ...",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-15",
-  "scope": "5500",
-  "snippets": [
-   "2026年12月15日，两条消息在同一天进入产业视野：路透社报道，英伟达已通知中国客户暂停四款符合美国出口规则的AI芯片出货；",
-   "据路透社12月15日报道，此次暂停涉及L20、RTX Pro 5000、RTX Pro 5500和RTX Pro 6000D。",
-   "知情人士称，英伟达已取消原定12月进行的RTX Pro 5500小批量出货，该产品原计划2027年第一季度开始商业交付。",
-   "此前报道显示，字节跳动、阿里巴巴和腾讯订购了超过300万张RTX Pro 5500，按此前报价合计超过350亿美元。",
-   "英伟达财务数据显示，在截至2026年10月25日的季度里，中国内地和中国香港客户带来的收入升至110.5亿美元，上年同期为29.7亿美元，中国市场在其营收体系中",
-   "自2022年美国限制先进芯片对华销售以来，英伟达主要向中国市场提供符合出口法规、性能相对较低的产品。"
-  ],
-  "seen_at": "2026-12-19",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1115200916_121948396",
-  "title": "刚刚！英伟达暂停对华供应多款AI显卡",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-15",
-  "scope": "context",
-  "snippets": [
-   "据路透社12月15日报道，两名知情人士透露，英伟达已通知中国客户，暂停供应的产品包括 L20 、 RTX Pro 5000 和 RTX Pro 6000D 。",
-   "此外，英伟达还取消了新款 RTX Pro 5500 原定于2026年12月进行的小批量出货计划。",
-   "自2022年美国开始限制向中国出口 先进AI芯片 以来，英伟达一直通过推出符合出口规定的产品维持中国市场业务。",
-   "从财务表现来看，英伟达截至2026年10月25日的 季度财报 显示，来自总部位于中国内地及中国香港客户的营收达到110.5亿美元，高于上年同期的29.7亿美元。"
-  ],
-  "seen_at": "2026-12-17",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1115112048_122014422",
-  "title": "突发！英伟达暂停向中国供应 L20、RTX Pro 5000/5500、RTX Pro 6000D",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-15",
-  "scope": "5500",
-  "snippets": [
-   "2026 年 12 月 15 日，《路透社》报道，英伟达已通知中国客户，将暂停向中国供应多款符合美国出口管制规定的 AI 芯片。",
-   "英伟达还通知客户，已取消原定于今年 12 月进行的新款 RTX Pro 5500 小批量发货计划。",
-   "英伟达此前预计，RTX Pro 5500 将于 2027 年第一季度开始商业交付。",
-   "根据英伟达财报，在截至 2026 年 10 月 25 日的季度内，来自总部位于中国内地及香港的客户的营收从上年同期的 29.7 亿美元增至 110.5 亿美元。"
-  ],
-  "seen_at": "2026-12-17",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://news.qq.com/rain/a/20261021A07X2300",
-  "title": "2300多亿抢工作站显卡，大厂等它来救急",
-  "publisher": "腾讯新闻",
-  "source_type": "公众号",
-  "published_at": "2026-10-21",
-  "scope": "5500",
-  "snippets": [
-   "近日，据路透社报道，三家中国互联网大厂合计订购了超过300万块 英伟达 RTX PRO 5500 显卡。",
-   "按照每块约11400美元的目录价计算，这批订单的潜在金额超过350亿美元。",
-   "要知道，RTX PRO 5500是一张工作站显卡。",
-   "据报道，中国客户对这款卡的总订单已经超过600万块，而英伟达告诉合作伙伴，2027年这款卡的全球产量，可能不超过300万块。",
-   "英伟达已向合作伙伴打过招呼，最终可能只能满足所订数量的5%至10%。",
-   "对中国客户来说，RTX PRO 5500有一个很实在的优势：合规，能买。"
-  ],
-  "seen_at": "2026-12-22",
-  "found_via": "人工转入"
  }
 ]
