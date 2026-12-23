@@ -12,7 +12,7 @@
    "至于这50万颗能不能卖出去，还得看具体审批结果。",
    "2026年1月13日，美国商务部宣布调整对华半导体出口许可审查政策，允许英伟达H200及同等级别芯片，在满足一定条件的情况下，向获得批准的中国客户销售。"
   ],
-  "seen_at": "2026-12-23",
+  "seen_at": "2026-12-24",
   "found_via": "Bing 新闻"
  },
  {
@@ -30,7 +30,25 @@
    "两名知情人士称，英特尔已向客户承诺每年可供应超过50万颗Crescent Island芯片，并以年产量达到100万颗为目标；",
    "据悉，英特尔CEO陈立武今年11月曾透露，公司已获得一笔接近22亿美元的客户采购承诺，并预计另一家超大规模云服务商也会跟进，但当时未公开客户名称。"
   ],
-  "seen_at": "2026-12-23",
+  "seen_at": "2026-12-24",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1118611103_211762",
+  "title": "消息称字节、阿里、腾讯等欲采购英特尔芯片 潜在订单价值超160亿美元",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-23",
+  "scope": "5500",
+  "snippets": [
+   "12月23日消息，据外媒报道，字节跳动、阿里巴巴、腾讯等中国科技企业已承诺采购超过200万颗英特尔Crescent Island芯片。",
+   "按当前报价估算，这笔订单的潜在价值约160亿至220亿美元。",
+   "此次机会主要来自英伟达暂停向中国供应 RTX Pro 5500芯片后留下的市场缺口。",
+   "据多家媒体报道，英伟达已于12月中旬通知中国客户，暂停交付L20、RTX Pro 5500等多款原本符合美国出口管制要求的AI芯片，其中RTX Pro 5500",
+   "英特尔销售人员随即以非公开会面的方式向中国客户推介Crescent Island，将其定位为RTX Pro 5500的直接替代方案。",
+   "据报道，Crescent Island面向中国客户的报价为每颗8000至11000美元，而英伟达RTX Pro 5500约11400美元。"
+  ],
+  "seen_at": "2026-12-24",
   "found_via": "Bing 新闻"
  },
  {
@@ -66,6 +84,24 @@
   "found_via": "Bing 新闻"
  },
  {
+  "url": "https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html",
+  "title": "雪中送炭！京东宣布向追觅注资，俞浩：感谢东哥；3C跨境大卖被曝裁员，涉及研发营销等多个部门；小红书被曝即将上线众筹功能丨雷峰早报",
+  "publisher": "雷峰网",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-23",
+  "scope": "5500",
+  "snippets": [
+   "字节、阿里、腾讯承诺采购超200万颗",
+   "该模型拥有100万tokens上下文，原生支持图片和视频输入，通过Kimi API开放，价格为每百万token输入2元，输出8元，命中缓存的输入0.04元，仅为",
+   "12 月 22 日消息，据外媒报道，字节跳动、阿里巴巴、腾讯等中国科技企业已承诺采购超过 200 万颗英特尔 Crescent Island 芯片。",
+   "按照目前报价计算，相关采购承诺总价值约为 160 亿至 220 亿美元（约合 1,073.92 亿至 1,476.64 亿元）。",
+   "三名知情人士称，英特尔正在中国市场积极推广 Crescent Island 芯片，销售人员已与中国客户进行非公开会面，将其作为英伟达 RTX Pro 5500 ",
+   "据报道，英特尔向客户提供的 Crescent Island 报价为每颗 8,000 至 11,000 美元（约合 53,696 至 73,832 元），低于英伟"
+  ],
+  "seen_at": "2026-12-24",
+  "found_via": "雷峰网"
+ },
+ {
   "url": "https://finance.yahoo.com/technology/ai/articles/intel-eyes-22-billion-ai-201912629.html",
   "title": "Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles",
   "publisher": "雅虎财经",
@@ -79,6 +115,24 @@
    "The opportunity could give Intel a much-needed foothold in an AI chip market tha"
   ],
   "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/trump-nvidia-china-chips-sell-151901497.html",
+  "title": "Trump on Nvidia’s China Chips: “Sell Them Everything Else.” The House Passed the Curbs 331-0. Who Wi",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-23",
+  "scope": "context",
+  "snippets": [
+   "At 9.4x forward earnings, Nvidia already prices in plenty of bad news, so its ho",
+   "H200 shipments to China were under 1% of data center revenue in the quarter ende",
+   "Analysts expect Nvidia's revenue to more than triple, from $215.9 billion in fis",
+   "Customers headquartered in China, including Hong Kong, brought in $19.7 billion ",
+   "TIKR tracks 65 analysts on Nvidia.",
+   "Nvidia's forward P/E was 9.4x at the Dec."
+  ],
+  "seen_at": "2026-12-24",
   "found_via": "Bing 新闻"
  },
  {
@@ -114,7 +168,7 @@
    "Intel chief executive Lip-Bu Tan revealed last month that one customer had commi",
    "Whether Intel can capitalize on China's AI processor market, estimated by Nvidia"
   ],
-  "seen_at": "2026-12-23",
+  "seen_at": "2026-12-24",
   "found_via": "Tom's Hardware"
  },
  {
@@ -143,7 +197,7 @@
   "published_at": "2026-12-22",
   "scope": "context",
   "snippets": [],
-  "seen_at": "2026-12-23",
+  "seen_at": "2026-12-24",
   "found_via": "Bing 新闻"
  },
  {
@@ -192,7 +246,7 @@
    "价格方面， 英特尔向中国客户提供的报价为8000至11000美元（约合人民币5.36万至7.37万元），低于英伟达RTX PRO 5500此前约11400美元的",
    "产能方面，英特尔预计每年可供应超过50万颗Crescent Island GPU，并计划将年产量提升至100万颗，预计2027年第二季度启动规模化量产。"
   ],
-  "seen_at": "2026-12-23",
+  "seen_at": "2026-12-24",
   "found_via": "Bing 新闻"
  },
  {
@@ -209,7 +263,7 @@
    "3.除本次交易外，公司与华禹智能不存在任何业务往来，华禹智能非公司自有供应链渠道的供应商，本次事项不会对公司自有供应链体系、算力业务的持续开展产生重大不利影响。",
    "2.预付款回收及资产减值风险：上游供应商剩余违约金额较大，截至本公告披露日仍有部分款项尚待收回。"
   ],
-  "seen_at": "2026-12-23",
+  "seen_at": "2026-12-24",
   "found_via": "巨潮公告"
  },
  {
@@ -382,7 +436,7 @@
    "And its $130.0 billion revenue outlook for this quarter already assumes no data ",
    "AI clouds, industrial and enterprise buyers made up 45.3% of Nvidia's data cente"
   ],
-  "seen_at": "2026-12-23",
+  "seen_at": "2026-12-24",
   "found_via": "Bing 新闻"
  },
  {
@@ -577,24 +631,6 @@
   "found_via": "Bing 新闻"
  },
  {
-  "url": "https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html",
-  "title": "60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系",
-  "publisher": "雷峰网",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-18",
-  "scope": "5500",
-  "snippets": [
-   "1.60万保时捷报价13万无人买！",
-   "4.海底捞CEO张勇任新职，年薪1000万元",
-   "60万保时捷报价13万无人买！",
-   "12月16日消息，据媒体报道，在杭州汽车城，汽车互联网营销从业者小宋在视频中介绍，一辆当初落地60多万元的保时捷Macan，如今报价13万元仍无人接手，另外仅4",
-   "针对媒体“保时捷哪款车型降价幅度最大”的问题，4S店工作人员回应称：“帕拉梅拉车型降价幅度最大，目前报价能在豪车税101.7万起征点以下，而且降价没有减多少配置",
-   "保时捷发布的2026年上半年全球交付数据显示，中国市场完成交付14501台，同比下滑32%，为全球主要区域中降幅最大的市场。"
-  ],
-  "seen_at": "2026-12-18",
-  "found_via": "雷峰网"
- },
- {
   "url": "https://static.cninfo.com.cn/finalpage/2026-12-18/1225733426.PDF",
   "title": "行云科技：关于公司签订重大销售合同的进展公告",
   "publisher": "巨潮资讯",
@@ -607,24 +643,6 @@
   ],
   "seen_at": "2026-12-22",
   "found_via": "巨潮公告"
- },
- {
-  "url": "https://news.mydrivers.com/1/1174/1174402.htm",
-  "title": "美国财政部长：英伟达H200可对华出售 未来将放宽性能上限",
-  "publisher": "快科技",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-18",
-  "scope": "5500",
-  "snippets": [
-   "当地时间12月16日，美国财政部长贝森特在迈阿密举行的美国商业论坛上表示，英伟达H200将是现阶段美国愿意向中国出售的最高性能AI芯片。",
-   "贝森特表示： 特朗普以英伟达H200为界，划定了一条非常明确的红线，并表示，“H200以及任何性能低于H200的芯片，我们都将可以出售给中国”。",
-   "实际上，美国早在一年前就已宣布允许英伟达H200对华出口，但相关计划在实际执行过程中并不顺利。",
-   "2025年12月8日，特朗普宣布允许英伟达向获得批准的中国客户出售H200芯片。",
-   "2026年1月13日，美国商务部工业与安全局（BIS）宣布修改出口许可审查政策，将英伟达H200、AMD Instinct MI325X及同等级别AI芯片的对华",
-   "但即便获得美国政府的出口许可，英伟达H200也未能顺利大规模进入中国大陆市场。"
-  ],
-  "seen_at": "2026-12-18",
-  "found_via": "快科技"
  },
  {
   "url": "https://finance.yahoo.com/technology/ai/articles/22-communist-chinese-compute-chips-200517694.html",
@@ -642,24 +660,6 @@
    "AMD's Data Center segment brought in a record $8.5 billion in the third quarter,"
   ],
   "seen_at": "2026-12-19",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/markets/stocks/articles/lutnick-chip-location-rule-could-123200002.html",
-  "title": "What Lutnick’s Chip Location Rule Could Mean for Nvidia and AMD Stock",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-18",
-  "scope": "context",
-  "snippets": [
-   "Lutnick told senators a rule requiring location verification software on chips i",
-   "China-based customers drive only about 10% of NVIDIA's revenue, and guidance alr",
-   "AMD holds licenses to ship MI308 and MI325 chips to China, so a China-focused ru",
-   "NVIDIA ( NASDAQ:NVDA ) closed the session at $137.77, up 11.75%.",
-   "Advanced Micro Devices ( NASDAQ:AMD ) closed at $507.18, up 11.60%.",
-   "NVIDIA traded at $135.04 and AMD at $497.86."
-  ],
-  "seen_at": "2026-12-21",
   "found_via": "Bing 新闻"
  }
 ]
