@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T11:32:05+08:00",
+  "updated_at": "2026-12-23T15:13:03+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -897,7 +897,7 @@
       "wechat": 2
     },
     "2026-12-23": {
-      "media": 3,
+      "media": 8,
       "wechat": 0
     }
   },
@@ -907,19 +907,20 @@
   },
   "sweep": {
     "date": "2026-12-23",
-    "candidates": 3,
-    "read": 2,
+    "candidates": 5,
+    "read": 4,
     "added": [],
     "corroborated": 0,
     "model": "@cf/zai-org/glm-4.7-flash",
     "notes": [
       "云端条目未通过复核 https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml：原文没有这些数字",
       "云端条目未通过复核 https://www.sohu.com/a/1106862858_122066678：原文没有这些数字",
-      "GDELT \"RTX PRO 5500\" 失败：HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=12)",
-      "Google 新闻 \"RTX PRO 5500\" when:3d 失败：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20when%3A3d&hl=",
+      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300",
       "无关：https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
-      "无关：https://tech.ifeng.com/c/8z484JNvEtU"
+      "无关：https://cj.sina.com.cn/articles/view/7501277582/1bf1c698e01901yiv2",
+      "无关：https://tech.ifeng.com/c/8z484JNvEtU",
+      "无关：https://www.sohu.com/a/1118666854_223764"
     ]
   }
 }

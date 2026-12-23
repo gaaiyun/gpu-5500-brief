@@ -1,5 +1,39 @@
 [
  {
+  "url": "https://www.sohu.com/a/1118737722_122157672",
+  "title": "中美科技博弈升级，331比0通过芯片管制法案，中国发出反制警告 ...",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-23",
+  "scope": "context",
+  "snippets": [
+   "与此同时，销往中国及澳门地区的相关芯片总量，不得超过同款芯片供应美国境内最终用户数量的50%。",
+   "例如某款芯片向美国境内最终用户供应了100万颗，按照这一限制，对华供应的上限就是50万颗。",
+   "至于这50万颗能不能卖出去，还得看具体审批结果。",
+   "2026年1月13日，美国商务部宣布调整对华半导体出口许可审查政策，允许英伟达H200及同等级别芯片，在满足一定条件的情况下，向获得批准的中国客户销售。"
+  ],
+  "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1118666854_223764",
+  "title": "曝英特尔获中国客户200万颗芯片采购承诺，潜在订单价值最高220亿美元",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-23",
+  "scope": "5500",
+  "snippets": [
+   "【太平洋科技快讯】 据财闻援引路透社报道，字节跳动、阿里巴巴、腾讯等中国科技企业已承诺采购超过200万颗英特尔Crescent Island芯片。",
+   "按目前报价估算，相关采购承诺总价值约160亿至220亿美元；",
+   "报道称，英特尔正在中国市场推广Crescent Island芯片，销售人员已与中国客户进行非公开会面，并将其作为英伟达RTX Pro 5500的替代选项。",
+   "价格和产能方面，路透社称，Crescent Island芯片报价为每颗8000至11000美元，低于英伟达RTX Pro 5500此前约11400美元的报价。",
+   "两名知情人士称，英特尔已向客户承诺每年可供应超过50万颗Crescent Island芯片，并以年产量达到100万颗为目标；",
+   "据悉，英特尔CEO陈立武今年11月曾透露，公司已获得一笔接近22亿美元的客户采购承诺，并预计另一家超大规模云服务商也会跟进，但当时未公开客户名称。"
+  ],
+  "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1118477365_122660517",
   "title": "331:0！美国国会通过管制法案，芯片战再升级，中国亮出反制警告",
   "publisher": "搜狐号",
@@ -43,6 +77,24 @@
    "According to reports, Intel is undercutting Nvidia's approximately $11,400 RTX P",
    "Accordingly, the commitments could be worth anywhere from $16 billion to $22 bil",
    "The opportunity could give Intel a much-needed foothold in an AI chip market tha"
+  ],
+  "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://cj.sina.com.cn/articles/view/7501277582/1bf1c698e01901yiv2",
+  "title": "报道称英特尔在华获逾200万颗AI芯片采购承诺，潜在价值超200亿美元",
+  "publisher": "新浪财经",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-23",
+  "scope": "5500",
+  "snippets": [
+   "12月23日， 财闻 海外资讯援引路透社报道，知情人士透露， 英特尔 （INTC.US） 已在中国市场获得新款人工智能芯片的重大采购承诺，抓住竞争对手 英伟达（",
+   "消息人士称，多家中国主要云服务提供商已承诺购买总计逾200万颗英特尔Crescent Island芯片，潜在价值超过200亿美元，但尚未签订正式订单。",
+   "报道称，此次机会主要来自英伟达暂停向中国供应 RTX Pro 5500芯片后留下的市场缺口，Crescent Island作为RTX Pro 5500的替代产品",
+   "比特币交易者备战年末最后一波动荡，约90亿美元期权将于圣诞节到期",
+   "05 刚刚，美国两房又崩盘了，中国投资了数千亿美元啊！",
+   "04 奶茶妹妹4万元裙子抢镜京东年会：富人世界屌丝不懂"
   ],
   "seen_at": "2026-12-23",
   "found_via": "Bing 新闻"
@@ -159,6 +211,24 @@
   ],
   "seen_at": "2026-12-23",
   "found_via": "巨潮公告"
+ },
+ {
+  "url": "https://news.qq.com/rain/a/20261223A0AFDX00",
+  "title": "英特尔被曝拿下中国 200 万颗 AI 芯片承诺，定价低于英伟达",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-22",
+  "scope": "context",
+  "snippets": [
+   "12 月 22 日，路透社援引三位知情人士报道，英特尔已在中国拿到新款人工智能芯片的大额采购承诺：字节跳动、阿里巴巴和腾讯等客户承诺购买超过 200 万颗代号 ",
+   "01 单价比 英伟达 低一截",
+   "两位消息人士说，英特尔销售人员正私下约见中国客户，把它定位为英伟达 RTX Pro 5500 的替代品，价格是主要卖点：一颗 8000 至 11000 美元，低",
+   "按这一区间，中国客户的采购承诺对应 160 亿到 220 亿美元；",
+   "另一位消息人士给出的说法是潜在价值超过 200 亿美元。",
+   "供应方面，英特尔已告诉客户每年可出货 50 万颗以上，目标年产 100 万颗，量产预计在 2027 年第二季度开始。"
+  ],
+  "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
  },
  {
   "url": "https://news.qq.com/rain/a/20261223A04Y8W00",
@@ -591,77 +661,5 @@
   ],
   "seen_at": "2026-12-21",
   "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
-  "title": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs",
-  "publisher": "Tom's Hardware",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-17",
-  "scope": "5500",
-  "snippets": [
-   "Ingrasys Technology Inc., a Foxconn subsidiary that manufactures AI servers, has",
-   "According to Nikkei Asia , hundreds of Nvidia B200 chips were stolen from its as",
-   "government has also been clamping down on AI chip smuggling, starting with the a",
-   "The lawmakers also focused on his relationship with former Megaspeed executive A",
-   "The AI chip giant has also recently suspended deliveries of Nvidia L20, RTX Pro ",
-   "One ex-TSMC manager was indicted earlier this year under Taiwan’s National Secur"
-  ],
-  "seen_at": "2026-12-18",
-  "found_via": "Tom's Hardware"
- },
- {
-  "url": "https://www.sohu.com/a/1115287678_116365",
-  "title": "350亿美元；英伟达把对华交付按下了暂停键",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-17",
-  "scope": "5500",
-  "snippets": [
-   "12 月 15 日，英伟达通知中国客户，暂停交付多款 AI 芯片。",
-   "原定 12 月小规模付运的 RTX Pro 5500，也被取消了。",
-   "据报道，字节跳动、阿里巴巴和腾讯已经订了超过 300 万块 RTX Pro 5500，总标价超过 350 亿美元。",
-   "350亿美元这个数字有多重",
-   "350 亿美元，按现在的汇率算，差不多是两千五百亿元人民币。",
-   "它一个季度的数据中心收入也就几百亿美元，350 亿占的比例不低。"
-  ],
-  "seen_at": "2026-12-19",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.androidheadlines.com/2026/12/nvidia-pauses-legal-ai-chip-shipments-china-rtx-pro.html",
-  "title": "Nvidia Reportedly Pauses AI Chip Shipments to China Amid Growing US Scrutiny—Eve",
-  "publisher": "www.androidheadlines.com",
-  "source_type": "其他",
-  "published_at": "2026-12-17",
-  "scope": "5500",
-  "snippets": [
-   "Nvidia reportedly paused shipments of four US-compliant AI chips to China—includ",
-   "According to Reuters , citing two people familiar with the matter, Nvidia told i",
-   "Nvidia also canceled planned December deliveries of a new rack system linking 25",
-   "That cancellation hits Chinese tech giants ByteDance, Alibaba, and Tencent, whic",
-   "That controversy led Huang to briefly step down last month before Nvidia’s board",
-   "On the financial side, buyers in China and Hong Kong brought in $11.05 billion i"
-  ],
-  "seen_at": "2026-12-18",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://static.cninfo.com.cn/finalpage/2026-12-17/1225730584.PDF",
-  "title": "行云科技：关于公司签订重大销售合同的公告",
-  "publisher": "巨潮资讯",
-  "source_type": "公告",
-  "published_at": "2026-12-17",
-  "scope": "context",
-  "snippets": [
-   "2.合同履行对公司的影响：本次算力设备预计将于近期交付完成。",
-   "一、合同签署情况近日，行云科技股份有限公司（以下简称“公司”或“乙方”）与VI客户（以下简称“甲方”）签署了《采购合同》，公司向VI客户提供算力服务器，合计金额",
-   "三、合同的主要内容甲方：VI客户乙方：行云科技股份有限公司1.合同金额：含税总价人民币47,000.00万元2.验收：乙方交付完成标的物后七日内，甲方应对标的物",
-   "3.交付：2026年12月18日前。",
-   "4.违约责任：乙方未按照本合同约定的时间完成交货的，乙方应将逾期交付的标的物对应的已支付的合同款项(如有)退还给甲方，乙方应按逾期交付标的金额的万分之五的标准向",
-   "四、合同对上市公司的影响1.本次总金额约47,000万元，若合同顺利履行，将对公司本年度经营业绩产生积极影响；"
-  ],
-  "seen_at": "2026-12-21",
-  "found_via": "巨潮公告"
  }
 ]
