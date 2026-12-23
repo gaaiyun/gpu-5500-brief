@@ -458,6 +458,17 @@
   "found_via": "Bing 新闻"
  },
  {
+  "url": "https://www.sohu.com/a/1118652610_122218219",
+  "title": "美参众两院全票通过，对中国全面芯片出口管制法案，待特朗普签署",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-21",
+  "scope": "context",
+  "snippets": [],
+  "seen_at": "2026-12-24",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1118212382_121157270",
   "title": "新模型适配昇腾950DT，算力概念异动，荣联科技走出3天2板",
   "publisher": "搜狐号",
@@ -643,23 +654,5 @@
   ],
   "seen_at": "2026-12-22",
   "found_via": "巨潮公告"
- },
- {
-  "url": "https://finance.yahoo.com/technology/ai/articles/22-communist-chinese-compute-chips-200517694.html",
-  "title": "“22% of Communist Chinese Compute Is Our Chips,” Says Sen. Ricketts. Nvidia’s Export Fight Just Got ",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-18",
-  "scope": "context",
-  "snippets": [
-   "Watch for a Senate export-control package and for Nvidia's late-February report ",
-   "Nvidia guides to $130.0 billion of revenue for the January quarter, plus or minu",
-   "That's a big drop: in the year ended January 2026, customers headquartered in Ch",
-   "That's $423 billion for the year ending January 2027 and $726 billion for the ye",
-   "TIKR tracks 65 analysts on Nvidia.",
-   "AMD's Data Center segment brought in a record $8.5 billion in the third quarter,"
-  ],
-  "seen_at": "2026-12-19",
-  "found_via": "Bing 新闻"
  }
 ]
