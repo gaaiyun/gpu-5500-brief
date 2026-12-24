@@ -140,6 +140,24 @@
   "found_via": "Bing 新闻"
  },
  {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-20-bucks-share-earnings-171630937.html",
+  "title": "Nvidia Can “Do 20 Bucks a Share in Earnings in 2028” Without China, per Brad Gerstner. Time to Buy?",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-24",
+  "scope": "context",
+  "snippets": [
+   "Altimeter Capital CEO Brad Gerstner says Nvidia can earn $20 a share in 2028 wit",
+   "Altimeter Capital CEO Brad Gerstner says Nvidia ( NVDA:NASDAQ ) will \"do 20 buck",
+   "23, Gerstner said Altimeter added back to Nvidia because it had gotten \"too chea",
+   "TIKR tracks 65 analysts on Nvidia.",
+   "Nvidia's $130 billion revenue outlook for the quarter ending January 2027 assume",
+   "Customers headquartered there, Hong Kong included, brought in $11.1 billion in t"
+  ],
+  "seen_at": "2026-12-25",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1118737722_122157672",
   "title": "中美科技博弈升级，331比0通过芯片管制法案，中国发出反制警告 ...",
   "publisher": "搜狐号",
@@ -258,6 +276,24 @@
   ],
   "seen_at": "2026-12-24",
   "found_via": "雷峰网"
+ },
+ {
+  "url": "https://news.qq.com/rain/a/20261223A06OKH00",
+  "title": "消息称字节、阿里、腾讯等欲采购英特尔芯片 潜在订单价值超160亿美元",
+  "publisher": "腾讯新闻",
+  "source_type": "公众号",
+  "published_at": "2026-12-23",
+  "scope": "5500",
+  "snippets": [
+   "【TechWeb】12月23日消息，据外媒报道，字节跳动、阿里巴巴、腾讯等中国科技企业已承诺采购超过200万颗英特尔 Crescent Island 芯片。",
+   "按当前报价估算，这笔订单的潜在价值约160亿至220亿美元。",
+   "此次机会主要来自 英伟达 暂停向中国供应 RTX Pro 5500 芯片后留下的市场缺口。",
+   "据多家媒体报道，英伟达已于12月中旬通知中国客户，暂停交付 L20 、RTX Pro 5500等多款原本符合 美国出口管制 要求的 AI芯片 ，其中RTX Pr",
+   "英特尔销售人员随即以非公开会面的方式向中国客户推介Crescent Island，将其定位为RTX Pro 5500的直接替代方案。",
+   "据报道，Crescent Island面向中国客户的报价为每颗8000至11000美元，而英伟达RTX Pro 5500约11400美元。"
+  ],
+  "seen_at": "2026-12-25",
+  "found_via": "Bing 新闻"
  },
  {
   "url": "https://finance.yahoo.com/technology/ai/articles/intel-eyes-22-billion-ai-201912629.html",
@@ -637,42 +673,6 @@
    "Kimi K3.2 Flash 将通过 Kimi API 开放，价格为每百万 token 输入2元，输出8元，命中缓存的输入0.04元，仅为输入价格的2%。"
   ],
   "seen_at": "2026-12-22",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1117921293_121948396",
-  "title": "华丰科技卡位昇腾链：超节点柜内互联量价齐升，利润兑现取决于产 ...",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-21",
-  "scope": "context",
-  "snippets": [
-   "12月14日晚，DeepSeek发布V4.1-Flash-1214，官方披露新模型由英伟达GPU与华为昇腾950DT联合训练。",
-   "作为华为高速背板连接器与高速线模组的主要供应商，华丰科技（688629.SH）近期受到资金关注。",
-   "第三季度单季营业收入7.93亿元，同比增长43.01%，归母净利润4904.66万元，同比下降32.24%。",
-   "需求确认后，公司处于昇腾链哪一段、订单到利润要跨过哪些环节、224G与NPO Socket能否接上2027年，构成判断其前景需回答的三个问题。",
-   "12月15日，时代商业研究院就超节点配套位置、224G产品交付口径与NPO Socket量产安排，向华丰科技发邮件并致电询问，截至发稿，该公司未作回复。",
-   "中信证券2026年6月研报显示，超节点单机柜高速铜缆用量由传统8卡服务器的10余根增至数千根，单柜高速铜连接价值由不足10万元升至70万～85万元，国产昇腾超节"
-  ],
-  "seen_at": "2026-12-22",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/technology/articles/trump-commerce-chief-wants-nvidia-135057691.html",
-  "title": "Trump’s Commerce Chief Wants Nvidia’s Software to Ensure “It Can’t Go to China.” Southeast Asia Sale",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-21",
-  "scope": "context",
-  "snippets": [
-   "TIKR tracks 65 analysts on Nvidia.",
-   "Its $130 billion revenue guide for the January quarter assumes no data center co",
-   "Analysts still expect revenue to climb from about $423 billion in the fiscal yea",
-   "On Micron's fiscal Q1 call Thursday, CEO Sanjay Mehrotra said \"demand from some ",
-   "After the hearing, it reiterated its Strong Buy rating and $350 price target.",
-   "It has stayed between 72% and 78% in every quarter but one over the past three y"
-  ],
-  "seen_at": "2026-12-23",
   "found_via": "Bing 新闻"
  }
 ]

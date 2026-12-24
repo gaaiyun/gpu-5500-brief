@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T00:27:49+08:00",
+  "updated_at": "2026-12-25T05:25:38+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -871,11 +871,11 @@
       "wechat": 2
     },
     "2026-12-23": {
-      "media": 14,
+      "media": 16,
       "wechat": 2
     },
     "2026-12-24": {
-      "media": 4,
+      "media": 5,
       "wechat": 1
     }
   },
@@ -887,16 +887,14 @@
     "date": "2026-12-25",
     "candidates": 2,
     "read": 1,
-    "added": [
-      "sohu-20261224-c5fd22"
-    ],
+    "added": [],
     "corroborated": 0,
     "model": "@cf/zai-org/glm-4.7-flash",
     "notes": [
-      "云端条目未通过复核 https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml：原文没有这些数字",
       "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
       "雷峰网 RSS 失败：502 Server Error: Bad Gateway for url: https://www.leiphone.com/feed",
-      "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
+      "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300",
+      "无关：https://news.qq.com/rain/a/20261223A06OKH00"
     ]
   }
 }
