@@ -1,5 +1,41 @@
 [
  {
+  "url": "https://www.inside.com.tw/article/43241-intel-china-crescent-island-2-million-ai-chip-commitments-nvidia-rtx-pro-5500-suspended",
+  "title": "Intel 傳趁 NVIDIA 在中國受阻，拿下逾 200 萬顆 Crescent Island AI 晶片採購承諾",
+  "publisher": "INSIDE",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-24",
+  "scope": "5500",
+  "snippets": [
+   "3 名知情人士說，字節跳動、阿里巴巴與騰訊等客戶承諾採購逾 200 萬顆，其中一人估計總值可能超過 200 億美元，但目前還沒有正式訂單。",
+   "Intel 的銷售團隊正私下向中國客戶推銷，主打這款晶片可以替代 NVIDIA 的 RTX Pro 5500，而後者因為出口合規問題已經暫停對中國出貨。",
+   "路透另外提到，Intel 執行長陳立武（Lip-Bu Tan）上個月曾說，已有 1 家客戶承諾近 22 億美元的訂單，另一家超大規模客戶預計跟進，他沒有指名客戶",
+   "據一位消息人士說，Intel 為 Crescent Island 開出 8,000 到 11,000 美元的單價，低於路透先前報導的 NVIDIA 約 11,4",
+   "這與「超過 200 億美元」的說法是同一個量級，但 Intel 官方至今沒有公布 Crescent Island 的價格與上市日期，這些單價只能視為客戶端的談判",
+   "RTX Pro 5500 是符合美國出口規定的版本，兩個月前還是中國科技大廠搶著買的產品，路透 10 月曾報導字節跳動、阿里巴巴與騰訊訂購逾 300 萬張，標價"
+  ],
+  "seen_at": "2026-12-24",
+  "found_via": "INSIDE"
+ },
+ {
+  "url": "https://www.sohu.com/a/1119066436_122993442",
+  "title": "中国AI的苦日子：美国12月再拉黑47个实体，算力暗道越收越紧 ...",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-23",
+  "scope": "context",
+  "snippets": [
+   "路透社在9月的报道中提到，昇腾950DT报价突破25万元，短短两个月涨幅达到20%至50%；",
+   "950PR从年初大约6万元涨到8万元以上，910C也从9万元左右攀升至11万元之上。",
+   "美国外交关系协会的一份分析报告显示，自2020年以来，中国台湾地区销往新加坡、马来西亚、泰国、印尼的AI芯片，八成以上集中在2025、2026两年，这四个国家合",
+   "从2026年11月19日起，发往这四国以及巴西的先进AI芯片，全部纳入许可审批管控，远程调用海外算力的限制条款也持续加码。",
+   "12月14日，DeepSeek对外说明，最新模型同时使用华为、英伟达芯片协同训练，不过没有公开两种硬件的配比。",
+   "昇腾950DT最高支持144GB自研高带宽内存，容量与带宽大约只有英伟达GB300的一半。"
+  ],
+  "seen_at": "2026-12-24",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1118737722_122157672",
   "title": "中美科技博弈升级，331比0通过芯片管制法案，中国发出反制警告 ...",
   "publisher": "搜狐号",
@@ -81,6 +117,24 @@
    "信息来源：美联社丨2026-12-7丨有证据显示，为获得关键技术，英伟达同意了中国提出的“非公开”条款 返回搜狐，查看更多"
   ],
   "seen_at": "2026-12-23",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.ntdtv.com/gb/2026/12/23/a104161560.html",
+  "title": "英伟达暂停供货 英特尔抢下200亿中企订单",
+  "publisher": "www.ntdtv.com",
+  "source_type": "其他",
+  "published_at": "2026-12-23",
+  "scope": "5500",
+  "snippets": [
+   "【新唐人北京时间2026年12月23日讯】周二（12月22日）据路透社独家披露，字节跳动、阿里巴巴和腾讯等中共科技巨头计划采购超过200万颗 英特尔 芯片 ，总",
+   "路透社引述知情人士的话报导，抖音母公司“字节跳动”和阿里巴巴、腾讯等中共企业，已经承诺将采购超过200万颗 英特尔 的“新月岛” 芯片 。",
+   "新月岛芯片是英特尔专门为AI数据中心设计的GPU，单价预计为8000美元到1.1万美元。",
+   "这批订单总额将超过200亿美元。",
+   "英伟达近几个月，正在向中共科技巨头热销符合美国出口管制的“RTX Pro 5500”芯片。",
+   "RTX Pro 5500芯片单价在11,400美元上下，这批订单总价值超过350亿美元。"
+  ],
+  "seen_at": "2026-12-24",
   "found_via": "Bing 新闻"
  },
  {
@@ -606,53 +660,5 @@
   ],
   "seen_at": "2026-12-22",
   "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-biggest-china-rival-plans-145240189.html",
-  "title": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-19",
-  "scope": "context",
-  "snippets": [
-   "Huawei told suppliers it wants to ship over 2 million AI chips in 2027, double 2",
-   "18, at $141.22, up 2.50%, after rising 11.75% on Thursday.",
-   "15 close of $119.22.",
-   "The 2027 number comes from unnamed sources, and Huawei, NVIDIA, SMIC and CXMT di",
-   "In the first half of 2026, NVIDIA held 34% of China's data-center AI chip market",
-   "NVIDIA shipped 678,000 accelerators in China over that period, down 44% from a y"
-  ],
-  "seen_at": "2026-12-20",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1116561574_121097259",
-  "title": "想断了华为的“泼天富贵”？美国财政部长：英伟达H200可卖给中国",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-18",
-  "scope": "context",
-  "snippets": [
-   "从出货量来看，2025年时中国 AI 加速卡出货约 400 万张，其中英伟达 220 万张（55%）、国产厂商 165 万张（41%，首次破四成）、AMD 约 ",
-   "但是我们也知道，英伟达的芯片逐步被禁了，国内AI芯片将逐步以国产为主，摩根士丹利预计自给率：2025 年 35% → 2026 年 45% → 2027 年 6",
-   "紧接着，美国财政部长贝森特称，接下来英伟达的H200芯片，以及比H200更早一点的芯片，都可以卖给中国。",
-   "但不可否认的是，一旦英伟达H200真的又放开销售，对国产AI芯片的影响还是有的，就看华为接下来怎么接招了。"
-  ],
-  "seen_at": "2026-12-19",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://static.cninfo.com.cn/finalpage/2026-12-18/1225733426.PDF",
-  "title": "行云科技：关于公司签订重大销售合同的进展公告",
-  "publisher": "巨潮资讯",
-  "source_type": "公告",
-  "published_at": "2026-12-18",
-  "scope": "context",
-  "snippets": [
-   "一、合同签署情况概述近日，行云科技股份有限公司（以下简称“公司”）与VI客户签署了《采购合同》，公司向VI客户提供算力服务器，合同含税总金额为人民币47,000",
-   "三、合同履行进展对公司的影响本次交易含税总金额为47,000.00万元，预计将对公司2026年度经营业绩产生一定积极影响，且对应货款已按期回笼，增加了公司营运资"
-  ],
-  "seen_at": "2026-12-22",
-  "found_via": "巨潮公告"
  }
 ]
