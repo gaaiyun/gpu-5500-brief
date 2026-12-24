@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T11:36:49+08:00",
+  "updated_at": "2026-12-24T15:23:47+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -38,6 +38,33 @@
       "claims": [],
       "checked_at": "2026-12-24",
       "found_via": "雷峰网"
+    },
+    {
+      "id": "sohu-20261223-5006d5",
+      "title": "消息称字节、阿里、腾讯欲采购英特尔芯片潜在订单价值超160亿美元",
+      "published_at": "2026-12-23",
+      "publisher": "搜狐号",
+      "source_type": "公众号",
+      "url": "https://www.sohu.com/a/1118611103_211762",
+      "grade": "C",
+      "summary": "12月23日消息，据外媒报道，字节跳动、阿里巴巴、腾讯等中国科技企业已承诺采购超过200万颗英特尔Crescent Island芯片，潜在订单价值约160亿至220亿美元；英特尔报价8000至11000美元，计划2027年第二季度启动量产。",
+      "impact": "英特尔报价低于RTX PRO 5500，且承诺年产能超50万颗，可能加速国产替代进程。",
+      "watch": "核实英特尔Crescent Island芯片的具体规格及与RTX PRO 5500的算力对比。",
+      "corroboration": [],
+      "claims": [
+        {
+          "text": "英特尔报价8000至11000美元，低于RTX PRO 5500约11400美元的报价",
+          "status": "有出处",
+          "ref": "https://www.sohu.com/a/1118666854_223764"
+        },
+        {
+          "text": "英特尔承诺每年可供应超过50万颗，目标年产能达到100万颗",
+          "status": "无出处",
+          "ref": ""
+        }
+      ],
+      "checked_at": "2026-12-24",
+      "found_via": "Bing 新闻"
     },
     {
       "id": "sohu-20261223-228f76",
@@ -452,43 +479,6 @@
       ],
       "checked_at": "2026-12-08",
       "found_via": "Bing 新闻"
-    },
-    {
-      "id": "sohu-20261207-f013a9",
-      "title": "据称国内已订购超1000万张RTX PRO 5500，英伟达计划两年内产能600万张",
-      "published_at": "2026-12-07",
-      "publisher": "搜狐号",
-      "source_type": "公众号",
-      "url": "https://www.sohu.com/a/1111503737_122504552",
-      "grade": "C",
-      "summary": "据三位知情人士及两位英伟达员工透露，国内公司已订购超过1000万张RTX PRO 5500；英伟达计划未来一到两年内合计生产600万块；业内高管预计单卡定价约1.1万美元；机架服务器项目已暂停。",
-      "impact": "产能缺口（订单1000万 vs 产能600万）意味着即便价格稳定，实际到货量也可能受限，加剧交付不确定性。",
-      "watch": "核实订单与产能的具体统计口径及时间范围。",
-      "corroboration": [],
-      "claims": [
-        {
-          "text": "国内公司已订购超过1000万张RTX PRO 5500",
-          "status": "无出处",
-          "ref": ""
-        },
-        {
-          "text": "英伟达计划未来一到两年内合计生产600万块",
-          "status": "有出处",
-          "ref": "https://money.udn.com/money/story/5603/9856924"
-        },
-        {
-          "text": "业内高管预计单卡定价约1.1万美元",
-          "status": "有出处",
-          "ref": "https://money.udn.com/money/story/5603/9856924"
-        },
-        {
-          "text": "机架服务器项目已暂停",
-          "status": "无出处",
-          "ref": ""
-        }
-      ],
-      "checked_at": "2026-12-08",
-      "found_via": "Bing 新闻"
     }
   ],
   "leads": [
@@ -500,6 +490,16 @@
       "published_at": "2026-12-24",
       "found_via": "INSIDE",
       "snippet": "路透引述知情人士報導，Intel 的 Crescent Island AI 晶片已取得中國客戶逾 200 萬顆的採購承諾，客戶包括字節跳動、阿里巴巴與騰訊，但尚未有正式訂單。Intel 未證實客戶與數量，美國剛通過的晶片出口管制法案也讓後續出貨充滿變數。",
+      "seen_at": "2026-12-24"
+    },
+    {
+      "title": "Chinese companies reportedly lining up for Intel AI chips as Nvidia suspends shi",
+      "publisher": "www.neowin.net",
+      "source_type": "其他",
+      "url": "https://www.neowin.net/news/chinese-companies-reportedly-lining-up-for-intel-ai-chips-as-nvidia-suspends-shipments/",
+      "published_at": "2026-12-23",
+      "found_via": "Bing 新闻",
+      "snippet": "Intel has reportedly secured commitments from Chinese companies to purchase its Crescent Island AI chips amid export-control issues surrounding Nvidia's RTX Pro",
       "seen_at": "2026-12-24"
     },
     {
@@ -781,16 +781,6 @@
       "found_via": "Bing 新闻",
       "snippet": "According to Reuters, which cited two people familiar with the matter, Nvidia is suspending shipments of four products to China, including the L20, RTX Pro 5000",
       "seen_at": "2026-12-15"
-    },
-    {
-      "title": "Nvidia Halts China Shipments of L20, RTX Pro 5000 and 6000D, Cancels $35B RTX Pr",
-      "publisher": "AI Weekly",
-      "source_type": "其他",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVDcyTHNLTlREV1JNQVFqbW5NZ09BTkIxcmJLdXFxZURqejRWRU5yR3lPUXZnXzUwRGI3OV85TnpHdTZUZHhGYlpYcTd3OFJ3R0xDSG5WbktvV0ZFLW8yN29UZ0J1eGlnXy1iXy1RVUhSX0VpVkVXR2kxelV2SkxCdU8ybTQyZVNKS1Q4X0hUZ3F1eHd1bURoeEY0TlNxTzlBcmt1N0ppVE4?oc=5",
-      "published_at": "2026-12-15",
-      "found_via": "Google 新闻",
-      "snippet": "",
-      "seen_at": "2026-12-15"
     }
   ],
   "mentions": [],
@@ -914,22 +904,18 @@
   },
   "sweep": {
     "date": "2026-12-24",
-    "candidates": 6,
-    "read": 5,
+    "candidates": 2,
+    "read": 1,
     "added": [
-      "leiphone-20261223-cf1419",
-      "tech-20261222-88d089",
-      "sohu-20261223-228f76"
+      "sohu-20261223-5006d5"
     ],
     "corroborated": 0,
     "model": "@cf/zai-org/glm-4.7-flash",
     "notes": [
       "云端条目未通过复核 https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml：原文没有这些数字",
       "云端条目未通过复核 https://www.sohu.com/a/1106862858_122066678：原文没有这些数字",
-      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
-      "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300",
-      "未通过核对 https://www.inside.com.tw/article/43241-intel-china-crescent-island-2-million-ai-chip-commitments-nvidia-rtx-pro-5500-suspended：摘要出现原文没有的数字",
-      "未通过核对 https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators：摘要出现原文没有的数字"
+      "Google 新闻 \"RTX PRO 5500\" when:3d 失败：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20when%3A3d&hl=",
+      "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }
 }
