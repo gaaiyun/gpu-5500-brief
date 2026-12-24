@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T15:23:47+08:00",
+  "updated_at": "2026-12-25T00:27:49+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -23,6 +23,33 @@
     "巨潮公告 GPU / 英伟达 / 算力 / 采购合同 / 日常经营合同 / 重大合同"
   ],
   "items": [
+    {
+      "id": "sohu-20261224-c5fd22",
+      "title": "英特尔Crescent Island意向采购超200万颗，报价低于RTX Pro 5500",
+      "published_at": "2026-12-24",
+      "publisher": "搜狐号",
+      "source_type": "公众号",
+      "url": "https://www.sohu.com/a/1119292576_122014034",
+      "grade": "C",
+      "summary": "12月24日，路透援引知情人士称，字节跳动、阿里巴巴、腾讯等国内头部云厂商承诺采购合计超过200万颗Crescent Island芯片，潜在交易规模约160亿至220亿美元；英特尔报价8000至11000美元，低于RTX Pro 5500约11400美元的报价；英特尔透露每年可供应超过50万颗，预计2027年第二季度启动量产。",
+      "impact": "英特尔报价低于RTX Pro 5500且产能起步较高，可能加速国内云厂商在英伟达供货受限背景下的替代进程。",
+      "watch": "核实英特尔产能爬坡节奏及2027年Q2量产计划的具体细节。",
+      "corroboration": [],
+      "claims": [
+        {
+          "text": "英特尔报价8000至11000美元，低于RTX Pro 5500约11400美元的报价",
+          "status": "有出处",
+          "ref": "https://www.sohu.com/a/1118666854_223764"
+        },
+        {
+          "text": "英特尔透露每年可供应超过50万颗，预计2027年第二季度启动量产",
+          "status": "有出处",
+          "ref": "https://tech.ifeng.com/c/8z484JNvEtU"
+        }
+      ],
+      "checked_at": "2026-12-25",
+      "found_via": "Bing 新闻"
+    },
     {
       "id": "leiphone-20261223-cf1419",
       "title": "英特尔或拿下中国AI芯片大单，承诺采购超200万颗",
@@ -437,48 +464,6 @@
       "corroboration": [],
       "claims": [],
       "checked_at": "2026-12-09"
-    },
-    {
-      "id": "sohu-20261208-5efa2b",
-      "title": "RTX PRO 5500，英伟达或暂停对国内发货",
-      "published_at": "2026-12-08",
-      "publisher": "搜狐号",
-      "source_type": "公众号",
-      "url": "https://www.sohu.com/a/1112000621_122504552",
-      "grade": "C",
-      "summary": "《金融时报》援引一名数据中心高管的话：英伟达已告知国内客户，RTX PRO 5500 不太可能发货。报道同时留了活口——英伟达重新评估业务后，这项限制有可能解除。业内估计英伟达 2027 年全球产能不超过 300 万张，规划未来一到两年生产约 600 万张。按每张约 1.1 万美元算，千万张订单对应约 1100 亿美元。",
-      "impact": "若英伟达暂停发货，国内企业将面临合规采购渠道收窄，可能被迫转向国产替代或寻找非官方渠道。",
-      "watch": "核实英伟达是否已正式通知客户无法发货，以及限制解除的可能性。",
-      "corroboration": [],
-      "claims": [
-        {
-          "text": "英伟达已告知国内客户，RTX PRO 5500 不太可能发货",
-          "status": "无出处",
-          "ref": ""
-        },
-        {
-          "text": "英伟达重新评估业务后，这项限制有可能解除",
-          "status": "无出处",
-          "ref": ""
-        },
-        {
-          "text": "英伟达 2027 年全球产能不超过 300 万张",
-          "status": "有出处",
-          "ref": "https://www.bnnbloomberg.ca/business/company-news/2026/10/20/bytedance-alibaba-tencent-place-over-us35-billion-worth-of-nvidia-chip-orders-reuters-exclusive/"
-        },
-        {
-          "text": "规划未来一到两年生产约 600 万张",
-          "status": "有出处",
-          "ref": "https://money.udn.com/money/story/5603/9856924"
-        },
-        {
-          "text": "按每张约 1.1 万美元算，千万张订单对应约 1100 亿美元",
-          "status": "无出处",
-          "ref": ""
-        }
-      ],
-      "checked_at": "2026-12-08",
-      "found_via": "Bing 新闻"
     }
   ],
   "leads": [
@@ -785,10 +770,6 @@
   ],
   "mentions": [],
   "heat": {
-    "2026-11-24": {
-      "media": 2,
-      "wechat": 0
-    },
     "2026-11-25": {
       "media": 3,
       "wechat": 0
@@ -890,12 +871,12 @@
       "wechat": 2
     },
     "2026-12-23": {
-      "media": 12,
+      "media": 14,
       "wechat": 2
     },
     "2026-12-24": {
       "media": 4,
-      "wechat": 0
+      "wechat": 1
     }
   },
   "take": {
@@ -903,18 +884,18 @@
     "text": "路透12月15日称英伟达已取消5500原定12月的小批量出货，原因和时长未说明。年底首批到货基本无望，别按到货排期报价。12月17日卢特尼克听证是下一个节点。"
   },
   "sweep": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "candidates": 2,
     "read": 1,
     "added": [
-      "sohu-20261223-5006d5"
+      "sohu-20261224-c5fd22"
     ],
     "corroborated": 0,
     "model": "@cf/zai-org/glm-4.7-flash",
     "notes": [
       "云端条目未通过复核 https://finance.sina.com.cn/wm/2026-11-26/doc-inkaatuz3543902.shtml：原文没有这些数字",
-      "云端条目未通过复核 https://www.sohu.com/a/1106862858_122066678：原文没有这些数字",
-      "Google 新闻 \"RTX PRO 5500\" when:3d 失败：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20when%3A3d&hl=",
+      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
+      "雷峰网 RSS 失败：502 Server Error: Bad Gateway for url: https://www.leiphone.com/feed",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }

@@ -1,5 +1,41 @@
 [
  {
+  "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225744301.PDF",
+  "title": "行云科技：关于公司签订重大销售合同的公告",
+  "publisher": "巨潮资讯",
+  "source_type": "公告",
+  "published_at": "2026-12-25",
+  "scope": "context",
+  "snippets": [
+   "2.合同履行对公司的影响：本合同设备已全部交付完成。",
+   "一、合同签署情况近日，行云科技股份有限公司（以下简称“公司”或“乙方”）与VJ客户（以下简称“甲方”）签署了《服务器销售合同》，公司向VJ客户提供算力服务器，合",
+   "2.交付：乙方应在2026年12月23日前交付完毕全部货物。",
+   "3.验收：甲方应在货物交付后1个工作日内按照合同规定的验收标准对货物进行验收；",
+   "各批次货物交付并经甲方签收后60个自然日内，甲方支付对应批次货款的80%尾款。",
+   "四、合同对上市公司的影响1.本合同含税总金额为35,210万元，本次合同设备已交付完成，截至本公告披露日，公司已收到预付款7,042万元。"
+  ],
+  "seen_at": "2026-12-25",
+  "found_via": "巨潮公告"
+ },
+ {
+  "url": "https://www.sohu.com/a/1119292576_122014034",
+  "title": "国内头部云厂商意向采购超 200 万颗英特尔 Crescent Island",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-24",
+  "scope": "5500",
+  "snippets": [
+   "12月24日，据路透援引知情人士消息，英特尔在中国市场拿到新款 AI 芯片的采购承诺，字节跳动、阿里巴巴、腾讯等国内头部云厂商承诺采购合计超过 200 万颗 C",
+   "尽管 RTX Pro 5500 原本符合出口管制条款，但伴随审查趋严，英伟达已经暂停该产品对华出货，此前市场热度很高的这款芯片供给出现缺口。",
+   "两个月前，国内科技企业还在积极争取 RTX Pro 5500 货源，而国内高性能算力供给选择有限，给英特尔留出了切入市场的空间。",
+   "英特尔销售人员也在向客户推介 Crescent Island，直接对标作为 RTX Pro 5500 的替代方案。",
+   "价格上，Crescent Island 给到客户报价区间为每颗 8000 至 11000 美元，低于 RTX Pro 5500 约 11400 美元的报价。",
+   "产能方面，英特尔向客户透露，现阶段每年可供应超过 50 万颗，长期目标是实现年产 100 万颗，产品预计在 2027 年第二季度启动量产。"
+  ],
+  "seen_at": "2026-12-25",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1119243834_121136465",
   "title": "快讯！331比0！美国全票通过芯片出口管制打包法案，瞄准中国半导体 ...",
   "publisher": "搜狐号",
@@ -11,6 +47,42 @@
    "即使在特朗普政府时期允许附加条件对华出口的H200芯片，未来仍需经历受国会严格监督的审批程序，商务部必须在提交材料给国会之后方可批准。"
   ],
   "seen_at": "2026-12-24",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1119178148_122745693",
+  "title": "英伟达主动退出中国？英特尔却杀入市场，狂卖中国 200 多亿AI 芯片",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-24",
+  "scope": "context",
+  "snippets": [
+   "英伟达主动叫停对中国的巨额芯片订单，阿里、字节等大厂手里的350亿美元预算悬了半空，而英特尔却收获中国200多亿美元的采购意向，成为全场最大赢家。",
+   "如果说过去十年是英伟达的时代，2026年12月的风向却让所有人都始料未及。",
+   "就在美国国会331票全票通过全新出口管制法案的前一段时间，英伟达居然决定主动叫停对中国的大额芯片订单。",
+   "原本350亿美元的RTX PRO 5500显示卡大单，三家中国互联网巨头已经谈妥，卡片本身也是在法规下合规可售。",
+   "Crescent Island（Intel GPU D270）的设计方案大胆，通过摒弃正面PK英伟达大模型训练的思路，直接削减图形渲染和光线追踪等功能，将有限的",
+   "最关键之处在于显存架构的突破——英伟达高端卡用的HBM高带宽内存早已被大牌垄断，英特尔干脆选用LPDDR5X消费级内存技术，兼顾成本和量产。"
+  ],
+  "seen_at": "2026-12-25",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1119066436_122993442",
+  "title": "中国AI的苦日子：美国12月再拉黑47个实体，算力暗道越收越紧 ...",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-24",
+  "scope": "context",
+  "snippets": [
+   "路透社在9月的报道中提到，昇腾950DT报价突破25万元，短短两个月涨幅达到20%至50%；",
+   "950PR从年初大约6万元涨到8万元以上，910C也从9万元左右攀升至11万元之上。",
+   "美国外交关系协会的一份分析报告显示，自2020年以来，中国台湾地区销往新加坡、马来西亚、泰国、印尼的AI芯片，八成以上集中在2025、2026两年，这四个国家合",
+   "从2026年11月19日起，发往这四国以及巴西的先进AI芯片，全部纳入许可审批管控，远程调用海外算力的限制条款也持续加码。",
+   "12月14日，DeepSeek对外说明，最新模型同时使用华为、英伟达芯片协同训练，不过没有公开两种硬件的配比。",
+   "昇腾950DT最高支持144GB自研高带宽内存，容量与带宽大约只有英伟达GB300的一半。"
+  ],
+  "seen_at": "2026-12-25",
   "found_via": "Bing 新闻"
  },
  {
@@ -32,39 +104,39 @@
   "found_via": "INSIDE"
  },
  {
-  "url": "https://www.sohu.com/a/1119178148_122745693",
-  "title": "英伟达主动退出中国？英特尔却杀入市场，狂卖中国 200 多亿AI 芯片",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-23",
+  "url": "https://wccftech.com/trump-nvidia-blackwell-obsolete-15-minutes-chip-export-controls-china/",
+  "title": "Trump Calls NVIDIA’s Blackwell “Obsolete in 15 Minutes” As His Lower-Tier Chip Pitch Collides With M",
+  "publisher": "Wccftech",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-24",
   "scope": "context",
   "snippets": [
-   "英伟达主动叫停对中国的巨额芯片订单，阿里、字节等大厂手里的350亿美元预算悬了半空，而英特尔却收获中国200多亿美元的采购意向，成为全场最大赢家。",
-   "如果说过去十年是英伟达的时代，2026年12月的风向却让所有人都始料未及。",
-   "就在美国国会331票全票通过全新出口管制法案的前一段时间，英伟达居然决定主动叫停对中国的大额芯片订单。",
-   "原本350亿美元的RTX PRO 5500显示卡大单，三家中国互联网巨头已经谈妥，卡片本身也是在法规下合规可售。",
-   "Crescent Island（Intel GPU D270）的设计方案大胆，通过摒弃正面PK英伟达大模型训练的思路，直接削减图形渲染和光线追踪等功能，将有限的",
-   "最关键之处在于显存架构的突破——英伟达高端卡用的HBM高带宽内存早已被大牌垄断，英特尔干脆选用LPDDR5X消费级内存技术，兼顾成本和量产。"
+   "To that end, Trump just downplayed the shelf life of NVIDIA’s flagship silicon, ",
+   "Trump’s 15-minute obsolescence gambit: Trying to talk a veto-proof Congress off ",
+   "To understand why President Trump is suddenly downplaying the longevity of NVIDI",
+   "The Alibaba \"L20D\" & Baidu B300 Leaks: Adding fuel to the fire, a Wall Street Jo",
+   "6088 to slam every remaining loophole shut, backing its rules with doubled civil",
+   "NVIDIA is already taking that logic a step further, announcing after closed-door"
   ],
-  "seen_at": "2026-12-24",
+  "seen_at": "2026-12-25",
   "found_via": "Bing 新闻"
  },
  {
-  "url": "https://www.sohu.com/a/1119066436_122993442",
-  "title": "中国AI的苦日子：美国12月再拉黑47个实体，算力暗道越收越紧 ...",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-23",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/obsolete-15-minutes-says-donald-145352854.html",
+  "title": "‘Obsolete in 15 Minutes,’ Says Donald Trump of NVIDIA’s Blackwell Chips. The Stock Has Surged 15% in",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-24",
   "scope": "context",
   "snippets": [
-   "路透社在9月的报道中提到，昇腾950DT报价突破25万元，短短两个月涨幅达到20%至50%；",
-   "950PR从年初大约6万元涨到8万元以上，910C也从9万元左右攀升至11万元之上。",
-   "美国外交关系协会的一份分析报告显示，自2020年以来，中国台湾地区销往新加坡、马来西亚、泰国、印尼的AI芯片，八成以上集中在2025、2026两年，这四个国家合",
-   "从2026年11月19日起，发往这四国以及巴西的先进AI芯片，全部纳入许可审批管控，远程调用海外算力的限制条款也持续加码。",
-   "12月14日，DeepSeek对外说明，最新模型同时使用华为、英伟达芯片协同训练，不过没有公开两种硬件的配比。",
-   "昇腾950DT最高支持144GB自研高带宽内存，容量与带宽大约只有英伟达GB300的一半。"
+   "NVIDIA (NVDA) jumped 15% in a week after Trump dismissed Blackwell as \"obsolete ",
+   "Congress's unanimous China chip bill awaits Trump's January 1 signature or veto,",
+   "Gene Munster sees NVIDIA growth topping 75% on huge orders, yet export-fine warn",
+   "Speaking with reporters at Mar-a-Lago on December 23, Donald Trump said NVIDIA's",
+   "NVIDIA stock is at $141.38, up 0.4%, as trading gets under way before Christmas ",
+   "Congress unanimously passed the export bill on December 22, and NVIDIA stock fel"
   ],
-  "seen_at": "2026-12-24",
+  "seen_at": "2026-12-25",
   "found_via": "Bing 新闻"
  },
  {
@@ -283,7 +355,7 @@
   "published_at": "2026-12-22",
   "scope": "context",
   "snippets": [],
-  "seen_at": "2026-12-24",
+  "seen_at": "2026-12-25",
   "found_via": "Bing 新闻"
  },
  {
@@ -349,7 +421,7 @@
    "3.除本次交易外，公司与华禹智能不存在任何业务往来，华禹智能非公司自有供应链渠道的供应商，本次事项不会对公司自有供应链体系、算力业务的持续开展产生重大不利影响。",
    "2.预付款回收及资产减值风险：上游供应商剩余违约金额较大，截至本公告披露日仍有部分款项尚待收回。"
   ],
-  "seen_at": "2026-12-24",
+  "seen_at": "2026-12-25",
   "found_via": "巨潮公告"
  },
  {
@@ -601,64 +673,6 @@
    "It has stayed between 72% and 78% in every quarter but one over the past three y"
   ],
   "seen_at": "2026-12-23",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1117318946_122371772",
-  "title": "光刻机再强也怕最后一公里！美国丢的两车芯片值13亿元，第三批 ...",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-20",
-  "scope": "context",
-  "snippets": [
-   "今年8月29日，一批价值高达1140万美元的英伟达芯片，从奥克兰装车，原定运往得克萨斯州。",
-   "在过去的2025年，弗里蒙特和联合城两地的警方，也曾多次调查针对英伟达货物的入室盗窃案件，涉案金额超过750万美元。",
-   "更令人匪夷所思的是，今年9月，一群窃贼竟然在弗里蒙特偷走了两辆印有英伟达标志的挂车，打开一看，里面装的竟然是18吨沙子，原来那是自动驾驶卡车公司用来压车的配重。",
-   "美国物流行业媒体统计显示，从6月初到8月中旬，已经报案的数据中心设备和高价值科技货物被盗金额高达1.1亿美元，单起最高的损失更是达到了3800万美元。",
-   "两人均当庭表示不认罪，并被裁定以10万美元的保释金为条件释放。",
-   "中国海关总署的数据清晰地表明，2025年中国进口集成电路高达4200多亿美元，连续多年位居进口第一大商品。"
-  ],
-  "seen_at": "2026-12-20",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://news.qq.com/rain/a/20261221A05YWP00",
-  "title": "三案合一、凌晨闯关：美参议院通过最严AI芯片出口管制法案，英伟 ...",
-  "publisher": "腾讯新闻",
-  "source_type": "公众号",
-  "published_at": "2026-12-20",
-  "scope": "context",
-  "snippets": [
-   "由于众议院定于12月21日（周一）复会，并可能以只需三分之二多数的快速程序完成表决，这部立法距离特朗普签署生效仅剩最后两步，对于刚刚经历多轮国会听证的英伟达而言"
-  ],
-  "seen_at": "2026-12-21",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-unveils-ai-chip-210703562.html",
-  "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-20",
-  "scope": "context",
-  "snippets": [
-   "Ask Charlie what the 4 other big wins mean for Nvidia's new AI chip revenue-shar",
-   "See how the full story points towards a $236 fair value for NVIDIA ."
-  ],
-  "seen_at": "2026-12-21",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1117239300_128075",
-  "title": "英伟达探索保留先进AI服务器产权，通过合作协议约束服务器部署与 ...",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-19",
-  "scope": "context",
-  "snippets": [
-   "2026年12月18日，一则报道披露，黄仁勋向美国议员解释了一种针对先进AI芯片转移风险的安排思路：服务器所有权仍由英伟达持有，设备部署与使用则纳入合作协议约束"
-  ],
-  "seen_at": "2026-12-20",
   "found_via": "Bing 新闻"
  }
 ]
