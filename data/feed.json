@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T15:39:45+08:00",
+  "updated_at": "2026-12-26T00:31:53+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -770,10 +770,6 @@
   ],
   "mentions": [],
   "heat": {
-    "2026-11-25": {
-      "media": 3,
-      "wechat": 0
-    },
     "2026-11-26": {
       "media": 15,
       "wechat": 1
@@ -888,17 +884,17 @@
     "text": "路透12月15日称英伟达已取消5500原定12月的小批量出货，原因和时长未说明。年底首批到货基本无望，别按到货排期报价。12月17日卢特尼克听证是下一个节点。"
   },
   "sweep": {
-    "date": "2026-12-25",
-    "candidates": 2,
-    "read": 1,
+    "date": "2026-12-26",
+    "candidates": 1,
+    "read": 0,
     "added": [],
     "corroborated": 0,
-    "model": "@cf/zai-org/glm-4.7-flash",
+    "model": null,
     "notes": [
-      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
+      "GDELT \"RTX PRO 5500\" 失败：HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=12)",
       "雷峰网 RSS 失败：502 Server Error: Bad Gateway for url: https://www.leiphone.com/feed",
-      "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300",
-      "无关：https://www.ithome.com/1/047/448.htm"
+      "Google 新闻 \"RTX PRO 5500\" when:3d 失败：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20when%3A3d&hl=",
+      "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }
 }
