@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T05:25:38+08:00",
+  "updated_at": "2026-12-25T11:18:49+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -468,6 +468,16 @@
   ],
   "leads": [
     {
+      "title": "英伟达停供合规芯撤出中国，路透社曝字节阿里腾讯反手给英特尔递 ...",
+      "publisher": "搜狐号",
+      "source_type": "公众号",
+      "url": "https://www.sohu.com/a/1119577986_122400279",
+      "published_at": "2026-12-25",
+      "found_via": "Bing 新闻",
+      "snippet": "刚签下三百五十亿美元的合规芯片订单，转眼间却连小批量发货都被按下了暂停键。 12月15日，英伟达向中国客户发去通知，叫停L20、RTX Pro 5000、RTX Pro 6000D和RTX Pro 5500等多款原本符合美国出口管制规定的AI芯片对华出货。 几天之后，路透社又甩出一则猛料，字节跳动、阿里巴巴和腾讯等中国",
+      "seen_at": "2026-12-25"
+    },
+    {
       "title": "Intel 傳趁 NVIDIA 在中國受阻，拿下逾 200 萬顆 Crescent Island AI 晶片採購承諾",
       "publisher": "INSIDE",
       "source_type": "行业媒体",
@@ -756,16 +766,6 @@
       "found_via": "Bing 新闻",
       "snippet": "【大纪元2026年12月15日讯】（大纪元记者赵凤华综合报导）据知情人士透露，英伟达（Nvidia）已暂停向中国发运多款符合美国出口管制规定的AI芯片。路透社指，这是英伟达长期力求扩大对华销售策略的重大转变。 据路透社引述两名知情人士的消息报导，英伟达这次暂停发货涉及四款产品，包括L20、RTX Pro 5000以及R",
       "seen_at": "2026-12-15"
-    },
-    {
-      "title": "Nvidia suspends shipments of several AI chips to China amid mounting scrutiny",
-      "publisher": "www.techspot.com",
-      "source_type": "其他",
-      "url": "https://www.techspot.com/news/114968-nvidia-suspends-shipments-several-ai-chips-china-amid.html",
-      "published_at": "2026-12-15",
-      "found_via": "Bing 新闻",
-      "snippet": "According to Reuters, which cited two people familiar with the matter, Nvidia is suspending shipments of four products to China, including the L20, RTX Pro 5000",
-      "seen_at": "2026-12-15"
     }
   ],
   "mentions": [],
@@ -894,7 +894,7 @@
       "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
       "雷峰网 RSS 失败：502 Server Error: Bad Gateway for url: https://www.leiphone.com/feed",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300",
-      "无关：https://news.qq.com/rain/a/20261223A06OKH00"
+      "未通过核对 https://www.sohu.com/a/1119577986_122400279：摘要出现原文没有的数字"
     ]
   }
 }
