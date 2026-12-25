@@ -18,6 +18,19 @@
   "found_via": "巨潮公告"
  },
  {
+  "url": "https://www.sohu.com/a/1119635932_122385165",
+  "title": "英伟达主动退出中国？英特尔：抽冷子狂卖中国 200 多亿美元 AI 芯片!",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-25",
+  "scope": "context",
+  "snippets": [
+   "然而，就在同一时间，另一家美国芯片巨头英特尔却接到了来自中国科技巨头——字节跳动、阿里巴巴和腾讯的惊人采购承诺：超过200万颗AI芯片，潜在交易额高达160亿至"
+  ],
+  "seen_at": "2026-12-26",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1119577986_122400279",
   "title": "英伟达停供合规芯撤出中国，路透社曝字节阿里腾讯反手给英特尔递 ...",
   "publisher": "搜狐号",
@@ -133,6 +146,24 @@
   "found_via": "Bing 新闻"
  },
  {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/m-going-sign-trump-folds-121715542.html",
+  "title": "“I’m Going to Sign It”: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-25",
+  "scope": "context",
+  "snippets": [
+   "NVIDIA (NVDA) rose 1% to $142 even as Trump promised to sign the China chip bill",
+   "NVIDIA ( NASDAQ:NVDA ) still rose 0.72% to $141.83, giving it a market value of ",
+   "The maximum civil fine rises to $1.2 million from $300,000.",
+   "The company guided fiscal fourth-quarter revenue of $130.0 billion, plus or minu",
+   "The stock is down 23.65% in 2026 and closed 40.7% below its record of $239.24, s",
+   "The shares trade at about 15 times trailing earnings and 10 times forward earnin"
+  ],
+  "seen_at": "2026-12-26",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1119650114_122157897",
   "title": "国产芯片已实现反超，中国客户不再等英伟达，外媒道出它最大担忧",
   "publisher": "搜狐号",
@@ -146,19 +177,6 @@
    "研究机构IDC公布的数据更具冲击力，2026年上半年，英伟达在华数据中心AI加速器出货量同比大跌44%，降至67.8万块，市场份额滑落至34%。",
    "结果到2026年11月英伟达暂停向中国交付H200之前，该公司依据许可售出的H200总数仅为约12.7万颗，且目前并未急于为后续产品申请新的出口许可。",
    "最具代表性的是2025年的H20风波，当年4月美方突然限制H20对华出口，导致英伟达预计承受55亿美元减记损失，短短三个月后的7月又宣布恢复销售。"
-  ],
-  "seen_at": "2026-12-25",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1119635932_122385165",
-  "title": "英伟达主动退出中国？英特尔：抽冷子狂卖中国 200 多亿美元 AI 芯片!",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-24",
-  "scope": "context",
-  "snippets": [
-   "然而，就在同一时间，另一家美国芯片巨头英特尔却接到了来自中国科技巨头——字节跳动、阿里巴巴和腾讯的惊人采购承诺：超过200万颗AI芯片，潜在交易额高达160亿至"
   ],
   "seen_at": "2026-12-25",
   "found_via": "Bing 新闻"
@@ -300,7 +318,7 @@
    "Nvidia's $130 billion revenue outlook for the quarter ending January 2027 assume",
    "Customers headquartered there, Hong Kong included, brought in $11.1 billion in t"
   ],
-  "seen_at": "2026-12-25",
+  "seen_at": "2026-12-26",
   "found_via": "Bing 新闻"
  },
  {
@@ -654,22 +672,6 @@
    "英特尔销售团队私下与多家中国科技巨头会面，向它们推介自家最新的AI GPU，主打卖点是能有力替代已在国内禁售的 英伟达 RTX PRO 5500。",
    "英特尔有望借此接手英伟达此前靠RTX PRO和H100 GPU在中国占据的市场份额。",
    "昨天传出消息，英特尔首席执行官陈立武透露，已有一家客户承诺采购总值近22亿美元的“Crescent Island”GPU。"
-  ],
-  "seen_at": "2026-12-23",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://news.qq.com/rain/a/20261222A0F5FQ00",
-  "title": "英伟达暂停供货！英特尔GPU意外成为市场香饽饽",
-  "publisher": "腾讯新闻",
-  "source_type": "公众号",
-  "published_at": "2026-12-22",
-  "scope": "5500",
-  "snippets": [
-   "12月22日消息，据 路透社 报道， 随着英伟达暂停多款 AI芯片 对华供货， 英特尔 意外迎来了拓展中国 AI芯片 市场的机会，其新一代 数据中心GPU 已受",
-   "知情人士透露， 英特尔 Crescent Island 新款AI GPU有望成为 英伟达 RTX PRO 5500 的替代产品。",
-   "价格方面， 英特尔 向中国客户提供的报价低于英伟达 RTX PRO 5500 的报价。",
-   "产能方面，预计每年可供应超过50万颗 Crescent Island GPU，并计划将年产量提升至100万颗，预计2027年第二季度启动 规模化量产 。"
   ],
   "seen_at": "2026-12-23",
   "found_via": "Bing 新闻"
