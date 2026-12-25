@@ -18,6 +18,24 @@
   "found_via": "Bing 新闻"
  },
  {
+  "url": "https://www.ithome.com/1/047/448.htm",
+  "title": "国内首款光追显卡来了！摩尔线程 MDC 2026 将发布下一代桌面 GPU",
+  "publisher": "IT之家",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-25",
+  "scope": "5500",
+  "snippets": [
+   "据官方披露的进展，此前 MTT S5000 已实现单体集群 2 万卡的交付与全量上架点亮，多个万卡级智算集群已在北京、杭州、无锡等地落地。",
+   "在 S5000 完成万卡级训练验证的基础上，S6000 及相关超节点产品预计将成为摩尔线程推进十万卡智算集群交付的关键支撑。",
+   "该产品面向 UE5 时代的 3A 游戏高帧率与高画质渲染、实时全局光追及 3D 创作需求，同时兼顾端侧 AI 推理，瞄准高端图形市场以及英伟达 RTX PRO ",
+   "从近期显卡市场的表现来看，英伟达 RTX PRO 5500 等大显存显卡受到关注，也在一定程度上反映出玩家、内容创作者及开发者对大容量显存的需求。",
+   "摩尔线程 2026 年前三季度归母净利润 3769.73 万元，营收 32.89 亿元同比增长 319.15%",
+   "摩尔线程 2026 年半年度归母亏损 1156.31 万元，同比亏损收窄 95.73%"
+  ],
+  "seen_at": "2026-12-25",
+  "found_via": "IT之家"
+ },
+ {
   "url": "https://static.cninfo.com.cn/finalpage/2026-12-25/1225744301.PDF",
   "title": "行云科技：关于公司签订重大销售合同的公告",
   "publisher": "巨潮资讯",
@@ -45,6 +63,37 @@
   "snippets": [
    "这一表态意味着，美方酝酿已久的半导体出口管制立法进入签署倒计时，全球半导体供应链将在2026年末迎来一次规则层面的重新校准。",
    "12月24日美股提前收盘， ASML 收跌1.5%，应用材料、英特尔、美光、Arm、 AMD 等 半导体 公司股价均下跌， 英伟达 在盘中回吐涨幅后仅小幅收高。"
+  ],
+  "seen_at": "2026-12-25",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1119650114_122157897",
+  "title": "国产芯片已实现反超，中国客户不再等英伟达，外媒道出它最大担忧",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-24",
+  "scope": "context",
+  "snippets": [
+   "2026年12月23日，英国《金融时报》发出一篇分析报道，把全球芯片行业藏了一整年的担忧摆上台面，直接探讨英伟达在中国市场是否已经走到尽头。",
+   "从财务数据看，英伟达在中国市场的退潮已经十分明显，2026财年前三个季度，该公司来自中国内地及香港的营收占比降至约8%，远低于上一财年的19.2%。",
+   "华尔街投行给出了更直接的测算，杰富瑞预计，美国新一轮出口限制将令英伟达2027年面临440亿至620亿美元的数据中心收入风险，市场预期随之承压。",
+   "研究机构IDC公布的数据更具冲击力，2026年上半年，英伟达在华数据中心AI加速器出货量同比大跌44%，降至67.8万块，市场份额滑落至34%。",
+   "结果到2026年11月英伟达暂停向中国交付H200之前，该公司依据许可售出的H200总数仅为约12.7万颗，且目前并未急于为后续产品申请新的出口许可。",
+   "最具代表性的是2025年的H20风波，当年4月美方突然限制H20对华出口，导致英伟达预计承受55亿美元减记损失，短短三个月后的7月又宣布恢复销售。"
+  ],
+  "seen_at": "2026-12-25",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1119635932_122385165",
+  "title": "英伟达主动退出中国？英特尔：抽冷子狂卖中国 200 多亿美元 AI 芯片!",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-24",
+  "scope": "context",
+  "snippets": [
+   "然而，就在同一时间，另一家美国芯片巨头英特尔却接到了来自中国科技巨头——字节跳动、阿里巴巴和腾讯的惊人采购承诺：超过200万颗AI芯片，潜在交易额高达160亿至"
   ],
   "seen_at": "2026-12-25",
   "found_via": "Bing 新闻"
@@ -629,58 +678,5 @@
   ],
   "seen_at": "2026-12-23",
   "found_via": "快科技"
- },
- {
-  "url": "https://finance.yahoo.com/technology/ai/articles/intel-secures-22-billion-china-140400146.html",
-  "title": "Intel secures up to $22 billion in China AI chip commitments as Nvidia falters",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-22",
-  "scope": "context",
-  "snippets": [
-   "Intel Corp ( NASDAQ:INTC , XETRA:INL ), the American semiconductor manufacturer,",
-   "The commitments are valued at between $16 billion and $22 billion, although they",
-   "Intel is marketing its upcoming Crescent Island processor as an alternative to N",
-   "The company is offering its chips for between $8,000 and $11,000 each, undercutt",
-   "Nvidia chief executive Jensen Huang has estimated China's AI chip market at appr"
-  ],
-  "seen_at": "2026-12-23",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-falls-4-congress-passes-184033257.html",
-  "title": "Nvidia Falls 4% as Congress Passes Chip Export Curbs: Schumer Warns of “The First Step of Many”",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-22",
-  "scope": "context",
-  "snippets": [
-   "Nvidia fell 4%, with two toolmakers lower, after the House passed a chip export-",
-   "Nvidia ( NVDA:NASDAQ ) fell 4% this morning.",
-   "TIKR tracks 65 analysts on Nvidia.",
-   "Customers in China and Hong Kong brought Nvidia $11.05 billion in the quarter en",
-   "And its $130.0 billion revenue outlook for this quarter already assumes no data ",
-   "AI clouds, industrial and enterprise buyers made up 45.3% of Nvidia's data cente"
-  ],
-  "seen_at": "2026-12-24",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-nvidia-doesn-t-145204780.html",
-  "title": "Jim Cramer: Nvidia “Doesn’t Need China.” The House Just Voted 331-0 to Find Out",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-22",
-  "scope": "context",
-  "snippets": [
-   "Nvidia shares fell 4% today after the House passed a chip export-control package",
-   "Nvidia ( NVDA:NASDAQ ) fell 4% this morning after the House voted 331-0 on Monda",
-   "TIKR tracks 65 analysts on Nvidia.",
-   "Nvidia's outlook for the quarter ending in January, $130 billion of revenue, ass",
-   "Even so, revenue hit $115.8 billion in the quarter ended Oct.",
-   "That's $423 billion for the year ending January 2027 and $918 billion two years "
-  ],
-  "seen_at": "2026-12-23",
-  "found_via": "Bing 新闻"
  }
 ]

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T11:18:49+08:00",
+  "updated_at": "2026-12-25T15:39:45+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -877,6 +877,10 @@
     "2026-12-24": {
       "media": 5,
       "wechat": 1
+    },
+    "2026-12-25": {
+      "media": 2,
+      "wechat": 0
     }
   },
   "take": {
@@ -894,7 +898,7 @@
       "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
       "雷峰网 RSS 失败：502 Server Error: Bad Gateway for url: https://www.leiphone.com/feed",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300",
-      "未通过核对 https://www.sohu.com/a/1119577986_122400279：摘要出现原文没有的数字"
+      "无关：https://www.ithome.com/1/047/448.htm"
     ]
   }
 }
