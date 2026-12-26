@@ -1,5 +1,37 @@
 [
  {
+  "url": "https://www.sohu.com/a/1120206167_122654001",
+  "title": "外媒发现, 英伟达最担心的事情发生了: 中国客户正在习惯没有它！",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-26",
+  "scope": "context",
+  "snippets": [
+   "尤其是路透社12月初的一篇分析指出， 中国可能正在学会接受被迫摆脱英伟达的现实。",
+   "2025年，美国又对H20芯片实施出口许可限制，英伟达为此披露了巨额库存及采购义务相关损失。",
+   "英伟达在最新监管文件中披露，虽然美国曾批准向部分中国客户少量供应H200芯片，但中国方面的限制让部分获批产品也无法顺利销售。",
+   "12月2日，路透社发布独家报道，指出腾讯、阿里巴巴和字节跳动正在重新调整2027年的芯片采购预算，把原本准备花在英伟达芯片和算力服务上的部分资金，转向国产芯片。",
+   "报道透露，腾讯原本计划在2027年拿出至少300亿元人民币购买英伟达芯片及相关硬件。",
+   "再看市场数据，2026年上半年，英伟达在中国数据中心AI芯片市场的份额已经下降到34%，同期出货量约为67.8万颗，同比下降44%。"
+  ],
+  "seen_at": "2026-12-26",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1120132506_121645683",
+  "title": "国产AI芯片越卖越贵，华为昇腾涨到25万，这才是真正的成人礼",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-26",
+  "scope": "context",
+  "snippets": [
+   "2026年下半年，一个引人注目的现象横亘在整个中国AI产业面前：华为昇腾950DT的价格如同火箭般蹿升，从年初的20万元左右飙升至25万元以上，涨幅高达20%到",
+   "主打推理性能的950PR也随之步入上涨行列，从6万元飙升至8万元之上。"
+  ],
+  "seen_at": "2026-12-26",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746244.PDF",
   "title": "罗曼股份：关于子公司签订日常经营合同的公告",
   "publisher": "巨潮资讯",
@@ -31,6 +63,24 @@
    "其中，12 月 15 日单日便通过旗舰基金 ARKK 卖出 353,619 股英伟达，按当日参考价格估算，价值约 4,220 万美元，显示其对英伟达的持股调整并",
    "方舟投资虽未对外说明此次换股的具体理由，但 12 月以来英伟达接连遭遇多项负面消息。",
    "与此同时， 标普全球 评级(SPGI.US)于 12 月 22 日将英伟达长期信用评等由 AA 下调至 AA-，并维持负向展望，主要考量公司治理、内部控制缺失及"
+  ],
+  "seen_at": "2026-12-26",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/ai/articles/trump-won-t-veto-congress-150655889.html",
+  "title": "Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warning of Economic “Chaos.”",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-26",
+  "scope": "context",
+  "snippets": [
+   "China controls 91% of magnet rare earth refining, and the IEA says full restrict",
+   "NVIDIA ( NASDAQ:NVDA ) reported $11.05 billion in China revenue last quarter, ou",
+   "Applied Materials ( NASDAQ:AMAT ) brought in $2.64 billion from China in its fis",
+   "The company is also concerned the law could block it from servicing machines alr",
+   "NVIDIA is down 23.65% this year.",
+   "The IEA estimates that fully implemented Chinese restrictions could put $6.5 tri"
   ],
   "seen_at": "2026-12-26",
   "found_via": "Bing 新闻"
@@ -620,57 +670,5 @@
   ],
   "seen_at": "2026-12-23",
   "found_via": "Bing 新闻"
- },
- {
-  "url": "https://tech.ifeng.com/c/8z4AxOLUq2C",
-  "title": "曝英特尔获中国客户200万颗Crescent Island芯片承诺，2027年二季度量产",
-  "publisher": "凤凰网",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-22",
-  "scope": "5500",
-  "snippets": [
-   "IT之家 12 月 22 日消息，据路透社今日报道，字节跳动、阿里巴巴、腾讯等中国科技企业已承诺采购超过 200 万颗英特尔 Crescent Island 芯",
-   "按照目前报价计算，相关采购承诺总价值约为 160 亿至 220 亿美元（IT之家注：现汇率约合 1,073.92 亿至 1,476.64 亿元人民币）。",
-   "三名知情人士称，英特尔正在中国市场积极推广 Crescent Island 芯片，销售人员已与中国客户进行非公开会面，将其作为英伟达 RTX Pro 5500 ",
-   "据路透社报道，英特尔向客户提供的 Crescent Island 报价为每颗 8,000 至 11,000 美元（现汇率约合 53,696 至 73,832 元",
-   "两名知情人士透露，英特尔已向客户公司承诺每年可供应超 50 万颗 Crescent Island 芯片，并以年产量达到 100 万颗为目标。",
-   "英特尔 CEO 陈立武今年 11 月也曾透露，公司已获得一笔接近 22 亿美元的客户采购承诺，并预计另一家超大规模云服务商（Hyperscaler）也将跟进。"
-  ],
-  "seen_at": "2026-12-23",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://tech.ifeng.com/c/8z484JNvEtU",
-  "title": "英伟达暂停供货！英特尔GPU有望拿下中国1340亿元超级大单",
-  "publisher": "凤凰网",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-22",
-  "scope": "5500",
-  "snippets": [
-   "快科技12月22日消息，据路透社报道， 随着英伟达暂停多款AI芯片对华供货，英特尔正加速争夺中国AI芯片市场，有望拿下价值超过200亿美元（约合人民币1340亿",
-   "知情人士透露，中国科技巨头已承诺采购超过200万颗英特尔Crescent Island新款AI GPU，不过目前尚未形成正式订单。",
-   "英特尔正在向中国客户推介这款GPU，将其作为英伟达RTX PRO 5500的替代产品。",
-   "价格方面， 英特尔向中国客户提供的报价为8000至11000美元（约合人民币5.36万至7.37万元），低于英伟达RTX PRO 5500此前约11400美元的",
-   "产能方面，英特尔预计每年可供应超过50万颗Crescent Island GPU，并计划将年产量提升至100万颗，预计2027年第二季度启动规模化量产。"
-  ],
-  "seen_at": "2026-12-24",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737435.PDF",
-  "title": "行云科技：关于公司日常经营合同解除的进展公告",
-  "publisher": "巨潮资讯",
-  "source_type": "公告",
-  "published_at": "2026-12-22",
-  "scope": "context",
-  "snippets": [
-   "证券代码：300209证券简称：行云科技公告编号：2026-167行云科技股份有限公司关于公司日常经营合同解除的进展公告一、合同概况行云科技股份有限公司（以下简",
-   "截至本公告披露日，公司已收到华禹智能退还261,696,000元，公司已按约定退还迈信林首期8,000万元。",
-   "2.本次事项为单项日常经营业务，本次合同解除及结算不会影响公司正常的生产经营，不会影响公司的发展战略和经营规划，不会对公司业务独立性产生重大不利影响，公司主要业",
-   "3.除本次交易外，公司与华禹智能不存在任何业务往来，华禹智能非公司自有供应链渠道的供应商，本次事项不会对公司自有供应链体系、算力业务的持续开展产生重大不利影响。",
-   "2.预付款回收及资产减值风险：上游供应商剩余违约金额较大，截至本公告披露日仍有部分款项尚待收回。"
-  ],
-  "seen_at": "2026-12-25",
-  "found_via": "巨潮公告"
  }
 ]
