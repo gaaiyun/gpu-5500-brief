@@ -1,5 +1,22 @@
 [
  {
+  "url": "https://www.sohu.com/a/1120222515_122415069",
+  "title": "外媒发现，英伟达最担心的事情发生了：中国客户渐渐习惯了没有它",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-26",
+  "scope": "context",
+  "snippets": [
+   "2026年12月23日，英国发的《英伟达在中国，是不是彻底结束了？",
+   "2026年上半年，英伟达在华AI加速器出货量同比暴跌44%，份额跌到34%；",
+   "DeepSeek的V4.1 Flash版本，明确由英伟达GPU与华为昇腾950DT联合完成训练。",
+   "为了合规，H20的算力被砍到上一代旗舰的两成甚至更低，但价格并没有便宜到让人心动。",
+   "再比如汽车行业，蔚来自研芯片单颗等效四颗英伟达Orin-X，从2025年开始全系切换；"
+  ],
+  "seen_at": "2026-12-27",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1120206167_122654001",
   "title": "外媒发现, 英伟达最担心的事情发生了: 中国客户正在习惯没有它！",
   "publisher": "搜狐号",
@@ -28,7 +45,7 @@
    "2026年下半年，一个引人注目的现象横亘在整个中国AI产业面前：华为昇腾950DT的价格如同火箭般蹿升，从年初的20万元左右飙升至25万元以上，涨幅高达20%到",
    "主打推理性能的950PR也随之步入上涨行列，从6万元飙升至8万元之上。"
   ],
-  "seen_at": "2026-12-26",
+  "seen_at": "2026-12-27",
   "found_via": "Bing 新闻"
  },
  {
@@ -144,7 +161,7 @@
   "snippets": [
    "然而，就在同一时间，另一家美国芯片巨头英特尔却接到了来自中国科技巨头——字节跳动、阿里巴巴和腾讯的惊人采购承诺：超过200万颗AI芯片，潜在交易额高达160亿至"
   ],
-  "seen_at": "2026-12-26",
+  "seen_at": "2026-12-27",
   "found_via": "Bing 新闻"
  },
  {
@@ -381,7 +398,7 @@
    "6088 to slam every remaining loophole shut, backing its rules with doubled civil",
    "NVIDIA is already taking that logic a step further, announcing after closed-door"
   ],
-  "seen_at": "2026-12-26",
+  "seen_at": "2026-12-27",
   "found_via": "Bing 新闻"
  },
  {
@@ -662,17 +679,6 @@
    "RTX PRO 5500原本是一款面向专业工作站市场的GPU产品，虽然其性能远不及英伟达面向数据中心市场推出的H200、B200及B300等AI芯片，但在美国限"
   ],
   "seen_at": "2026-12-23",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1118334943_100202199",
-  "title": "华为昇腾AI芯片年出货量突破100万后，一个奇怪的情况就出现了",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-22",
-  "scope": "context",
-  "snippets": [],
-  "seen_at": "2026-12-25",
   "found_via": "Bing 新闻"
  }
 ]
