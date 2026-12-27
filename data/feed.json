@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T10:44:27+08:00",
+  "updated_at": "2026-12-27T15:07:50+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -65,6 +65,43 @@
       "claims": [],
       "checked_at": "2026-12-24",
       "found_via": "雷峰网"
+    },
+    {
+      "id": "sohu-20261223-403bba",
+      "title": "英特尔报价低于RTX Pro 5500，承诺2027年Q2量产",
+      "published_at": "2026-12-23",
+      "publisher": "搜狐号",
+      "source_type": "公众号",
+      "url": "https://www.sohu.com/a/1118670191_122243184",
+      "grade": "C",
+      "summary": "路透社12月22日报道，字节、阿里、腾讯等承诺采购超200万颗英特尔Crescent Island芯片，潜在交易规模约160亿至220亿美元；英特尔报价8000至11000美元，低于RTX Pro 5500此前约11400美元的报价；英特尔计划2027年第二季度开始大规模量产。",
+      "impact": "英特尔低价抢滩可能分流部分云厂商对RTX PRO 5500的采购预算，但量产时间滞后于英伟达，短期内难完全替代。",
+      "watch": "核实英特尔承诺的年产能目标是否属实，以及“承诺”转化为正式订单的具体比例。",
+      "corroboration": [],
+      "claims": [
+        {
+          "text": "英特尔报价8000至11000美元，低于RTX Pro 5500此前约11400美元的报价",
+          "status": "有出处",
+          "ref": "https://www.sohu.com/a/1119292576_122014034"
+        },
+        {
+          "text": "英特尔计划2027年第二季度开始大规模量产",
+          "status": "有出处",
+          "ref": "https://tech.ifeng.com/c/8z484JNvEtU"
+        },
+        {
+          "text": "英特尔承诺每年可供应超过50万颗",
+          "status": "有出处",
+          "ref": "https://tech.ifeng.com/c/8z484JNvEtU"
+        },
+        {
+          "text": "英特尔目标把年产量提到100万颗",
+          "status": "无出处",
+          "ref": ""
+        }
+      ],
+      "checked_at": "2026-12-27",
+      "found_via": "Bing 新闻"
     },
     {
       "id": "sohu-20261223-5006d5",
@@ -448,22 +485,6 @@
       "claims": [],
       "checked_at": "2026-12-08",
       "found_via": "Bing 新闻"
-    },
-    {
-      "id": "sohu-20261208-ascend950dt-price",
-      "title": "路透称昇腾950DT报价破25万元，较两月前涨20%-50%",
-      "published_at": "2026-12-08",
-      "publisher": "搜狐号（转述路透社）",
-      "source_type": "行业媒体",
-      "scope": "context",
-      "url": "https://www.sohu.com/a/1112338354_122574973",
-      "grade": "B",
-      "summary": "据转述路透社消息，华为新一代昇腾950DT加速卡报价已突破25万元一张，比两个月前涨20%到50%。徐直军称昇腾最大限制是供货能力，订单已排到2027年。",
-      "impact": "推断：国产替代卡涨价且排期到2027年，会把买家推向可合规采购的5500，支撑其渠道报价；但若5500发货受阻，缺口难被国产卡补上。",
-      "watch": "昇腾950DT规模供货时间与5500首批到货谁先到",
-      "corroboration": [],
-      "claims": [],
-      "checked_at": "2026-12-09"
     }
   ],
   "leads": [
@@ -889,11 +910,13 @@
   },
   "sweep": {
     "date": "2026-12-27",
-    "candidates": 1,
-    "read": 0,
-    "added": [],
+    "candidates": 2,
+    "read": 1,
+    "added": [
+      "sohu-20261223-403bba"
+    ],
     "corroborated": 0,
-    "model": null,
+    "model": "@cf/zai-org/glm-4.7-flash",
     "notes": [
       "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
       "雷峰网 RSS 失败：403 Client Error: Forbidden for url: https://www.leiphone.com/feed",

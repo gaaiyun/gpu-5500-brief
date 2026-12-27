@@ -1,5 +1,31 @@
 [
  {
+  "url": "https://www.sohu.com/a/1120430914_121629641",
+  "title": "440亿美元悬了！英伟达最担心的事发生：中国客户并没有很依赖它",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-26",
+  "scope": "context",
+  "snippets": [
+   "2026年上半年，英伟达在华AI加速芯片出货量同比下跌了44%，市场份额跌至34%。",
+   "出货量方面，英伟达为67.8万颗，华为为57.2万颗，双方差距仅剩不足11万颗。",
+   "例如，华为上一代CloudMatrix 384的总算力和显存分别达到英伟达GB200 NVL72的1.7倍和3.6倍，但功耗却接近其4倍。"
+  ],
+  "seen_at": "2026-12-27",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://www.sohu.com/a/1120428891_122753236",
+  "title": "美国制裁成摆设，伊朗无人机用英伟达芯片，有人想把脏水泼给中国",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-26",
+  "scope": "context",
+  "snippets": [],
+  "seen_at": "2026-12-27",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1120222515_122415069",
   "title": "外媒发现，英伟达最担心的事情发生了：中国客户渐渐习惯了没有它",
   "publisher": "搜狐号",
@@ -113,6 +139,24 @@
    "The IEA estimates that fully implemented Chinese restrictions could put $6.5 tri"
   ],
   "seen_at": "2026-12-26",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lost-notch-credit-rating-224035136.html",
+  "title": "Nvidia Lost a Notch on Its Credit Rating and Faces New China Limits. Why NVDA Stock Investors Should",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-26",
+  "scope": "context",
+  "snippets": [
+   "Two pieces of bad news hit Nvidia (NVDA) on the same day, driving the stock down",
+   "Elon Musk Backs Claim Warren Buffett Was 'Obituary-Maxing' With His $160 Billion",
+   "10, Nvidia's delayed 10-Q showed that the investigations were more serious than ",
+   "Nvidia's current outlook already assumes no data center sales to China, and the ",
+   "Founded in 1993, Nvidia is based in Santa Clara, California.",
+   "Nvidia stock is down about 29% in 2026 as of Dec."
+  ],
+  "seen_at": "2026-12-27",
   "found_via": "Bing 新闻"
  },
  {
@@ -625,60 +669,6 @@
    "Nvidia's forward P/E was 9.4x at the Dec."
   ],
   "seen_at": "2026-12-24",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://cj.sina.com.cn/articles/view/7501277582/1bf1c698e01901yiv2",
-  "title": "报道称英特尔在华获逾200万颗AI芯片采购承诺，潜在价值超200亿美元",
-  "publisher": "新浪财经",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-23",
-  "scope": "5500",
-  "snippets": [
-   "12月23日， 财闻 海外资讯援引路透社报道，知情人士透露， 英特尔 （INTC.US） 已在中国市场获得新款人工智能芯片的重大采购承诺，抓住竞争对手 英伟达（",
-   "消息人士称，多家中国主要云服务提供商已承诺购买总计逾200万颗英特尔Crescent Island芯片，潜在价值超过200亿美元，但尚未签订正式订单。",
-   "报道称，此次机会主要来自英伟达暂停向中国供应 RTX Pro 5500芯片后留下的市场缺口，Crescent Island作为RTX Pro 5500的替代产品",
-   "比特币交易者备战年末最后一波动荡，约90亿美元期权将于圣诞节到期",
-   "05 刚刚，美国两房又崩盘了，中国投资了数千亿美元啊！",
-   "04 奶茶妹妹4万元裙子抢镜京东年会：富人世界屌丝不懂"
-  ],
-  "seen_at": "2026-12-23",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
-  "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud gi",
-  "publisher": "Tom's Hardware",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-22",
-  "scope": "5500",
-  "snippets": [
-   "Intel has reportedly secured purchase commitments worth $16 billion to $22 billi",
-   "The Intel GPU D270 offers 1.3 FP8 PFLOPS, which is considerably behind the 9 FP8",
-   "SemiAnalysis reports that Intel intends to sell its accelerators for $8,000 to $",
-   "Alibaba, ByteDance, and Tencent had previously ordered over three million of the",
-   "Intel chief executive Lip-Bu Tan revealed last month that one customer had commi",
-   "Whether Intel can capitalize on China's AI processor market, estimated by Nvidia"
-  ],
-  "seen_at": "2026-12-24",
-  "found_via": "Tom's Hardware"
- },
- {
-  "url": "https://www.sohu.com/a/1118340232_128469",
-  "title": "替代英伟达？传英特尔新GPU获中国200亿美元大单！",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-22",
-  "scope": "context",
-  "snippets": [
-   "北京时间12月22日，据路透社援引三名知情人士的消息称，英特尔新一代GPU芯片Crescent Island已在中国市场获得大规模采购承诺。",
-   "其中，包括字节跳动、阿里巴巴和腾讯在内的中国客户承诺采购的数量超过200万颗，潜在交易金额可能超过200亿美元。",
-   "据悉，随着英伟达近期暂停多款原本符合美国出口管制要求的AI芯片对华供货，英特尔正加紧与中国客户接洽，试图将Crescent Island作为英伟达RTX PRO",
-   "今年10月20日，路透社曾报道称，字节跳动、阿里巴巴和腾讯已订购超过300万张英伟达RTX PRO 5500显卡，按照当时每张约11400美元的报价计算，潜在订",
-   "而来自中国市场的RTX PRO 5500整体订购需求更是超过了600万张。",
-   "RTX PRO 5500原本是一款面向专业工作站市场的GPU产品，虽然其性能远不及英伟达面向数据中心市场推出的H200、B200及B300等AI芯片，但在美国限"
-  ],
-  "seen_at": "2026-12-23",
   "found_via": "Bing 新闻"
  }
 ]
