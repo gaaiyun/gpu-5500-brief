@@ -1,5 +1,18 @@
 [
  {
+  "url": "https://www.sohu.com/a/1120531582_121645683",
+  "title": "外媒发现，英伟达最担心的事情发生了：中国客户渐渐习惯了没有它",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-27",
+  "scope": "context",
+  "snippets": [
+   "蔚来汽车更是自主研发芯片，单颗芯片的性能等效于四颗英伟达Orin-X，并计划从2025年开始全系切换；"
+  ],
+  "seen_at": "2026-12-27",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1120430914_121629641",
   "title": "440亿美元悬了！英伟达最担心的事发生：中国客户并没有很依赖它",
   "publisher": "搜狐号",
@@ -482,6 +495,24 @@
   "found_via": "Bing 新闻"
  },
  {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/china-curbs-economically-irrelevant-nvidia-130109536.html",
+  "title": "China Curbs Are “Economically Irrelevant for Nvidia at Worst,” per Gavin Baker. It Will Sell Every R",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-24",
+  "scope": "context",
+  "snippets": [
+   "Trump warned that the chip-export bill on his desk could send chip stocks sharpl",
+   "Jefferies estimates that the bill, plus November rules closing loopholes for chi",
+   "TIKR tracks 65 analysts on Nvidia.",
+   "Baker's case rests on supply: \"They will sell every Rubin they can make and they",
+   "Consensus has Nvidia's revenue reaching $726 billion in fiscal 2028 (the year en",
+   "Whichever chips Nvidia fills its wafers with, TSMC makes them, and its November "
+  ],
+  "seen_at": "2026-12-27",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1118737722_122157672",
   "title": "中美科技博弈升级，331比0通过芯片管制法案，中国发出反制警告 ...",
   "publisher": "搜狐号",
@@ -635,40 +666,6 @@
    "据报道，Crescent Island面向中国客户的报价为每颗8000至11000美元，而英伟达RTX Pro 5500约11400美元。"
   ],
   "seen_at": "2026-12-27",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/technology/ai/articles/intel-eyes-22-billion-ai-201912629.html",
-  "title": "Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-23",
-  "scope": "5500",
-  "snippets": [
-   "export restrictions, Intel ( INTC , Financials ) may sell up to $22 billion wort",
-   "According to reports, Intel is undercutting Nvidia's approximately $11,400 RTX P",
-   "Accordingly, the commitments could be worth anywhere from $16 billion to $22 bil",
-   "The opportunity could give Intel a much-needed foothold in an AI chip market tha"
-  ],
-  "seen_at": "2026-12-23",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/markets/stocks/articles/trump-nvidia-china-chips-sell-151901497.html",
-  "title": "Trump on Nvidia’s China Chips: “Sell Them Everything Else.” The House Passed the Curbs 331-0. Who Wi",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-23",
-  "scope": "context",
-  "snippets": [
-   "At 9.4x forward earnings, Nvidia already prices in plenty of bad news, so its ho",
-   "H200 shipments to China were under 1% of data center revenue in the quarter ende",
-   "Analysts expect Nvidia's revenue to more than triple, from $215.9 billion in fis",
-   "Customers headquartered in China, including Hong Kong, brought in $19.7 billion ",
-   "TIKR tracks 65 analysts on Nvidia.",
-   "Nvidia's forward P/E was 9.4x at the Dec."
-  ],
-  "seen_at": "2026-12-24",
   "found_via": "Bing 新闻"
  }
 ]

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T15:07:50+08:00",
+  "updated_at": "2026-12-27T22:30:23+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -892,15 +892,15 @@
       "wechat": 1
     },
     "2026-12-25": {
-      "media": 2,
+      "media": 3,
       "wechat": 0
     },
     "2026-12-26": {
-      "media": 5,
+      "media": 6,
       "wechat": 0
     },
     "2026-12-27": {
-      "media": 2,
+      "media": 3,
       "wechat": 0
     }
   },
@@ -910,16 +910,14 @@
   },
   "sweep": {
     "date": "2026-12-27",
-    "candidates": 2,
-    "read": 1,
-    "added": [
-      "sohu-20261223-403bba"
-    ],
+    "candidates": 1,
+    "read": 0,
+    "added": [],
     "corroborated": 0,
-    "model": "@cf/zai-org/glm-4.7-flash",
+    "model": null,
     "notes": [
-      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
-      "雷峰网 RSS 失败：403 Client Error: Forbidden for url: https://www.leiphone.com/feed",
+      "云端条目未通过复核 https://www.sohu.com/a/1112338354_122574973：正文过短",
+      "雷峰网 RSS 失败：HTTPSConnectionPool(host='www.leiphone.com', port=443): Max retries exceeded with url: /feed (Caused by NameResolutionEr",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }
