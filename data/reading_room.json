@@ -1,5 +1,58 @@
 [
  {
+  "url": "https://www.sohu.com/a/1121079830_122576076",
+  "title": "外媒写出美国的尴尬: 最怕的不是中国买到英伟达, 而是中国不买了",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-28",
+  "scope": "context",
+  "snippets": [
+   "根据部分估算，2026年英伟达每生产100个单位的算力，华为预计只能生产不到4个单位。",
+   "2022年对英伟达芯片实施的早期禁运，可以说并不成功。",
+   "2024年，中国设立了有史以来规模最大的半导体投资基金，从中央政府和多家国有银行、国有企业筹集了约470亿美元。",
+   "2026年11月，黄仁勋辞去英伟达首席执行官一职，不到两周又重新执掌公司，美国国会议员对他的去职和复职都非常重视。",
+   "此前，美国的做法是在每条红线之下留一道缝，英伟达因此推出A800、H800、H20等特供版芯片，性能卡在红线以下，价格却不低。"
+  ],
+  "seen_at": "2026-12-29",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/technology/articles/trump-lets-chip-bill-pass-103316355.html",
+  "title": "Trump Lets the Chip Bill Pass, Warns China Will “Greatly Accelerate Their Chipmaking.” Nvidia’s Chin",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-28",
+  "scope": "context",
+  "snippets": [
+   "Jefferies puts as much as $44 billion of Nvidia's data center revenue at risk ne",
+   "Nvidia sold $2.4 billion of its older Hopper chips to China last quarter, about ",
+   "The bill still lets Washington license some older chips, but Nvidia's $130 billi",
+   "Analysts still have its revenue climbing to about $727 billion in the year endin",
+   "Jefferies estimates those rules and the bill could put as much as $44 billion of",
+   "Its November estimate for the rules alone ran as high as $62 billion, which woul"
+  ],
+  "seen_at": "2026-12-29",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/own-nvidia-watch-export-probes-134507788.html",
+  "title": "Own Nvidia? Watch Export Probes, Not The Chip Law",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-28",
+  "scope": "context",
+  "snippets": [
+   "Those licensed AI chips, the kind of sale the bill aims to limit, came to $2.4 b",
+   "On its Nov 17 results call, Nvidia said it is no longer shipping them to China.",
+   "On the same call, Nvidia guided to about $130 billion in sales for the quarter e",
+   "Nvidia closed at $141.83 on Thursday, Dec 24, about 40% below its highest close ",
+   "$2.4 billion, 2.1% of sales",
+   "$130 billion"
+  ],
+  "seen_at": "2026-12-29",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1120744876_122745716",
   "title": "卢特尼克国会交底，美国芯片设计全球领先，但软肋却还在中国",
   "publisher": "搜狐号",
@@ -131,7 +184,7 @@
    "2.2本合同项下产品采购费用已包含相关技术文件、工程服务、设计、材料及配件供应、制作、组装、检验、工厂测试、包装及运输至甲方工作现场、硬件安装调试、综合布线、联",
    "3、合同金额及付款：含税价RMB147,500,000.00元（大写：人民币壹亿肆仟柒佰伍拾万元整）。"
   ],
-  "seen_at": "2026-12-28",
+  "seen_at": "2026-12-29",
   "found_via": "巨潮公告"
  },
  {
@@ -288,7 +341,7 @@
    "经甲方催告后15日仍未交付的，甲方有权解除本合同；",
    "逾期交付违约金累计不超过逾期交付部分算力节点对应3个月服务费。"
   ],
-  "seen_at": "2026-12-28",
+  "seen_at": "2026-12-29",
   "found_via": "巨潮公告"
  },
  {
@@ -306,7 +359,7 @@
    "（2）乙方完成全部设备交付后10个工作日内，甲方应配合办理履约保函的解除或退还手续；",
    "（3）反担保保函：原协议第3.4条项下已开立的1,000万元见索即付银行履约保函展期至2027年3月31日，乙方完成全部设备交付后10个工作日内，由甲方配合解除"
   ],
-  "seen_at": "2026-12-28",
+  "seen_at": "2026-12-29",
   "found_via": "巨潮公告"
  },
  {
@@ -599,38 +652,6 @@
   "found_via": "Bing 新闻"
  },
  {
-  "url": "https://www.sohu.com/a/1118477365_122660517",
-  "title": "331:0！美国国会通过管制法案，芯片战再升级，中国亮出反制警告",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-23",
-  "scope": "context",
-  "snippets": [
-   "例如，英伟达的H200虽达不到禁售门槛，但出口数量将被严格限制，中国大陆客户购买量不得超过美国国内的50%。",
-   "至于带宽高达8TB/s的英伟达Blackwell系列则被归为“受限制芯片”，全面禁止对华出口。"
-  ],
-  "seen_at": "2026-12-23",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1118453842_122576004",
-  "title": "旧案再起风波！英伟达向中国作秘密承诺？华盛顿硅谷掀起争论",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-23",
-  "scope": "context",
-  "snippets": [
-   "12月7日，彭博社报道，说英伟达当年为了让中国监管部门点头，作出过相关安排。",
-   "英伟达在2019年宣布收购迈络思，交易金额约69亿美元，2020年正式完成，审批链上最后一颗钉子，攥在中国监管部门手里。",
-   "英伟达从2026年4月起才有资格申请解除相关条件，在监管正式松绑之前，这些条款依然牢牢捆着它，一条都少不了。",
-   "英伟达的回应出现在12月3日的参议院听证会上，黄仁勋把它称作一份非公开协议，而不是秘密协议，两个词只差一个字，味道却完全两样。",
-   "2024年12月，中国对英伟达启动反垄断调查，九个月后，监管部门完成初步调查，认为英伟达存在违反反垄断法与收购附加条件的情形，决定开展进一步调查。",
-   "信息来源：美联社丨2026-12-7丨有证据显示，为获得关键技术，英伟达同意了中国提出的“非公开”条款 返回搜狐，查看更多"
-  ],
-  "seen_at": "2026-12-23",
-  "found_via": "Bing 新闻"
- },
- {
   "url": "https://www.ntdtv.com/gb/2026/12/23/a104161560.html",
   "title": "英伟达暂停供货 英特尔抢下200亿中企订单",
   "publisher": "www.ntdtv.com",
@@ -647,23 +668,5 @@
   ],
   "seen_at": "2026-12-24",
   "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html",
-  "title": "雪中送炭！京东宣布向追觅注资，俞浩：感谢东哥；3C跨境大卖被曝裁员，涉及研发营销等多个部门；小红书被曝即将上线众筹功能丨雷峰早报",
-  "publisher": "雷峰网",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-23",
-  "scope": "5500",
-  "snippets": [
-   "字节、阿里、腾讯承诺采购超200万颗",
-   "该模型拥有100万tokens上下文，原生支持图片和视频输入，通过Kimi API开放，价格为每百万token输入2元，输出8元，命中缓存的输入0.04元，仅为",
-   "12 月 22 日消息，据外媒报道，字节跳动、阿里巴巴、腾讯等中国科技企业已承诺采购超过 200 万颗英特尔 Crescent Island 芯片。",
-   "按照目前报价计算，相关采购承诺总价值约为 160 亿至 220 亿美元（约合 1,073.92 亿至 1,476.64 亿元）。",
-   "三名知情人士称，英特尔正在中国市场积极推广 Crescent Island 芯片，销售人员已与中国客户进行非公开会面，将其作为英伟达 RTX Pro 5500 ",
-   "据报道，英特尔向客户提供的 Crescent Island 报价为每颗 8,000 至 11,000 美元（约合 53,696 至 73,832 元），低于英伟"
-  ],
-  "seen_at": "2026-12-24",
-  "found_via": "雷峰网"
  }
 ]
