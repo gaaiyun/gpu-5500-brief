@@ -1,5 +1,23 @@
 [
  {
+  "url": "https://www.sohu.com/a/1121628553_122576158",
+  "title": "DeepSeek、Kimi纷纷适配国产芯片，英伟达最怕的事发生了！",
+  "publisher": "搜狐号",
+  "source_type": "公众号",
+  "published_at": "2026-12-29",
+  "scope": "context",
+  "snippets": [
+   "12月14日，DeepSeek发布改进版V4.1Flash模型，在训练环节同时使用了英伟达和国产芯片。",
+   "与此同时，美国市场调查机构IDC的数据显示，2026年上半年，英伟达在中国数据中心AI芯片市场的出货量同比下降44%，市场份额降至34%，昇腾则达到28%，双方",
+   "2006年，英伟达推出CUDA计算平台。",
+   "假设一家中国企业生产出了性能与英伟达相近、价格却便宜30%的AI芯片，客户也未必愿意更换。",
+   "根据《科创板日报》12月22日报道，Kimi新模型每百万Token的输出价格为8元人民币，而10月发布的K3.1Pro为68元人民币，降幅接近九成。",
+   "美国研究机构EpochAI今年9月估算，2026年昇腾芯片供应所对应的总算力，不到英伟达的4%，高带宽存储器供应不足也是制约因素之一。"
+  ],
+  "seen_at": "2026-12-30",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://www.sohu.com/a/1121535866_122434967",
   "title": "英伟达对中企砍 5500 型号，合规芯片也停供，客户转头找英特尔",
   "publisher": "搜狐号",
@@ -83,6 +101,42 @@
   "found_via": "巨潮公告"
  },
  {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/trump-nvidia-blackwell-obsolete-15-081238584.html",
+  "title": "Trump: Nvidia’s Blackwell “Will Be Obsolete in 15 Minutes.” That’s Why Losing China Matters Less Tha",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-29",
+  "scope": "context",
+  "snippets": [
+   "1, Nvidia ( NVDA:NASDAQ ) can't sell Blackwell-class chips in China under a bill",
+   "Jefferies puts up to $44 billion of Nvidia's data center revenue at risk next ye",
+   "Chinese buyers like Alibaba ( BABA:NYSE ) lose more, and at under 10x forward ea",
+   "1, Nvidia can't get a license to sell its Blackwell-class chips in China.",
+   "Nvidia said in its Q3 release that Vera Rubin NVL72 has shipped, the fastest pro",
+   "Management puts Rubin's revenue per gigawatt of data center capacity at about $4"
+  ],
+  "seen_at": "2026-12-30",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-nvidia-us-economy-then-180640467.html",
+  "title": "Opinion: “Nvidia Is the US Economy.” Then Washington’s Chip Curbs Hit Every Portfolio",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-29",
+  "scope": "context",
+  "snippets": [
+   "Nvidia is about 5% of the S&P 500, and one wealth manager says it's expected to ",
+   "Chip stocks slid early Monday, though Nvidia recovered to close flat at $141.85.",
+   "23, co-anchor Brian Sullivan asked which beaten-up investment would do best over",
+   "TIKR tracks 65 analysts on Nvidia.",
+   "Nvidia is about 5% of the S&P 500, and wealth manager SignatureFD said on Dec.",
+   "Nvidia's revenue went from $60.9 billion in the year ended January 2024 to $215."
+  ],
+  "seen_at": "2026-12-30",
+  "found_via": "Bing 新闻"
+ },
+ {
   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-already-took-4-5-155124737.html",
   "title": "NVIDIA Already Took a $4.5 Billion Hit From China Restrictions. Anyone Investing in the Stock Needs ",
   "publisher": "雅虎财经",
@@ -96,6 +150,24 @@
    "NVIDIA is down 23.78% year to date.",
    "NVIDIA recorded a $4.5 billion charge tied to restrictions on its H20 chips, the",
    "NVIDIA sold $2.4 billion of licensed Hopper data center products to China in its"
+  ],
+  "seen_at": "2026-12-30",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/forget-nvidia-boeing-more-lose-183621350.html",
+  "title": "Forget Nvidia: Boeing Has More to Lose From China’s Answer to the Chip Law",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-29",
+  "scope": "context",
+  "snippets": [
+   "Boeing looks more exposed than Nvidia, since Xiamen Airlines' order for 50 737-8",
+   "Those jets are only about 1% of Boeing's $745 billion backlog, so the bigger ris",
+   "24 at a list price of about $7.4 billion, with deliveries from 2031 to 2034.",
+   "Meanwhile, as of mid-December, no Chinese airline had announced a firm order und",
+   "Even at list price, before discounts, they're about 1% of the record $745 billio",
+   "Consensus has free cash flow climbing from negative $1.88 billion in 2025 to $6."
   ],
   "seen_at": "2026-12-30",
   "found_via": "Bing 新闻"
@@ -586,78 +658,6 @@
    "The Alibaba \"L20D\" & Baidu B300 Leaks: Adding fuel to the fire, a Wall Street Jo",
    "6088 to slam every remaining loophole shut, backing its rules with doubled civil",
    "NVIDIA is already taking that logic a step further, announcing after closed-door"
-  ],
-  "seen_at": "2026-12-27",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/markets/stocks/articles/obsolete-15-minutes-says-donald-145352854.html",
-  "title": "‘Obsolete in 15 Minutes,’ Says Donald Trump of NVIDIA’s Blackwell Chips. The Stock Has Surged 15% in",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-24",
-  "scope": "context",
-  "snippets": [
-   "NVIDIA (NVDA) jumped 15% in a week after Trump dismissed Blackwell as \"obsolete ",
-   "Congress's unanimous China chip bill awaits Trump's January 1 signature or veto,",
-   "Gene Munster sees NVIDIA growth topping 75% on huge orders, yet export-fine warn",
-   "Speaking with reporters at Mar-a-Lago on December 23, Donald Trump said NVIDIA's",
-   "NVIDIA stock is at $141.38, up 0.4%, as trading gets under way before Christmas ",
-   "Congress unanimously passed the export bill on December 22, and NVIDIA stock fel"
-  ],
-  "seen_at": "2026-12-26",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-20-bucks-share-earnings-171630937.html",
-  "title": "Nvidia Can “Do 20 Bucks a Share in Earnings in 2028” Without China, per Brad Gerstner. Time to Buy?",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-24",
-  "scope": "context",
-  "snippets": [
-   "Altimeter Capital CEO Brad Gerstner says Nvidia can earn $20 a share in 2028 wit",
-   "Altimeter Capital CEO Brad Gerstner says Nvidia ( NVDA:NASDAQ ) will \"do 20 buck",
-   "23, Gerstner said Altimeter added back to Nvidia because it had gotten \"too chea",
-   "TIKR tracks 65 analysts on Nvidia.",
-   "Nvidia's $130 billion revenue outlook for the quarter ending January 2027 assume",
-   "Customers headquartered there, Hong Kong included, brought in $11.1 billion in t"
-  ],
-  "seen_at": "2026-12-27",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://finance.yahoo.com/markets/stocks/articles/china-curbs-economically-irrelevant-nvidia-130109536.html",
-  "title": "China Curbs Are “Economically Irrelevant for Nvidia at Worst,” per Gavin Baker. It Will Sell Every R",
-  "publisher": "雅虎财经",
-  "source_type": "主流媒体",
-  "published_at": "2026-12-24",
-  "scope": "context",
-  "snippets": [
-   "Trump warned that the chip-export bill on his desk could send chip stocks sharpl",
-   "Jefferies estimates that the bill, plus November rules closing loopholes for chi",
-   "TIKR tracks 65 analysts on Nvidia.",
-   "Baker's case rests on supply: \"They will sell every Rubin they can make and they",
-   "Consensus has Nvidia's revenue reaching $726 billion in fiscal 2028 (the year en",
-   "Whichever chips Nvidia fills its wafers with, TSMC makes them, and its November "
-  ],
-  "seen_at": "2026-12-27",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://www.sohu.com/a/1118670191_122243184",
-  "title": "200万颗芯片、最高220亿美元！字节阿里腾讯抢英特尔",
-  "publisher": "搜狐号",
-  "source_type": "公众号",
-  "published_at": "2026-12-23",
-  "scope": "5500",
-  "snippets": [
-   "据路透社12月22日报道，字节跳动、阿里巴巴、腾讯等中国科技企业，已承诺采购超过200万颗英特尔新一代 AI 芯片 Crescent Island。",
-   "按目前报价计算，相关采购承诺总价值约160亿至220亿美元（IT之家、腾讯新闻）。",
-   "路透社称，英特尔给客户的报价是每颗8000至11000美元，而英伟达 RTX PRO 5500 此前报价约11400美元。",
-   "拿英特尔自己的盘子比一比：路透社数据显示，英特尔2025年全年在中国卖了127亿美元（外媒 FourWeekMBA 引用路透口径），这200万颗的潜在金额，已经",
-   "据路透社12月15日报道，英伟达已通知中国客户，暂停 L20、RTX PRO 5000、RTX PRO 6000D 等多款产品的对华供货，并取消原定12月进行的",
-   "此前路透社10月20日报道过：字节、阿里、腾讯已订购超过300万张 RTX PRO 5500，按当时每张约11400美元计算，潜在订单总额超过350亿美元；"
   ],
   "seen_at": "2026-12-27",
   "found_via": "Bing 新闻"
