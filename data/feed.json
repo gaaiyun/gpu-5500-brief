@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T03:59:58+08:00",
+  "updated_at": "2026-12-29T08:44:53+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -902,6 +902,10 @@
     "2026-12-28": {
       "media": 10,
       "wechat": 0
+    },
+    "2026-12-29": {
+      "media": 2,
+      "wechat": 0
     }
   },
   "take": {
@@ -917,7 +921,9 @@
     "model": null,
     "notes": [
       "云端条目未通过复核 https://www.sohu.com/a/1112338354_122574973：正文过短",
+      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
       "雷峰网 RSS 失败：403 Client Error: Forbidden for url: https://www.leiphone.com/feed",
+      "巨潮公告 GPU / 英伟达 / 算力 / 采购合同 / 日常经营合同 / 重大合同 失败：555 Server Error:  for url: https://www.cninfo.com.cn/new/fulltextSearch/full?searchkey=GPU&sdate=2026-12-25&edate=2026-",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }
