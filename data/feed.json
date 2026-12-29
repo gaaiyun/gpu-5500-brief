@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T16:18:11+08:00",
+  "updated_at": "2026-12-30T01:13:05+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -489,6 +489,16 @@
   ],
   "leads": [
     {
+      "title": "英伟达对中企砍 5500 型号，合规芯片也停供，客户转头找英特尔",
+      "publisher": "搜狐号",
+      "source_type": "公众号",
+      "url": "https://www.sohu.com/a/1121535866_122434967",
+      "published_at": "2026-12-29",
+      "found_via": "Bing 新闻",
+      "snippet": "据路透社报道，12 月 15 日英伟达通知中国客户，暂停供应几款本来符合美方出口管制要求的 AI 芯片，连定在 12 月小批量交付的 RTX PRO 5500 也一并取消。 12 月 22 日英特尔接盘，新芯片 Crescent Island 拿到字节、阿里、腾讯超 200 万颗采购承诺，潜在价值 160 亿到 220",
+      "seen_at": "2026-12-30"
+    },
+    {
       "title": "英伟达停供合规芯撤出中国，路透社曝字节阿里腾讯反手给英特尔递 ...",
       "publisher": "搜狐号",
       "source_type": "公众号",
@@ -697,104 +707,10 @@
       "found_via": "Google 新闻",
       "snippet": "",
       "seen_at": "2026-12-16"
-    },
-    {
-      "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, can",
-      "publisher": "雅虎财经",
-      "source_type": "主流媒体",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-ai-115526807.html",
-      "published_at": "2026-12-15",
-      "found_via": "Bing 新闻",
-      "snippet": "Shipments of L20, RTX Pro 5000, and the RTX Pro 6000D to China were quietly halted with no announcement from the company, while it also told clients that it was",
-      "seen_at": "2026-12-18"
-    },
-    {
-      "title": "英伟达暂停向中国交付L20等芯片并取消RTX Pro 5500出货",
-      "publisher": "TradingView",
-      "source_type": "其他",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HUmpHbkNPcWNiNmRDcGVKS2RTMnRFS0hya3hTSWZEYzFyVDZSV3Q0T0hzeXROVGgzQnVhd19ZZTczOTJQWnd2a2t3NXRubExEQ0x6T0Rzc2tJbGJ0M1B1dHZnT3Rwdw?oc=5",
-      "published_at": "2026-12-15",
-      "found_via": "Google 新闻",
-      "snippet": "",
-      "seen_at": "2026-12-18"
-    },
-    {
-      "title": "Nvidia Spent Years Fighting To Keep China Sales Alive. Now It’s Halting Shipment",
-      "publisher": "www.ibtimes.com",
-      "source_type": "其他",
-      "url": "https://www.ibtimes.com/nvidia-suspends-ai-chip-shipments-china-3810904",
-      "published_at": "2026-12-15",
-      "found_via": "Bing 新闻",
-      "snippet": "The move includes several existing products and the planned RTX Pro 5500, which reportedly drew more than $35 billion in orders from Chinese tech companies.",
-      "seen_at": "2026-12-17"
-    },
-    {
-      "title": "英伟达暂停向中国交付多款合规AI芯片",
-      "publisher": "www.msn.com",
-      "source_type": "其他",
-      "url": "https://www.msn.com/zh-hk/%E6%8A%80%E8%A1%93/%E7%A7%91%E6%8A%80%E5%85%AC%E5%8F%B8/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9A%82%E5%81%9C%E5%90%91%E4%B8%AD%E5%9B%BD%E4%BA%A4%E4%BB%98%E5%A4%9A%E6%AC%BE%E5%90%88%E8%A7%84ai%E8%8A%AF%E7%89%87/ar-AA2jBRLq",
-      "published_at": "2026-12-15",
-      "found_via": "Bing 新闻",
-      "snippet": "知情人士称，英伟达已通知中国客户，暂停交付四款符合美国出口管制的人工智能芯片，并取消原定12月小批量出货的新款RTX Pro 5500。这标志着英伟达对华战略大逆转。英伟达及黄仁勋正面临美国两党的严格审查。",
-      "seen_at": "2026-12-16"
-    },
-    {
-      "title": "传英伟达已暂停向中国出口数款产品：包括RTX PRO 6000D等",
-      "publisher": "腾讯新闻",
-      "source_type": "公众号",
-      "url": "https://news.qq.com/rain/a/20261216A0962H00",
-      "published_at": "2026-12-15",
-      "found_via": "Bing 新闻",
-      "snippet": "据TrendForce报道，英伟达已暂停向中国交付L20、RTX PRO 5000和RTX PRO 6000D三款AI GPU，同时取消了搭载256颗GPU的RTX PRO 5500服务器订单。其中L20基于Ada Lovelace架构，RTX PRO 5000和RTX PRO 6000D都是基于Blackwell架构",
-      "seen_at": "2026-12-16"
-    },
-    {
-      "title": "曝美国禁令又加码，英伟达暂停向中国交付4款合规芯片",
-      "publisher": "搜狐号",
-      "source_type": "公众号",
-      "url": "https://www.sohu.com/a/1115256761_120159035",
-      "published_at": "2026-12-15",
-      "found_via": "Bing 新闻",
-      "snippet": "芯东西12月15日消息，今日，据外媒路透社援引知情人士消息，英伟达暂停向中国交付4款符合美国出口管制规定的AI芯片，包含L20、RTX Pro 5000、RTX Pro 6000D、RTX Pro 5500。 英伟达原本预计RTX Pro 5500在2027年第一季度正式商用交付。 知情人士称，英伟达已经告知客户，取消",
-      "seen_at": "2026-12-16"
-    },
-    {
-      "title": "英伟达暂停向华交付4款芯片，连合规低配的那款也不卖了",
-      "publisher": "搜狐号",
-      "source_type": "公众号",
-      "url": "https://www.sohu.com/a/1115503400_122986144",
-      "published_at": "2026-12-15",
-      "found_via": "Bing 新闻",
-      "snippet": "路透社最近援引知情人士的消息透露了一个关键变化：英伟达已经取消了原计划12月向中国小规模发货的新款RTX Pro 5500处理器。这件事之所以值得注意，是因为它打破了过去两年的一种默契——即便美国管制收紧，英伟达总能通过推出性能削减的“合规低配版”来维持对华生意。如今连这种专门为中国市场定制的“特供芯片”都停止交付，说",
-      "seen_at": "2026-12-16"
-    },
-    {
-      "title": "NVIDIA pauses AI chip shipments to China. Billions in orders at risk",
-      "publisher": "www.msn.com",
-      "source_type": "其他",
-      "url": "https://www.msn.com/en-us/news/other/nvidia-pauses-ai-chip-shipments-to-china-billions-in-orders-at-risk/ar-AA2jBL9o",
-      "published_at": "2026-12-15",
-      "found_via": "Bing 新闻",
-      "snippet": "NVIDIA has paused shipments of several AI processors to China—including models built around US trade rules—while canceling early deliveries of the RTX Pro 5500.",
-      "seen_at": "2026-12-16"
-    },
-    {
-      "title": "消息：英伟达暂停向中国供应4款合规AI芯片",
-      "publisher": "www.epochtimes.com",
-      "source_type": "其他",
-      "url": "https://www.epochtimes.com/gb/26/12/15/n14907498.htm",
-      "published_at": "2026-12-15",
-      "found_via": "Bing 新闻",
-      "snippet": "【大纪元2026年12月15日讯】（大纪元记者赵凤华综合报导）据知情人士透露，英伟达（Nvidia）已暂停向中国发运多款符合美国出口管制规定的AI芯片。路透社指，这是英伟达长期力求扩大对华销售策略的重大转变。 据路透社引述两名知情人士的消息报导，英伟达这次暂停发货涉及四款产品，包括L20、RTX Pro 5000以及R",
-      "seen_at": "2026-12-15"
     }
   ],
   "mentions": [],
   "heat": {
-    "2026-11-29": {
-      "media": 3,
-      "wechat": 0
-    },
     "2026-12-01": {
       "media": 3,
       "wechat": 2
@@ -905,7 +821,7 @@
     },
     "2026-12-29": {
       "media": 3,
-      "wechat": 0
+      "wechat": 1
     }
   },
   "take": {
@@ -913,17 +829,17 @@
     "text": "路透12月15日称英伟达已取消5500原定12月的小批量出货，原因和时长未说明。年底首批到货基本无望，别按到货排期报价。12月17日卢特尼克听证是下一个节点。"
   },
   "sweep": {
-    "date": "2026-12-29",
-    "candidates": 1,
-    "read": 0,
+    "date": "2026-12-30",
+    "candidates": 2,
+    "read": 1,
     "added": [],
     "corroborated": 0,
-    "model": null,
+    "model": "@cf/zai-org/glm-4.7-flash",
     "notes": [
       "云端条目未通过复核 https://www.sohu.com/a/1112338354_122574973：正文过短",
       "雷峰网 RSS 失败：403 Client Error: Forbidden for url: https://www.leiphone.com/feed",
-      "钛媒体 RSS 失败：HTTPSConnectionPool(host='www.tmtpost.com', port=443): Read timed out. (read timeout=28)",
-      "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
+      "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300",
+      "未通过核对 https://www.sohu.com/a/1121535866_122434967：公众号/社媒只能是 C 级且必须逐条核对说法"
     ]
   }
 }
