@@ -4,7 +4,7 @@
   "title": "DeepSeek、Kimi纷纷适配国产芯片，英伟达最怕的事发生了！",
   "publisher": "搜狐号",
   "source_type": "公众号",
-  "published_at": "2026-12-29",
+  "published_at": "2026-12-30",
   "scope": "context",
   "snippets": [
    "12月14日，DeepSeek发布改进版V4.1Flash模型，在训练环节同时使用了英伟达和国产芯片。",
@@ -168,6 +168,23 @@
    "Meanwhile, as of mid-December, no Chinese airline had announced a firm order und",
    "Even at list price, before discounts, they're about 1% of the record $745 billio",
    "Consensus has free cash flow climbing from negative $1.88 billion in 2025 to $6."
+  ],
+  "seen_at": "2026-12-30",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.sina.com.cn/stock/enterprise/cn/2026-12-29/doc-inkfuvve9821973.shtml?r=0",
+  "title": "每日互动携手华为昇腾：浙江首单Atlas 850E风冷超节点完成交付，夯实 ...",
+  "publisher": "新浪财经",
+  "source_type": "行业媒体",
+  "published_at": "2026-12-29",
+  "scope": "context",
+  "snippets": [
+   "12月29日， 每日互动 ·华为昇腾算力交付仪式在每日互动总部园区举行。",
+   "此次是Atlas 850E风冷超节点在浙江的首单交付，也是该算力在数据智能领域的首个合作案例，标志着每日互动在实现“数据私有、模型专有”，推进国产算力布局上取得",
+   "交接仪式现场，刘忠伟表示，Atlas 850E工程要求严，在每日互动专业团队的推动下，高效完成了浙江首单交付。",
+   "有直连银行账户被盗转损失1800万元 如何应对？",
+   "07 / 只需千元左右，不仅提升借贷额度，还能月入10万元？"
   ],
   "seen_at": "2026-12-30",
   "found_via": "Bing 新闻"
@@ -642,24 +659,6 @@
    "昇腾950DT最高支持144GB自研高带宽内存，容量与带宽大约只有英伟达GB300的一半。"
   ],
   "seen_at": "2026-12-25",
-  "found_via": "Bing 新闻"
- },
- {
-  "url": "https://wccftech.com/trump-nvidia-blackwell-obsolete-15-minutes-chip-export-controls-china/",
-  "title": "Trump Calls NVIDIA’s Blackwell “Obsolete in 15 Minutes” As His Lower-Tier Chip Pitch Collides With M",
-  "publisher": "Wccftech",
-  "source_type": "行业媒体",
-  "published_at": "2026-12-24",
-  "scope": "context",
-  "snippets": [
-   "To that end, Trump just downplayed the shelf life of NVIDIA’s flagship silicon, ",
-   "Trump’s 15-minute obsolescence gambit: Trying to talk a veto-proof Congress off ",
-   "To understand why President Trump is suddenly downplaying the longevity of NVIDI",
-   "The Alibaba \"L20D\" & Baidu B300 Leaks: Adding fuel to the fire, a Wall Street Jo",
-   "6088 to slam every remaining loophole shut, backing its rules with doubled civil",
-   "NVIDIA is already taking that logic a step further, announcing after closed-door"
-  ],
-  "seen_at": "2026-12-27",
   "found_via": "Bing 新闻"
  }
 ]
