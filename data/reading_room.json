@@ -66,7 +66,7 @@
    "根据《科创板日报》12月22日报道，Kimi新模型每百万Token的输出价格为8元人民币，而10月发布的K3.1Pro为68元人民币，降幅接近九成。",
    "美国研究机构EpochAI今年9月估算，2026年昇腾芯片供应所对应的总算力，不到英伟达的4%，高带宽存储器供应不足也是制约因素之一。"
   ],
-  "seen_at": "2026-12-30",
+  "seen_at": "2026-12-31",
   "found_via": "Bing 新闻"
  },
  {
@@ -83,6 +83,24 @@
    "China, including Hong Kong, was $19.7 billion of fiscal 2026 revenue by customer",
    "Meanwhile, analysts expect revenue to jump from about $423 billion in the fiscal",
    "TIKR tracks 65 analysts on Nvidia."
+  ],
+  "seen_at": "2026-12-31",
+  "found_via": "Bing 新闻"
+ },
+ {
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-plans-70-top-line-071013381.html",
+  "title": "Nvidia Plans “70% Top Line Growth” Next Year Without Selling to China, per Jim Lebenthal. Time to Bu",
+  "publisher": "雅虎财经",
+  "source_type": "主流媒体",
+  "published_at": "2026-12-30",
+  "scope": "context",
+  "snippets": [
+   "Jim Lebenthal says Nvidia has been signaling 70% revenue growth next year withou",
+   "Nvidia has since gone further, raising that outlook to about 75%, while analysts",
+   "At 9.8x forward earnings against a 3-year average of 29x, the dip looks like a b",
+   "Nvidia ( NVDA:NASDAQ ) stock has dropped to $140 from $217 on Oct.",
+   "\"We've had Nvidia saying for weeks, if not months, that they're going to do 70% ",
+   "Nvidia is already guiding above 70%"
   ],
   "seen_at": "2026-12-31",
   "found_via": "Bing 新闻"
@@ -185,7 +203,7 @@
    "Nvidia said in its Q3 release that Vera Rubin NVL72 has shipped, the fastest pro",
    "Management puts Rubin's revenue per gigawatt of data center capacity at about $4"
   ],
-  "seen_at": "2026-12-30",
+  "seen_at": "2026-12-31",
   "found_via": "Bing 新闻"
  },
  {
@@ -303,7 +321,7 @@
    "$2.4 billion, 2.1% of sales",
    "$130 billion"
   ],
-  "seen_at": "2026-12-30",
+  "seen_at": "2026-12-31",
   "found_via": "Bing 新闻"
  },
  {
@@ -640,23 +658,5 @@
   ],
   "seen_at": "2026-12-26",
   "found_via": "Bing 新闻"
- },
- {
-  "url": "https://news.qq.com/rain/a/20261021A07X2300",
-  "title": "2300多亿抢工作站显卡，大厂等它来救急",
-  "publisher": "腾讯新闻",
-  "source_type": "公众号",
-  "published_at": "2026-10-21",
-  "scope": "5500",
-  "snippets": [
-   "近日，据路透社报道，三家中国互联网大厂合计订购了超过300万块 英伟达 RTX PRO 5500 显卡。",
-   "按照每块约11400美元的目录价计算，这批订单的潜在金额超过350亿美元。",
-   "要知道，RTX PRO 5500是一张工作站显卡。",
-   "据报道，中国客户对这款卡的总订单已经超过600万块，而英伟达告诉合作伙伴，2027年这款卡的全球产量，可能不超过300万块。",
-   "英伟达已向合作伙伴打过招呼，最终可能只能满足所订数量的5%至10%。",
-   "对中国客户来说，RTX PRO 5500有一个很实在的优势：合规，能买。"
-  ],
-  "seen_at": "2026-12-31",
-  "found_via": "人工转入"
  }
 ]
