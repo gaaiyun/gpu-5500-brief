@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T06:21:08+08:00",
+  "updated_at": "2026-12-31T11:48:46+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -764,7 +764,7 @@
       "wechat": 1
     },
     "2026-12-30": {
-      "media": 2,
+      "media": 4,
       "wechat": 0
     },
     "2026-12-31": {
@@ -785,7 +785,6 @@
     "model": null,
     "notes": [
       "云端条目未通过复核 https://www.sohu.com/a/1112338354_122574973：正文过短",
-      "GDELT \"RTX PRO 5500\" 失败：HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=12)",
       "雷峰网 RSS 失败：403 Client Error: Forbidden for url: https://www.leiphone.com/feed",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
