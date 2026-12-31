@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T15:56:21+08:00",
+  "updated_at": "2027-01-01T01:09:21+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -587,74 +587,10 @@
       "found_via": "Google 新闻",
       "snippet": "",
       "seen_at": "2026-12-21"
-    },
-    {
-      "title": "350亿美元；英伟达把对华交付按下了暂停键",
-      "publisher": "搜狐号",
-      "source_type": "公众号",
-      "url": "https://www.sohu.com/a/1115287678_116365",
-      "published_at": "2026-12-17",
-      "found_via": "Bing 新闻",
-      "snippet": "12 月 15 日，英伟达通知中国客户，暂停交付多款 AI 芯片。涉及四款产品，包括 L20、RTX Pro 5000 和 RTX Pro 6000D。 原定 12 月小规模付运的 RTX Pro 5500，也被取消了。这款本来计划明年一季度开始商业交付。 受影响最大的是订单。据报道，字节跳动、阿里巴巴和腾讯已经订了超",
-      "seen_at": "2026-12-19"
-    },
-    {
-      "title": "Nvidia Halts China Shipments of US Export-Compliant AI Chips in Sharp Policy Rev",
-      "publisher": "Webull",
-      "source_type": "其他",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1scDNEc0M1ZVNSZlRuc3ZlNW9UeWViNVk2eDNPcnd6Q1VHWldpTlZHc3VWcHFrOUhEdzJRRGt2blUxQVhBcTVpUDVLcXJIVnlOUzV4eTRSR1A?oc=5",
-      "published_at": "2026-12-17",
-      "found_via": "Google 新闻",
-      "snippet": "",
-      "seen_at": "2026-12-18"
-    },
-    {
-      "title": "Nvidia Reportedly Pauses AI Chip Shipments to China Amid Growing US Scrutiny—Eve",
-      "publisher": "www.androidheadlines.com",
-      "source_type": "其他",
-      "url": "https://www.androidheadlines.com/2026/12/nvidia-pauses-legal-ai-chip-shipments-china-rtx-pro.html",
-      "published_at": "2026-12-17",
-      "found_via": "Bing 新闻",
-      "snippet": "Nvidia paused AI chip shipments of four US-compliant AI chips to China and canceled RTX Pro 5500 racks amid growing scrutiny from Washington.",
-      "seen_at": "2026-12-18"
-    },
-    {
-      "title": "NVDA Halts China Shipments: How Much Revenue At Risk?",
-      "publisher": "雅虎财经",
-      "source_type": "主流媒体",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-halts-china-shipments-much-112140857.html",
-      "published_at": "2026-12-17",
-      "found_via": "Bing 新闻",
-      "snippet": "Nvidia (NVDA) has told Chinese customers it is suspending shipments of the L20, RTX Pro 5000 and RTX Pro 6000D, and has canceled small December deliveries of th",
-      "seen_at": "2026-12-17"
-    },
-    {
-      "title": "White House holds back on Nvidia ban as Huawei struggles to fill China's AI gap",
-      "publisher": "DIGITIMES",
-      "source_type": "行业媒体",
-      "url": "https://www.digitimes.com/news/a20261216PD216/nvidia-huawei-chips-market-shipments.html",
-      "published_at": "2026-12-17",
-      "found_via": "DIGITIMES",
-      "snippet": "As the US Congress steps up scrutiny of Nvidia chip flows, the company has sharply changed its stance toward the China market. The company has reportedly told C",
-      "seen_at": "2026-12-17"
-    },
-    {
-      "title": "RTX Pro 5500 cancelled orders",
-      "publisher": "Startup Fortune",
-      "source_type": "其他",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFbDlTWUQyU0ZwQzllWmM4cllLX1pnNUtpdllKTGxYVW52WXdmeldWVFIxYXZGS1dzV1lUT1VBUTBubk42OFJFVEROZmJvQV9MX0lYeldLSUZzaDNUUndWeE83cnNzbWgtZmVBUFJn?oc=5",
-      "published_at": "2026-12-17",
-      "found_via": "Google 新闻",
-      "snippet": "",
-      "seen_at": "2026-12-17"
     }
   ],
   "mentions": [],
   "heat": {
-    "2026-12-01": {
-      "media": 3,
-      "wechat": 2
-    },
     "2026-12-02": {
       "media": 3,
       "wechat": 0
@@ -764,11 +700,15 @@
       "wechat": 1
     },
     "2026-12-30": {
-      "media": 4,
+      "media": 5,
       "wechat": 0
     },
     "2026-12-31": {
-      "media": 2,
+      "media": 4,
+      "wechat": 0
+    },
+    "2027-01-01": {
+      "media": 1,
       "wechat": 0
     }
   },
@@ -777,7 +717,7 @@
     "text": "路透12月15日称英伟达已取消5500原定12月的小批量出货，原因和时长未说明。年底首批到货基本无望，别按到货排期报价。12月17日卢特尼克听证是下一个节点。"
   },
   "sweep": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "candidates": 1,
     "read": 0,
     "added": [],
@@ -785,7 +725,6 @@
     "model": null,
     "notes": [
       "云端条目未通过复核 https://www.sohu.com/a/1112338354_122574973：正文过短",
-      "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
       "雷峰网 RSS 失败：403 Client Error: Forbidden for url: https://www.leiphone.com/feed",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
