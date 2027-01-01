@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T16:26:31+08:00",
+  "updated_at": "2027-01-02T01:20:09+08:00",
   "agent": "actions-sweep+cloud-routine",
   "searched": [
     "GDELT \"RTX PRO 5500\"",
@@ -577,24 +577,10 @@
       "found_via": "Bing 新闻",
       "snippet": "BlockBeats 消息，12 月 22 日，据路透社报道，英特尔已获得中国主要云服务商对其新款 Crescent Island AI 芯片的采购承诺，字节跳动、阿里巴巴和腾讯等企业承诺合计采购超过 200 万颗，潜在订单金额约 160 亿至 220 亿美元。不过，目前相关采购尚未形成正式订单。 英特尔正将 Cres",
       "seen_at": "2026-12-22"
-    },
-    {
-      "title": "NVIDIA Suspends Shipments of the RTX Pro 5500 and Pro 6000D",
-      "publisher": "overclocking.com",
-      "source_type": "其他",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTWZxM0dvd1MzdVF2Z1pnRERYR015cDZDTlo2ZGhVTkdkZjN3MHZNNWZ3N01SeV85VF8zNHVIWGxwdmwyM3liVnBFdmFnb1VsTTV3OUp0RUV5bXhIWGxhdTJJUTZ2eFVvN2tqUXhZUzJjZFIwWVIzUWVNN3FKcEJ0di1jXy1EOUJfY0E5T25WenBEQQ?oc=5",
-      "published_at": "2026-12-18",
-      "found_via": "Google 新闻",
-      "snippet": "",
-      "seen_at": "2026-12-21"
     }
   ],
   "mentions": [],
   "heat": {
-    "2026-12-02": {
-      "media": 3,
-      "wechat": 0
-    },
     "2026-12-03": {
       "media": 18,
       "wechat": 0
@@ -708,7 +694,7 @@
       "wechat": 0
     },
     "2027-01-01": {
-      "media": 3,
+      "media": 6,
       "wechat": 0
     }
   },
@@ -717,7 +703,7 @@
     "text": "路透12月15日称英伟达已取消5500原定12月的小批量出货，原因和时长未说明。年底首批到货基本无望，别按到货排期报价。12月17日卢特尼克听证是下一个节点。"
   },
   "sweep": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "candidates": 1,
     "read": 0,
     "added": [],
@@ -727,7 +713,6 @@
       "云端条目未通过复核 https://www.sohu.com/a/1112338354_122574973：正文过短",
       "GDELT \"RTX PRO 5500\" 失败：429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RTX%20PRO%205500%22&mo",
       "雷峰网 RSS 失败：403 Client Error: Forbidden for url: https://www.leiphone.com/feed",
-      "Google 新闻 \"RTX PRO 5500\" when:3d 失败：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22RTX%20PRO%205500%22%20when%3A3d&hl=",
       "inbox 链接已超过 45 天，可从 inbox.txt 删除：https://news.qq.com/rain/a/20261021A07X2300"
     ]
   }
